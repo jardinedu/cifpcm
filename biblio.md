@@ -92,6 +92,14 @@ Los libros sobre jardines no hablan de los animales en libertad, salvo para expl
 
 ![separador](images/bseparadorverde1000px.jpg)
 
+![La vida de los arboles](images/blavidadelosarboles1000px.jpg)
+**La vida de los árboles**. Francis Hallé. Gustavo Gili 2020. Primera edición en francés en 2011. 
+
+"Del inabarcable reino de la flora, los árboles son uno de los seres vivos más presentes en la cultura humana y, sin embargo, están todavía lejos de revelar todos sus misterios y secretos. Son seres bellos, ingeniosos, de enorme envergadura e increíblemente capaces de ocupar el espacio, salir de cualquier situación difícil y resistirse a la voluntad de control del hombre. No molestan y viven más que cualquier otro ser vivo.""
+
+
+![separador](images/bseparadorverde1000px.jpg)
+
 ![Color schemes for the flower garden](images/bcolorschemes1000px.jpg)
 **Color schemes for the flower garden**. Gertrude Jekyll. Country Life. 1919.
 
@@ -129,6 +137,12 @@ Narvel Roth es el meticuloso horticultor de Gracewood Gardens. Está tan dedicad
 **Silent Friend**. Ildikó Enyedi. 2025
 
 En el corazón de un jardín botánico en una ciudad universitaria medieval de Alemania se alza un majestuoso ginkgo. Este testigo silencioso ha observado durante más de un siglo los tranquilos ritmos de la transformación a lo largo de tres vidas humanas.
+
+![separador](images/bseparadorverde1000px.jpg)
+
+![la inteligencia de las plantas](images/bhallecofeintelig1000px.jpg)
+[**Hablemos de la inteligencia de las plantas**](https://www.youtube.com/live/iT8fQoMutlI)
+Dentro del ciclo de conferencias y cursos del Real Jardín Botánico (RJB-CSIC), el biólogo y botánico francés Francis Hallé interviene en marzo de 2022 con "Hablemos de la inteligencia de las plantas. Tan lejanas de nosotros y siempre en contacto con ellas". Recorre una historia breve del reconocimiento de un tipo de inteligencia en las plantas, recorriendo las evidencias que se han ido registrando en los últimos años. Hallé dedicó su vida al estudio de los árboles y la ecología forestal en todas las regiones tropicales del planeta, participando en numerosas expediciones científicas desde comienzos de los años sesenta del pasado siglo.
 
 
 ***
