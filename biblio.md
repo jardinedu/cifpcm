@@ -142,6 +142,7 @@ En el corazón de un jardín botánico en una ciudad universitaria medieval de A
 
 ![la inteligencia de las plantas](images/bhallecofeintelig1000px.jpg)
 [**Hablemos de la inteligencia de las plantas**](https://www.youtube.com/live/iT8fQoMutlI)
+
 Dentro del ciclo de conferencias y cursos del Real Jardín Botánico (RJB-CSIC), el biólogo y botánico francés Francis Hallé interviene en marzo de 2022 con "Hablemos de la inteligencia de las plantas. Tan lejanas de nosotros y siempre en contacto con ellas". Recorre una historia breve del reconocimiento de un tipo de inteligencia en las plantas, recorriendo las evidencias que se han ido registrando en los últimos años. Hallé dedicó su vida al estudio de los árboles y la ecología forestal en todas las regiones tropicales del planeta, participando en numerosas expediciones científicas desde comienzos de los años sesenta del pasado siglo.
 
 
