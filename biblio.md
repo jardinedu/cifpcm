@@ -122,6 +122,14 @@ Un recorrido por la jardinería en Canarias desde el siglo XV hasta la actualida
 
 Se puede [leer online en la web de Rincones del Atlántico](https://www.rinconesdelatlantico.es/num5/5_arnoldo.html)
 
+![separador](images/bseparadorverde1000px.jpg)
+
+![my garden book](images/bmygardenbook1000px.jpg)
+**My garden (book)**. Jamaica Kincaid. 2001.
+
+Lo que parece ser un libro de jardinería de alguien que acaba de empezar a trabajar en su jardín, empieza de forma aparentemente inocente: la autora habla de semillas, de compras en viveros, de azucenas, glicinias, parterres, veranos, planes para la próxima temporada, aprendizajes. Pero en algún momento aparece la narradora negra, caribeña, descendiente de una herencia esclavista y colonial, y entonces el mundo gira vemos la jardinería en términos totalmente diferentes:
+
+>"siempre he estado decidida a no leer libros sobre lo que debo hacer. Porque me gusta descubrir lo que hay que hacer según mi propia experiencia. Así que no leí ningún libro. Sólo hice esto y aquello. Cuando empecé a leer libros sobre el jardín, no fueron libros tipo manual. Fueron libros sobre la vida de la gente que había tenido jardines5, lo que me llevó a la historia, y esto me llevó a la geografía, y esto me llevó a pensar que la jardinería es siempre algo hecho por gente acomodada. La gente que no es acomodada y siembra cosas es gente que está en la agricultura." 
 
 
 ***
