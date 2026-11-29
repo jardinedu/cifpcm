@@ -212,6 +212,13 @@ El nombre científico de una especie está compuesto en realidad por tres elemen
 
 ![LinneoWTF](images/02linneog.jpg)
 
+#### Nombrar es poseer
+El entusiasmo por el sistema binomial de Linneo puede entibiarse un poco si, ya en el siglo XXI, leemos a Jamaica Kincaid (su libro lo puedes encontrar en la sección de [Bibliografía](https://jardinedu.github.io/cifpcm/biblio)) escribiendo lo siguiente:
+
+>Cuando el invasor español Hernán Cortés y su ejército llegaron a México, se encontraron con "jardines flotantes... rebosantes de flores y hortalizas, que se desplazaban como balsas sobre las aguas" ... Es muy probable que, en el transcurso de una sola generación, la mayoría de los habitantes de aquel lugar —México—, devastados espiritualmente, perdieran el contacto con esa idea tan singular: cultivar algo sin otro motivo que el puro placer de hacerlo... Sin duda, si tras la conquista una mujer azteca hubiera entrado en una tienda y dicho: "Es el cumpleaños de mi marido. Me gustaría regalarle unas flores. ¿Podría darme un ramo de _cocoxochitl_, por favor?", nadie habría podido ayudarla, porque _cocoxochitl_ ya no era el nombre de esa flor. Se había convertido en la _dalia_... ¿En qué momento se aloja en el corazón el germen de la posesión? ... [a la dalia] ¿quién la vio por primera vez y la deseó con tal intensidad que fue arrancada del lugar donde siempre había estado, transformada —mediante hibridación— y rebautizada? Hernán Cortés ni siquiera se habría fijado en ella; para él, la dalia no habría sido más que un detalle —un detalle insignificante— dentro de algo mucho mayor y más sombrío: la conquista. La dalia llegó a Europa; fue hibridada por el botánico sueco Andreas Dahl, en cuyo honor recibió su nombre... Es comprensible que un hombre como Andreas Dahl no pusiera reparos a que una planta llevara su nombre; al fin y al cabo, estábamos en el siglo XVIII y el honor se lo concedía un rey (un Carlos de España, quien bien podría haber bautizado la flor con su propio nombre, o con el de un pariente cercano, o incluso con el de cualquiera de los muchos secuaces a su servicio). Andreas Dahl estaba muy familiarizado con la costumbre de asignar nombres, pues había sido discípulo de Carlos Linneo... Nombrar las cosas es algo tan crucial para la posesión —como un candado espiritual cuya llave ha sido arrojada a un lugar irrecuperable— que equivale a un asesinato, a un borrado...
+
+![hernan y dalia](images/2026hernanydalia.jpg)
+&emsp;&emsp;_Hernán Cortés | Dahlia superflua. [Curtis's Botanical Magazine, Vol. 44.](https://bibdigital.rjb.csic.es/records/item/1755239-curtis-s-botanical-magazine-1801-vol-44-vol-2-of-the-new-series)_
 
 ## Un poco más de ciencia
 
