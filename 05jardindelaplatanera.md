@@ -23,7 +23,7 @@ Estoy probando con un grupo de acantos y un filodendro, junto a unas hortensias,
 
 ![Platanera](images/specplaplatanera.jpg)
 
-### Plátano malayo
+### Platanera
 _Musa acuminata_
 
 
