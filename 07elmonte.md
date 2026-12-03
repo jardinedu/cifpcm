@@ -47,12 +47,73 @@ Falta mucho trabajo y tener la paciencia necesaria para que la vegetación se de
 _Visnea mocanera_
 
 ***
+
+![Drago](images/specmontdrago.jpg)
+
+### Drago
+_Dracaena draco_
+
+***
+
+![Gildana](images/specmontgildana.jpg)
+
+### Gildana
+_Genista canariensis_
+
+***
+
+![Granadillo](images/specmontgranadillo.jpg)
+
+### Granadillo
+_Hypericum canariense_
+
+***
+
+![Jazmin](images/specmontjazmin.jpg)
+
+### Jazmín silvestre
+_ Jasminum odoratissimum_
+
+***
+
+
+![Jocama](images/specmontjocama.jpg)
+
+### Jocama
+_Teucrium heterophyllum_
+
+***
+
+
+![Paloblanco](images/specmontpaloblanco.jpg)
+
+### Paloblanco
+_Picconia excelsa_
+
+***
+
+![Paloblanco](images/specmontretama.jpg)
+
+### Retama blanca
+_Retama rhodorhizoides_
+
+***
+
+![Rosalito](images/specmontrosalito.jpg)
+
+### Rosalito
+_Pterocephalus dumetorus_
+
+***
+
+
+***
 ***
 
 
 ## ESPECIES NO NATIVAS DE CANARIAS
 
-![Romero](images/specpromero.jpg)
+![Romero](images/specmontromero.jpg)
 
 ### Romero
 _Salvia rosmarinus_ (hasta hace pocos años se llamaba _Rosmarinus officinalis_)
@@ -66,8 +127,57 @@ Romero viene del nombre latino de la planta _ros maris_ o _ros marinus_ (rocio d
 
 _Köhler's Medizinal-Pflanzen_ (_Köhler's Medicinal Plants_) es una rara guía medicinal alemana publicada originalmente en 3 volúmenes (vol.I, 1887; vol.II, 1890; vol.III, 1897). Fue obra de Hermann Adolph Koehler (1834-1879), editada después de su muerte por Gustav Pabst, y contiene 283 láminas de los ilustradores Walther Müller, C.F.Schmidt, y K.Gunther. Se puede descargar en PDF desde [Archive.org](https://archive.org/search?query=K%C3%B6hler+Medicinal+Plants)
 
+***
+
+![Belesa](images/specmontbelesa.jpg)
+
+### Belesa
+_Plumbago auriculata_
 
 ***
+
+![Ficus](images/specmontficus.jpg)
+
+### Ficus
+_Ficus benjamina variegata_
+
+***
+
+![Granado](images/specmontgranado.jpg)
+
+### Granado
+_Punica granatum_
+
+***
+
+![Nisperero](images/specmontnisperero.jpg)
+
+### Nisperero
+_Eriobotrya japonica_
+
+***
+
+![Pimentero](images/specmontpimentero.jpg)
+
+### Falso pimentero
+_Schinus molle_
+
+***
+
+![Pimentero](images/specmontpinodeoro.jpg)
+
+### Pino de oro
+_Grevillea robusta_
+
+***
+
+![Pimentero](images/specmontwashingtonia.jpg)
+
+### Washingtonia
+_Washingtonia robusta_ y _Washingtonia filifera_
+
+***
+
 
 ![Barra verde](images/jard01barraverde.jpg)
 
