@@ -7,11 +7,15 @@ feature_image:
 
 ![separador asterisco verde](images/bseparadorverde1000px.jpg)
 
+
+
 # 7. El monte
 
-![Parque norte medicion](images/jard20medicionparcelanorte.jpg)
+![El Monte esquema 2026](images/esquemaelmonte1.jpg)
 
 Entre el edificio de Secretaría, el Pabellón 1 y el cerramiento del recinto por el norte hay un triángulo de unos 850m². Actualmente hay una fila de pimenteros en el borde con la Avenida Príncipes de España, varias palmeras (_Washingtonia_) altas, dos dragos con desarrollo un poco desequilibrado (demasiado altos para su primera ramificación) y varios frutales: nisperero, granado, limonero, romero. También un palo blanco, dos belesas y numerosas lantanas (enfermas de mosca blanca), en medio de esa pradera de hierbas silvestres. Podríamos hablar de un estado de un cierto abandono hasta 2026. Fui eliminando lantanas, haciendo una primera limpieza de hierbas y respetando magarzas nacidas espontáneamente. 
+
+![Parque norte medicion](images/jard20medicionparcelanorte.jpg)
 
 Esta zona ya tenía el potencial de ser un lugar donde el alumnado pudiera estar, pasear, sentarse a la sombra, con pocas intervenciones de jardinería en sí, y más cerca del paisajismo, manteniendo los elementos que de sombra.
 
@@ -31,9 +35,43 @@ En un futuro se maneja también la opción de ordenar de alguna forma el lugar c
 
 Falta mucho trabajo y tener la paciencia necesaria para que la vegetación se desarrolle y ver la evolución del sitio.
 
+
 ***
 
-## Acceso a El monte
+## ESPECIES NATIVAS DE CANARIAS
+
+
+![Mocán](images/specmontmocan.jpg)
+
+### Mocán
+_Visnea mocanera_
+
+***
+***
+
+
+## ESPECIES NO NATIVAS DE CANARIAS
+
+![Romero](images/specpromero.jpg)
+
+### Romero
+_Salvia rosmarinus_ (hasta hace pocos años se llamaba _Rosmarinus officinalis_)
+
+El romero es un arbusto aromático, leñoso, de hoja perenne, muy ramificado y ocasionalmente achaparrado y que puede llegar a medir hasta 2 m de altura. Es una planta con una larga historia cultural y de usos. Muy adecuada para jardines de bajo mantenimiento.
+
+Romero viene del nombre latino de la planta _ros maris_ o _ros marinus_ (rocio del mar), empleado por Ovidio, Virgilio, Plinio, Horacio. _Ros maris_ se contrajo en las formas vulgares tardías como romaris, y luego mutó en romarum, romarius y romarium, que da lugar a romero. En ingles es rosemary. En francés (romarin) o italiano (rosmarino) se forma el nombre del romero a partir de la otra variante ros marinus. 
+
+![Romero en Kohler](images/Jard07RomeroKohlerT2pg589.jpg)
+&emsp;&emsp;_Romero en Köhler's Medicinal Plants, 1887. Tomo 2, pg. 589_
+
+_Köhler's Medizinal-Pflanzen_ (_Köhler's Medicinal Plants_) es una rara guía medicinal alemana publicada originalmente en 3 volúmenes (vol.I, 1887; vol.II, 1890; vol.III, 1897). Fue obra de Hermann Adolph Koehler (1834-1879), editada después de su muerte por Gustav Pabst, y contiene 283 láminas de los ilustradores Walther Müller, C.F.Schmidt, y K.Gunther. Se puede descargar en PDF desde [Archive.org](https://archive.org/search?query=K%C3%B6hler+Medicinal+Plants)
+
+
+***
+
+![Barra verde](images/jard01barraverde.jpg)
+
+# Acceso a El monte
 En este espacio, complicado, he ido planteándome soluciones, más que proyectos en sí. Dadas las condiciones de luz, corrientes de aire, etc. he ido renunciando a algunas soluciones que difícilmente funcionarían, como estas de 2025:
 
 ![Parterre largo](images/jard13parterrelargobocetos2025b.jpg)
