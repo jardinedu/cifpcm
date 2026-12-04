@@ -99,12 +99,34 @@ _Retama rhodorhizoides_
 
 ***
 
-![Rosalito](images/specmontrosalito.jpg)
+![Rosalito](images/specmontrosalito2.jpg)
 
 ### Rosalito
 _Pterocephalus dumetorus_
 
 ***
+
+![Cruzadilla](images/specmontcruzadilla.jpg)
+
+### Cruzadilla
+_Hypericum reflexum_
+
+***
+
+![Faro](images/specmontfaro.jpg)
+
+### Faro
+_Gonospermum canariense_
+
+***
+
+![Madroño](images/specmontmadro.jpg)
+
+### Madroño
+_Arbutus canariensis_
+
+***
+
 
 
 ***
@@ -113,7 +135,7 @@ _Pterocephalus dumetorus_
 
 ## ESPECIES NO NATIVAS DE CANARIAS
 
-![Romero](images/specmontromero.jpg)
+![Romero](images/specmontromero2.jpg)
 
 ### Romero
 _Salvia rosmarinus_ (hasta hace pocos años se llamaba _Rosmarinus officinalis_)
