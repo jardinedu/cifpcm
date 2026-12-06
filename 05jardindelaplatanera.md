@@ -13,7 +13,7 @@ feature_image:
 
 ![JardinPabellon 4](images/jard15pabellon4a.jpg)
 
-Este jardín está en proceso, sin prisa. He respetado una platanera ornamental presente con anterioridad, y en la limpieza del parterre he rescatado diversos bulbos de azucenas, agapanto, etc. incluso unas calas.
+Este jardín está en proceso, sin prisa. He respetado una platanera presente con anterioridad, y en la limpieza del parterre he rescatado diversos bulbos de azucenas, agapanto, etc. incluso unas calas.
 Estoy probando con un grupo de acantos y un filodendro, junto a unas hortensias, con la esperanza de que les sea favorable el suelo acidificado por los _Schinus molle_. 
 
 ![JardinPabellon 4](images/jard2026jplata1.jpg)
@@ -24,7 +24,27 @@ Estoy probando con un grupo de acantos y un filodendro, junto a unas hortensias,
 ![Platanera](images/specplaplatanera.jpg)
 
 ### Platanera
-_Musa acuminata_
+_Musa x paradisiaca_
+
+Tiene origen indomalayo. Se suele usar el nombre científico _Musa × paradisiaca_, que indica que es un híbrido, porque casi todas las variedades actuales de plátano son híbridos obtenidos horticulturalmente a partir de las especies silvestres _Musa acuminata_ y _Musa balbisiana_. En estado silvestre existen aún ejemplares genéticamente puros, y numerosos cultivares proceden sólo de _M. acuminata_. Como planta extendida por todo el planeta, tiene multitud de nombres comunes: platanera, plátano, bananero o banana, lo mismo que pasa con el fruto: banana, banano, mínimo, cambur, topocho, maduro o guineo,etc. 
+
+&emsp;&emsp;_Zonas de origen de la platanera-_
+
+Se introdujo al África alrededor del siglo IV a. C., desde donde llegaría al Caribe y América llevada por los colonos. Los árabes llevaron el plátano hasta la costa oriental africana y el Mediterráneo oriental y al Mediterráneo occidental hacia el siglo VII: Marruecos, Argelia y las costas anda1uzas de Málaga, Granada, A1mería. Los portugeses introdujeron los plátanos en Canarias y Madeira desde el Africa occidental a principios del siglo XVI. Los plátanos fueron llevados por primera vez a la isla española de Santo Domingo desde Gran Canaria en 1516, desde donde se extendieron posteriormente a las restantes islas del Caribe y las Antillas, pasando finalmente al Continente. 
+
+La platanera no es un árbol verdadero, aunque lo parezca por su tamaño. Es una hierba, de gran tamaño; las vainas foliares se desarrollan formando estructuras llamadas pseudotallos, que se asemejan a fustes verticales, que aunque no son leñosos pueden alcanzar alcanzan los 7 m de altura. Su “tronco” es en realidad un pseudotallo formado por las bases de las hojas. Produce numerosos retoños a partir de rizomas superficiales o subterráneos, que son la principal forma de difusión de los híbridos o variedades triploides; los retoños reemplazan al tallo principal después de florecer y morir éste. Como una hierba que es, se trata de una planta con un ciclo biológico limitado a algo más de un año.
+
+#### El cultivo del plátano en Canarias.
+
+Hoy la inmensa mayoría de las plantaciones existentes en Canarias desarrolla alguna variedad cultivar obtenida por hibridación de M. acuminata y M. balbisiana, pero  La mayoría de los cultivares de platanera en Canarias derivan de Musa acuminata, - triploide AAA -, grupo Cavendish): Pequeña enana, Gran enana, Zelig, Extra enana, etc.
+
+El cultivo comercial del plátano en grandes extensiones empezó a fines del siglo XIX, con la penetración del plátano chino o la pequeña enana (Musa cavendishit) en Madeira y Canarias. En la isla de Tenerife se considera a Mr. Wolfson, comerciante inglés residente en las Islas, como la persona que estimuló la intensificación del cultivo y el primero en ver y predecir el porvenir de este cultivo. Fueron los agentes británicos (Thomas Fyffes en Gran Canaria y Mr. H. Wolfson en Tenerife) los que aliados a armadores ingleses iniciaron las primeras remesas de plátanos en 1882 a Jnglaterra. Ya por 1900 se exportaron unas SO 000 toneladas hacia Reino Unido. Dado que el plátano es una fruta de fácil y rápido deterioro no pudo comercializarse más que cuando se produjeron avances radicales en los sistemas de transportes. La navegación a vapor y la adecuación de puertos como el de Santa Cruz de Tenerife y La Luz en Las Palmas de Gran Canaria  lfueron imprescindibles. El plátano tuvo un consumo masivo en Europa, y en la Península Ibérica a partir de 1945.
+
+&emsp;&emsp;_Plataneras en el Barranco de Guiniguada, 1890-1895 | Bancales de platanera, 1910-1920 | Almacén de empaquetado, 1928 Theodoro Maisch | Todas las fotos: [FEDAC](https://www.fotosantiguascanarias.info/)_
+
+El cultivo necesita temperaturas muy altas y mucho riego, y se establece en el litoral y en las zonas más ricas en aguas de las islas principales. En Tenerife se concentra en la costa Norte, destacando el valle de La Orotava, Puerto de La Cruz y Los Realejos, extendiéndose luego por el Sur y Suroeste. En Gran Canaria destacan los municipios de Gáldar, Guía y Arucas, y en La Palma la zona occidental de Aridane y Tazacorte, Las Breñas, Mazo y Santa Cruz, así como San Andrés, Sauces y Barlovento. En El Hierro y La Gomera existen también fincas dedicadas a este cultivo. Para regular las exportaciones de plátanos se creó un organismo oficial: la CREP. En los últimos años más del 80% de la producción es enviada a la Península y Baleares, el resto es consumido en las Islas. Esporádicamente se han podido colocar algunas partidas en Francia, Alemania, Finlandia o Gran Bretaña. El mercado español ha mejorado de forma muy notable, pero la presencia del plátano canario en los mercados extranjeros prácticamente ha desaparecido. Este fenómeno se debe a la competencia de otras regiones americanas y africanas, pero también a la preferencia de otras variedades que rivalizan en tamaño y presencia.
+
+_(Algunos datos se han obtenido de "Ramón Díaz Hernández: [Sobre el paisaje del plátano en Canarias](https://accedacris.ulpgc.es/handle/10553/765)"_
 
 
 ***
