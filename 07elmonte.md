@@ -53,6 +53,42 @@ _Visnea mocanera_
 ### Drago
 _Dracaena draco_
 
+Su nombre científico, _Dracaena draco_, proviene de la raíz latina _Draco_, dragón. En la Edad Media su savia de color rojizo se asociaba a la mítica sangre de dragón, de propiedades mágicas.
+
+El drago no es realmente un árbol, su tronco no es de madera sino la acumulación de las cicatrices de sus antiguas hojas, más o menos como las palmeras (ambas son monocotiledóneas). Las estimaciones de edad de los dragos se han basado en el conteo de ramas, aunque es un método poco exacto. Aplicándolo a nuestro drago su edad aproximada (unos 15 años por cada vez que ha florecido y se ha ramificado) debe ser al menos 30 años.
+
+Estas dataciones poco exactas pueden estar cambiando. Hay estudios recientes, además realizados en Canarias, que establecen nuevos métodos de datación de las monocotiledóneas. En equipo de Franco Biondi, de la Universidad de Nevada, Reno, USA, con un equipo que incluía investigadores de la ULPGC, llevó a cabo un estudio de dragos y palmeras en Canarias, publicado en 2023 en el boletín [Plants](https://www.mdpi.com/journal/plants) [Longevity Estimates of Canary Palms and Dragon Trees via Radiocarbon Dating: Initial Results](https://accedacris.ulpgc.es/bitstream/10553/128675/1/plants-13-00045.pdf).
+
+> Estimar correctamente la esperanza de vida máxima de las especies vegetales es fundamental para los estudios demográficos y de historia de vida, necesarios para comprender los impactos climáticos. Las monocotiledóneas arbóreas, que pueden alcanzar más de 30 m de altura y más de 5 m de perímetro de tronco, son difíciles de datar debido a que no presentan dormancia estacional; por lo tanto, su longevidad se ha estimado mediante diversos métodos basados ​​en el tamaño. En este estudio, se evaluó la datación por radiocarbono (¹⁴C) con espectrometría de masas con acelerador (AMS) como herramienta complementaria para determinar la edad de dos monocotiledóneas emblemáticas: la palmera canaria y el drago ... Gracias a la constante mejora de las herramientas de espectrometría de masas con carbono 14 (14C-AMS), estas pueden contribuir a perfeccionar el conocimiento científico existente sobre la megaflora carismática de la Macaronesia.
+
+![Ejemplares estudio 2023](images/spectdragobiondi.jpg)
+&emsp;&emsp;_Dragos y palmeras de los que se tomaron muestras en el estudio del equipo de Biondi_
+
+En las Islas Canarias encontramos al drago en la naturaleza en barrancos y medianías, aunque su hábitat favorito es -mala suerte- justo la zona dónde ahora están la mayoría de los pueblos: las medianías. Los indígenas y los primeros colonizadores europeos debieron poder pasar entre bosques de dragos, dragonales. Hoy quedan, en la naturaleza, unos pocos grupos de dragos salvajes, y ejemplares aislados en barrancos. Muchos topónimos nos hablan de dragos, algunos que servían precisamente como referencias geográficas: Barranco del Drago, Lomo del Drago, El Draguillo, etc. En Gran Canaria los topónimos Dragonal Bajo y Dragonal Alto recuerdan que por allí, en el Barranco de Guiniguada, muy cerca del Jardín Canario, debió haber un bosque de dragos.
+
+![Dragonal Gran Canaria](images/jard04dragonalgrancanaria.jpg)
+&emsp;&emsp;_Mapa de Dragonal y antigua postal de la zona: Barranco de Guiniguada_
+
+Tenerife es la isla con un mayor número de poblaciones naturales que se encuentra sobre todo en las zonas geológicamente más antiguas de esta isla, destacando el Macizo de Anaga, Macizo de Teno y Adeje. En La Palma destacan los bosquetes de dragos de Las Tricias y Buracas. 
+Primos del drago son los Troncos de Brasil, esa planta inmortal que siempre  has visto en la oficina donde vas a sacar un certificado. También son de la familia los preciosos árboles-drago de la isla de Socotra, en el este de África (y que quizá desaparezcan debido al calentamiento global).
+
+![Raised by wolves](images/jard04socotra.jpg)
+&emsp;&emsp;_Raised by wolves, 2020. Los dragos de Socotra como paisaje de ciencia-ficción_
+
+El drago ha despertado mucho interés en científicos y viajeros a lo largo de la historia de Canarias, no sólo por ser especie emblemática de la Macaronesia y Canarias, sino por sus peculiaridades, como su longevidad o las propiedades curativas de su savia, alcanzando un estatus casi mítico.
+El estudio [La ilustración científica de la Dracaena draco de Canarias (1576-1970)])(https://www.ull.es/revistas/index.php/artes/article/download/6593/4479/) recopila una historia gráfica de este interés.
+
+![Drago ilustraciones](images/jard04ilustracionesdrago.jpg)
+&emsp;&emsp;_El Bosco, El jardín de las delicias, 1500-1505. | Sergent-Marceau, 1832, para Histoire Naturelle des Îles Canaries. | Marianne North, Drago San Juan de la Rambla, 1875._
+
+**Dragos de Gran Canaria**
+En Gran Canaria hay algunos dragos silvestres. Después de tantos siglos, se identificó, en 1990, una nueva especie denomina drago de Gran Canaria _Dracaena tamaranae_. 
+El hallazgo de esta especie es para mí una historia casi increíble: se cuenta [en este artículo](https://pellagofio.es/islas/naturaleza-y-territorio/flora-y-fauna/la-primera-floracion-veinte-anos-despues/). Actualmente deben quedar alrededor de 70-80 ejemplares silvestres en la isla, además de otros en el Jardín Canario, de semillas recolectadas. 
+
+Un artículo interesante:  [Los dragos del archipiélago canario](https://www.rinconesdelatlantico.es/num6/lector.php?id=142) por Rafael S. Almeida, en la revista Rincones del Atlántico.
+
+Oficialmente el drago es el símbolo vegetal oficial de la isla de Tenerife. Obviamente a la especie, que pudo llegar a las Islas hace 10 millones de años (en el Mioceno) esto poco le importa.
+
 ***
 
 ![Gildana](images/specmontgildana.jpg)
@@ -66,6 +102,34 @@ _Genista canariensis_
 
 ### Granadillo
 _Hypericum canariense_
+
+Se conoce como: granadillo, sanjuanero, malfurada, flor de cruz, espantademonios. En inglés, _Canary Islands St. John'swort_ (hierba de San Juan). Granadillo se explicaría por parecerse en tamaño y forma al granado (_Punica granatum_), prescindiendo de las flores.
+
+En este parterre estaba este granadillo plantado por las profesoras que tuvieron una iniciativa de introducir plantas nativas, hace años. Pensaba que había muerto, pero lentamente ha resurgido y en verano de 2026 ha tenido una floración importante. 
+
+Llega a ser un arbusto ramificado, de forma muy variable y hasta 3 m de alto, con tallos leñosos y quebradizos, recubiertos con una corteza de color marrón claro, y que pierde parte del follaje en verano, recuperándolo con las primeras lluvias. Florece en primavera, hacia junio, con flores pequeñas, amarillas, en inflorescencias muy densas y olorosas. 
+
+![Flores del granadillo](images/jard11granadilloflor.png)
+&emsp;&emsp;_Mayo 2026: floración del granadillo_.
+
+Endemismo de Canarias y Madeira. Frecuente en la zona de bosques termófilos y en los márgenes de la laurisilva y fayal-brezal. Prefiere lugares rocosos algo húmedos y soleados, y en ocasiones baja hasta cerca de la costa, o sube hasta zonas dominadas por el pinar. 
+De esta especie se distinguen tres variedades, atendiendo a sus diferencias en la forma de las hojas, y la forma y tamaño de los pétalos y los frutos. La var. _canariense_, la var. _platysepalum_, ambas exclusivas de las Islas Canarias, y la var. _floribundum_, que además también crece en la isla de Madeira.
+
+Puede usarse como ornamental en zonas bajas y de medianías. Su cultivo es muy fácil, pues se adapta a casi todo tipo de suelos y sólo necesita riego moderado en verano.
+
+El nombre del género _Hypericum_ deriva del griego _hyper_, "sobre", y eikon, "icono" o "aparición". Se creía que las plantas de este nombre tenían la capacidad de proteger contra los espíritus malignos.
+Nombres que quizá se relacionan con esta planta son: Granadilla: pueblo en el Sur de Tenerife, Granadillos; un caserío de Betancuria en Fuerteventura. 
+
+**El granadillo como exótica invasora**:
+Como algo bastante peculiar en una especie proveniente de unas pequeñas islas en el Atlántico, esta especie se encuentra asilvestrada, y se ha convertido en exótica invasora en varios lugares del planeta, lugares tan lejanos como [a lo largo de la costa de California y en Hawaii](https://www.invasiveplantatlas.org/subject.html?sub=5734#maps); el sur y suroeste de Australia; Nueva Zelanda; [Sudáfrica](https://www.sciencedirect.com/science/article/pii/S0254629921004786) (Ciudad del Cabo, Hermanus y Gqeberha).
+
+![Granadillo como invasora](images/jard11granadilloinvasora.jpg)
+&emsp;&emsp;_El granadillo como invasora en la costa de California/Hawaii y en Sudáfrica_.
+
+Este es un resumen de uno de los casos, Sudáfrica:
+
+> "_Hypericum canariense_ se introdujo a través de la industria de la horticultura ornamental, registrándose las primeras poblaciones en 1950. Tiene el potencial de convertirse en una especie invasora de amplia distribución. Esto se ve favorecido por la abundante producción de semillas y un banco de semillas grande y persistente. Además de beneficiarse de los esfuerzos de introducción y de ser cultivada en la Ciudad del Cabo, _H. canariense_ posee una serie de características que podrían favorecer la invasión: largo periodo de floración, una corta etapa prereproductiva, acumulación de un banco de semillas en el suelo, su polinización generalista y la dispersión de sus semillas por el viento y el agua. La proximidad de todas las poblaciones naturalizadas a carreteras y cursos de agua indica que las vías de movimiento pueden facilitar la dispersión a larga distancia. Su erradicación llevaría unos 10 años con unas acción más intensa el primer año y control durante los 9 años siguientes".
+> <cite>― [La especie exótica invasora Hypericum canariense en Sudáfrica: manejo, costo y viabilidad de erradicación](https://www.sciencedirect.com/science/article/pii/S0254629921004786)</cite>
 
 ***
 
@@ -103,6 +167,13 @@ _Retama rhodorhizoides_
 
 ### Rosalito
 _Pterocephalus dumetorus_
+
+El rosalito salvaje es un arbusto de porte redondeada, de hasta 1,5 metros de alto con vistosas flores de color rosado. 
+Endémica de Canarias crece en barrancos, laderas y riscos de la zona central de la isla de Gran Canaria, llegando a ser abundante en algunas localidades de dicha área. En Tenerife tiene su hábitat en la zona del valle de Güímar entre Igueste de Candelaria (barranco de Chacorche) y la Ladera de Güímar y algunos barrancos del sur llegando hasta el municipio de Arico. 
+
+_Pterocephalus_ del griego _pteron_, "ala o pluma", y _kephale_ "cabeza", en referencia a la forma plumosa de las flores. _dumetorus_ del latín _dumetum_ "matorral".
+
+Tiene un uso importante como planta ornamental debido a sus vistosas flores y su fácil cultivo.
 
 ***
 
