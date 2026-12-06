@@ -46,6 +46,50 @@ Falta mucho trabajo y tener la paciencia necesaria para que la vegetación se de
 ### Mocán
 _Visnea mocanera_
 
+s un árbol endémico de Canarias y de Madeira, donde lo llaman mocano. En Tenerife se encuentra en el macizo de Anaga y el barranco de Agua García, donde los ejemplares centenarios conviven con laureles y viñáticos. En Gran Canaria es común en los reductos de laurisilva del norte, como los Tilos de Moya o Barranco de Guayadeque. En La Gomera en las zonas bajas que bordean el Parque Nacional de Garajonay. En El Hierro es históricamente famoso en la zona de El Mocanal, que debe su nombre precisamente a la abundancia de este árbol en el pasado.
+
+Vive entre los 300 y 1000 metros de altitud, generalmente en riscos de bosque termófilo y en áreas bajas más secas de la laurisilva. En Canarias forma una asociación vegetal propia denominada monteverde seco o _Visneo mocanerae-Arbutetum canariensis_. Es un bosque denso de talla media, localizado por debajo del área de influencia de las nubes de los vientos alisios.
+
+Fue descrito, con base en la información proporcionada por el botánico escocés Francis Masson, quien herborizó la especie en la isla de Tenerife en 1778, por Linneo El Joven, (quien comparte el mismo nombre y apellido que su padre, Linneo). Linneo el Joven trabajó en la descripción de esta especie en 1782, junto con otras 1137 especies de plantas en todo el mundo. La descripción original se puede encontrar en la página 251 de su obra titulada en latín: [Supplementum Plantarum](https://bibdigital.rjb.csic.es/idurl/1/11485), disponible en la biblioteca digital del Real Jardín Botánico.
+
+_Visnea_: nombre genérico que fue dedicado probablemente al comerciante ortugués llamado "De Visme", propietario de un jardín botánico.
+_Mocanera_: epíteto que deriva de su nombre popular en Canarias.
+
+Tiene frutos de 1 - 2 cm. de largo, de color morado, casi negro y muy brillante, cuya parte carnosa son sus sépalos acrescentes, de sabor dulce, algo astringente. Este árbol vive en las partes más soleadas de la laurisilva en donde sus frutos son consumidos en gran medida por cuervos o las palomas turqué. Para ello, los ingeniosos pájaros obtienen los frutos del propio árbol por el procedimiento de pinzarlos con el pico, cerrar las alas y arrancarlos con el peso de sus cuerpos. Esta dispersión de los frutos por animales se llama zoocoria.
+
+Los guanches llamaban al fruto del mocán, "yoya", y lo usaban como alimento. En Madeira se utilizaba tradicionalmente para elaborar mermeladas y postres, 
+
+Los guanches lo usaban en la elaboración del chacerquen (o charcequem), un jarabe espeso obtenido tras cocinar el zumo de los mocanes maduros. Fray Alonso de Espinosa (1594) y más tarde Viera y Clavijo describieron este proceso: los mocanes se ponían al sol unos días para concentrar el azúcar, luego se machacaban y se hervían en agua hasta que el líquido espesaba como un almíbar. Con esto endulzaban el gofio, creando una mezcla de alto valor energético. También tenía un Uso medicinal: se aplicaba para cortar las diarreas, calmar dolores de costado y combatir la «modorra» (letargo o debilidad). Según las fuentes históricas, los aborígenes de Gran Canaria también confeccionaban vino y vinagre con los frutos. También se le atribuían propiedades de proporcionar longevidad, quizá por su riqueza en azúcares naturales y taninos. 
+
+
+![Mocan varios](images/2026floraciondelmocan.jpg)
+
+> CAPITULO SEXTO
+Del traje que usaban y los manjares que comían
+> ...
+> Miel de mocán
+> También tenían miel de una fruta, que llaman mocán, que son del tamaño y hechura de garbanzos: antes que maduren son muy verdes; cuando comienzan a madurar, se tornan colorados, y cuando del todo están maduros, están muy negros. Son dulces, y no se come dellos más del zumo: a éstos llaman los naturales yoya, y la miel dellos chacerquem. Hacíanla desta manera: cogían los mocanes muy maduros y poníanlos al sol tres o cuatro días, y martahajábanlos o quebrábanlos desmenuzándolos y echábanlos a cocer en agua hasta que se embebía y quedaba como arrope; y deste usaban como medicina para cámaras, que éstas y dolor de costado era la enfermedad más ordinaria que padecían; la manera de curarse era sangrándose de los brazos, cabeza o frente, con una tabona o pedernal.
+> <cite>― Fray Alonso de Espinosa Historia de Nuestra Señora de Candelaria. 1594.
+
+El uso medicinal de _Visnea mocanera_ siguió presente en la sociedad canaria tras la conquista europea en el siglo xv. Los frutos y hojas eran aprovechados por sus propiedades antiinflamatorias, estomacales, cicatrizantes, nutritivas y para curar llagas y heridas. El uso medicinal también se extendía a Madeira, donde las hojas se utilizaban para curar heridas y como agente antiulceroso.
+
+
+#### El nombre
+
+La palabra mocán se considera un guanchismo, es decir, un vocablo de procedencia aborigen canaria que ha sobrevivido en el español de las islas.
+
+El árbol vive en todas las islas, excepto en Lanzarote, razón por la que su nombre ha quedado también en la toponimia de todas ellas. Más de 160 topónimos hemos registrado en el Archipiélago con este nombre, contabilizadas todas sus formas de variación morfológica. 
+
+Predominan el término simple Mocán (con más de 80 registros) y el derivado Mocanero (con 40), con sus respectivos plurales Mocanes y Mocaneros. En la lengua común de varias islas se prefiere reservar el término mocán para la fruta y el de mocanero o mocanera para el árbol. Aparece también el colectivo Mocanal en estas islas, siendo en El Hierro muy común y uno de ellos el nombre de la principal población del norte de la isla: El Mocanal. Varios diminutivos se registran también: Mocanito y Mocanillo en Tenerife, Mocasita en El Hierro y Mocancitas, Mocancillo y Mocancillos. La forma singular, El Mocán, es un topónimo abundante como hito capaz por sí mismo de referir un punto del terreno. Hay casos singulares en la isla de El Hierro: el Mocán Oscuro, por el color de sus hojas, y el Mocán de la Sombra, por la frondosidad de sus ramas y por lo protectoras que eran para los que bajaban o subían por el Camino de Jinama. 
+
+
+#### Fragancias de inmortalidad
+
+Cuando huelo el perfume de los crisantemos inevitablemente me transporto al cementerio de mi pueblo, los días de finados, enramando con mi madre las tumbas de la familia; el tacto del mármol arqueado de la tumba de mi abuela, las conversaciones, las lamparitas de aceite que quedaban encendidas por la noche y veía desde la azotea de mi casa. 
+
+El mocán era un gran alimento, tenía propiedades curativas, se usaba en el proceso de embalsamar momias. El mocán de nuestros jardines florece hacia noviembre-diciembre, dejando caer bajo él una alfombra de florecitas blancas, y despidiendo una fragancia tan intensa que llega a ser mareante. Los guanches  que llegaron a la isla tuvieron que descubrir el mocán, un árbol nuevo para ellos, y descubrir sus frutos, para qué servía, y a partir de ahí construir un imaginario práctico y simbólico que se iría transmitiendo y enriqueciendo generación a generación. ¿Cómo olía un bosque de mocanes en flor? ¿Qué imágenes llegaban a la mente de los guanches que visitaban este bosque, impacientes por la llegada de sus frutos?. Debía ser un olor asociado a la curación, al mundo de ultratumba, a la otra realidad más allá de la muerte. ¿Tenían una palabra para ese olor?
+
+
 ***
 
 ![Drago](images/specmontdrago.jpg)
