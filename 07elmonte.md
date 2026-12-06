@@ -46,7 +46,7 @@ Falta mucho trabajo y tener la paciencia necesaria para que la vegetación se de
 ### Mocán
 _Visnea mocanera_
 
-s un árbol endémico de Canarias y de Madeira, donde lo llaman mocano. En Tenerife se encuentra en el macizo de Anaga y el barranco de Agua García, donde los ejemplares centenarios conviven con laureles y viñáticos. En Gran Canaria es común en los reductos de laurisilva del norte, como los Tilos de Moya o Barranco de Guayadeque. En La Gomera en las zonas bajas que bordean el Parque Nacional de Garajonay. En El Hierro es históricamente famoso en la zona de El Mocanal, que debe su nombre precisamente a la abundancia de este árbol en el pasado.
+Es un árbol endémico de Canarias y de Madeira, donde lo llaman mocano. En Tenerife se encuentra en el macizo de Anaga y el barranco de Agua García, donde los ejemplares centenarios conviven con laureles y viñáticos. En Gran Canaria es común en los reductos de laurisilva del norte, como los Tilos de Moya o Barranco de Guayadeque. En La Gomera en las zonas bajas que bordean el Parque Nacional de Garajonay. En El Hierro es históricamente famoso en la zona de El Mocanal, que debe su nombre precisamente a la abundancia de este árbol en el pasado.
 
 Vive entre los 300 y 1000 metros de altitud, generalmente en riscos de bosque termófilo y en áreas bajas más secas de la laurisilva. En Canarias forma una asociación vegetal propia denominada monteverde seco o _Visneo mocanerae-Arbutetum canariensis_. Es un bosque denso de talla media, localizado por debajo del área de influencia de las nubes de los vientos alisios.
 
@@ -79,6 +79,9 @@ El uso medicinal de _Visnea mocanera_ siguió presente en la sociedad canaria tr
 La palabra mocán se considera un guanchismo, es decir, un vocablo de procedencia aborigen canaria que ha sobrevivido en el español de las islas.
 
 El árbol vive en todas las islas, excepto en Lanzarote, razón por la que su nombre ha quedado también en la toponimia de todas ellas. Más de 160 topónimos hemos registrado en el Archipiélago con este nombre, contabilizadas todas sus formas de variación morfológica. 
+
+![Toponimias mocan](images/2026toponimiamocan.jpg)
+&emsp;&emsp;_El Mocanal, El Hierro | Mocán, la Matanza, Tenerife | Barranco de los Mocanes, Valsequillo, Gran Canaria | Roque de la Mocana, Caldera de taburiente, La Palma._
 
 Predominan el término simple Mocán (con más de 80 registros) y el derivado Mocanero (con 40), con sus respectivos plurales Mocanes y Mocaneros. En la lengua común de varias islas se prefiere reservar el término mocán para la fruta y el de mocanero o mocanera para el árbol. Aparece también el colectivo Mocanal en estas islas, siendo en El Hierro muy común y uno de ellos el nombre de la principal población del norte de la isla: El Mocanal. Varios diminutivos se registran también: Mocanito y Mocanillo en Tenerife, Mocasita en El Hierro y Mocancitas, Mocancillo y Mocancillos. La forma singular, El Mocán, es un topónimo abundante como hito capaz por sí mismo de referir un punto del terreno. Hay casos singulares en la isla de El Hierro: el Mocán Oscuro, por el color de sus hojas, y el Mocán de la Sombra, por la frondosidad de sus ramas y por lo protectoras que eran para los que bajaban o subían por el Camino de Jinama. 
 
