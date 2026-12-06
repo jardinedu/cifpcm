@@ -514,7 +514,7 @@ Endémica de Canarias crece en barrancos, laderas y riscos de la zona central de
 
 _Pterocephalus_ del griego _pteron_, "ala o pluma", y _kephale_ "cabeza", en referencia a la forma plumosa de las flores. _dumetorus_ del latín _dumetum_ "matorral".
 
-Tiene un uso importante como planta ornamental debido a sus vistosas flores y su fácil cultivo. Cuatro años después de su plantación tuvo su pr9mera floración en verano de 2026.
+Tiene un uso importante como planta ornamental debido a sus vistosas flores y su fácil cultivo. Cuatro años después de su plantación tuvo su primera floración en verano de 2026.
 
 ![Flores del rosalito](images/jard11rosalitomayo2026.jpg)
 &emsp;&emsp;_Actualización mayo 2026: primera floración del rosalito_.
