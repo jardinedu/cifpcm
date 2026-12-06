@@ -55,7 +55,7 @@ Fue descrito, con base en la información proporcionada por el botánico escocé
 _Visnea_: nombre genérico que fue dedicado probablemente al comerciante ortugués llamado "De Visme", propietario de un jardín botánico.
 _Mocanera_: epíteto que deriva de su nombre popular en Canarias.
 
-Tiene frutos de 1 - 2 cm. de largo, de color morado, casi negro y muy brillante, cuya parte carnosa son sus sépalos acrescentes, de sabor dulce, algo astringente. Este árbol vive en las partes más soleadas de la laurisilva en donde sus frutos son consumidos en gran medida por cuervos o las palomas turqué. Para ello, los ingeniosos pájaros obtienen los frutos del propio árbol por el procedimiento de pinzarlos con el pico, cerrar las alas y arrancarlos con el peso de sus cuerpos. Esta dispersión de los frutos por animales se llama zoocoria.
+Tiene frutos de 1 - 2 cm. de largo, de color morado, casi negro y muy brillante, de sabor dulce, algo astringente. Este árbol vive en las partes más soleadas de la laurisilva en donde sus frutos son consumidos en gran medida por cuervos o las palomas turqué. Para ello, los ingeniosos pájaros obtienen los frutos del propio árbol por el procedimiento de pinzarlos con el pico, cerrar las alas y arrancarlos con el peso de sus cuerpos. Esta dispersión de los frutos por animales se llama zoocoria.
 
 Los guanches llamaban al fruto del mocán, "yoya", y lo usaban como alimento. En Madeira se utilizaba tradicionalmente para elaborar mermeladas y postres, 
 
@@ -64,10 +64,10 @@ Los guanches lo usaban en la elaboración del chacerquen (o charcequem), un jara
 
 ![Mocan varios](images/2026floraciondelmocan.jpg)
 
-> CAPITULO SEXTO
-Del traje que usaban y los manjares que comían
-> ...
+> CAPITULO SEXTO. Del traje que usaban y los manjares que comían
+
 > Miel de mocán
+
 > También tenían miel de una fruta, que llaman mocán, que son del tamaño y hechura de garbanzos: antes que maduren son muy verdes; cuando comienzan a madurar, se tornan colorados, y cuando del todo están maduros, están muy negros. Son dulces, y no se come dellos más del zumo: a éstos llaman los naturales yoya, y la miel dellos chacerquem. Hacíanla desta manera: cogían los mocanes muy maduros y poníanlos al sol tres o cuatro días, y martahajábanlos o quebrábanlos desmenuzándolos y echábanlos a cocer en agua hasta que se embebía y quedaba como arrope; y deste usaban como medicina para cámaras, que éstas y dolor de costado era la enfermedad más ordinaria que padecían; la manera de curarse era sangrándose de los brazos, cabeza o frente, con una tabona o pedernal.
 > <cite>― Fray Alonso de Espinosa Historia de Nuestra Señora de Candelaria. 1594.
 
