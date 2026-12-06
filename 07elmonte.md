@@ -111,6 +111,22 @@ _Pterocephalus dumetorus_
 ### Cruzadilla
 _Hypericum reflexum_
 
+La cruzadilla o hierba cruz es una especie endémica del archipiélago canario, presente en Tenerife, Gran Canaria y La Gomera, entre los 200-1.700 msnm., en un rango amplio entre el cardonal-tabaibal y el pinar. Es un arbusto siempreverde, leñoso, con pequeñas ramas erectas, muy ramificado y de pequeño tamaño, aunque pllegar a ser un arbusto. Una de sus características son sus hojas perfectamente opuestas, formando una cruz (decusadas), que crecen con helicoidalmente a lo largo del tallo. Hojas de color verde por el haz y una tonalidad más clara por el envés. Sus flores se agrupan en inflorescencias con un buen número de flores de pétalos amarillo pálido. 
+
+Se conocen tres variedades de esta especie. La var. _reflexum_, en La Gomera, Tenerife y Gran Canaria; la var. _leiocladum_, en Gran Canaria, diferenciada por sus ramas no tomentosas (es decir, con superficie cubierta de pelos finos y suaves, dándole una textura suave similar a la del pelaje), y la var. _myrtifolium_, en Tenerife y Gran Canaria, con hojas más pequeñas y estrechas.
+
+_Hypericum_ parece derivar del griego _hyperikon_: brezo bajo o pequeño brezo. _Reflexum_ por el latín "curvo hacia atrás", por la disposición de sus hojas en los tallos.
+
+La cruzadilla tiene un uso medicinal tradicional, que ha sido estudiado en las últimas décadas. Estas investigaciones son lentas, pero parecen respaldar muchos de los usos tradicionales de las plantas nativas de Canarias. El estudio [Evaluation of the analgesic and topical anti-inflammatory effects of _Hypericum reflexum_](https://www.sciencedirect.com/science/article/abs/pii/S0378874106000869), publicado en Journal of Ethnopharmacology, 2006, y realizado por varios autores y autoras de los Departamentos de Medicina Física y Farmacología(Facultad de Farmacia) y de Enfermería, E.U. de Enfermería y Fisioterapia, Universidad de La Laguna. "investiga los efectos analgésicos y antiinflamatorios tópicos de la infusión, el extracto metanólico y las fracciones de la parte aérea en floración de _Hypericum reflexum_...""
+
+> Diversas especies del género *Hypericum* (Hypericaceae) se han utilizado en la medicina popular desde la antigüedad para tratar numerosas enfermedades. En particular, *Hypericum perforatum* L. (conocida popularmente como hierba de San Juan) se ha empleado durante mucho tiempo para diversas afecciones, incluyendo heridas cutáneas, eccemas, así como trastornos gastrointestinales y psicológicos. En años recientes, la actividad antidepresiva de esta planta ha sido demostrada en diversos estudios experimentales y clínicos. Otras especies del género _Hypericum_* presentan efectos antidepresivos, analgésicos, antiinflamatorios, antioxidantes, antimicrobianos y cicatrizantes. En la medicina popular de las Islas Canarias, las infusiones preparadas a partir de las flores, hojas y frutos de diversas especies del género *Hypericum* se han utilizado desde hace mucho tiempo para el tratamiento de heridas y úlceras externas, así como agentes sedantes, diuréticos, vermífugos, antihistéricos y antidepresivos
+
+Ya en 1989 se publicó en Journal of Ethnopharmacology [New contribution to the ethnopharmacological study of the canary islands](https://www.sciencedirect.com/science/article/abs/pii/0378874189900470) por 6 autores y autoras del Departamento de Farmacognosia y Farmacodinamia, Facultad de Farmacia, Universidad de La Laguna. En ese listado se incluyen:
+
+> 155 especies utilizadas con fines medicinales en las Islas Canarias. Estas especies se han recopilado en 13 tablas según su uso medicinal principal, indicando además otros posibles usos populares. Hemos elaborado un breve inventario de las frecuencias de las aplicaciones medicinales más importantes. Esta nueva recopilación pone de manifiesto, una vez más, el uso tradicional de los recursos fitoterapéuticos por parte de la población canaria, así como las amplias posibilidades que ofrece la flora de las Islas Canarias para la investigación fitoquímica y farmacológica.
+
+Entre esas plantas hay más de una docena de las existentes en nuestros jardines, entre ellas: _Neochamaelea pulverulenta, Salvia canariensis, Argyranthemum frutescens, Jasminum odoratissimum, Teucrium heterophyllum, Semele androgyna, Arbutus canariensis, Marcetella moquiniana, Dracaena draco, Hypericum reflexum, Kleinia neriifolia_.
+
 ***
 
 ![Faro](images/specmontfaro.jpg)
