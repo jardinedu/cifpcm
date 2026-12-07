@@ -74,7 +74,7 @@ Los guanches lo usaban en la elaboración del chacerquen (o charcequem), un jara
 El uso medicinal de _Visnea mocanera_ siguió presente en la sociedad canaria tras la conquista europea en el siglo xv. Los frutos y hojas eran aprovechados por sus propiedades antiinflamatorias, estomacales, cicatrizantes, nutritivas y para curar llagas y heridas. El uso medicinal también se extendía a Madeira, donde las hojas se utilizaban para curar heridas y como agente antiulceroso.
 
 
-#### El nombre
+##### El nombre
 
 La palabra mocán se considera un guanchismo, es decir, un vocablo de procedencia aborigen canaria que ha sobrevivido en el español de las islas.
 
@@ -86,7 +86,7 @@ El árbol vive en todas las islas, excepto en Lanzarote, razón por la que su no
 Predominan el término simple Mocán (con más de 80 registros) y el derivado Mocanero (con 40), con sus respectivos plurales Mocanes y Mocaneros. En la lengua común de varias islas se prefiere reservar el término mocán para la fruta y el de mocanero o mocanera para el árbol. Aparece también el colectivo Mocanal en estas islas, siendo en El Hierro muy común y uno de ellos el nombre de la principal población del norte de la isla: El Mocanal. Varios diminutivos se registran también: Mocanito y Mocanillo en Tenerife, Mocasita en El Hierro y Mocancitas, Mocancillo y Mocancillos. La forma singular, El Mocán, es un topónimo abundante como hito capaz por sí mismo de referir un punto del terreno. Hay casos singulares en la isla de El Hierro: el Mocán Oscuro, por el color de sus hojas, y el Mocán de la Sombra, por la frondosidad de sus ramas y por lo protectoras que eran para los que bajaban o subían por el Camino de Jinama. 
 
 
-#### Fragancias de inmortalidad
+##### Fragancias de inmortalidad
 
 Cuando huelo el perfume de los crisantemos inevitablemente me transporto al cementerio de mi pueblo, los días de finados, enramando con mi madre las tumbas de la familia; el tacto del mármol arqueado de la tumba de mi abuela, las conversaciones, las lamparitas de aceite que quedaban encendidas por la noche y veía desde la azotea de mi casa. 
 
@@ -128,7 +128,7 @@ El estudio [La ilustración científica de la Dracaena draco de Canarias (1576-1
 ![Drago ilustraciones](images/jard04ilustracionesdrago.jpg)
 &emsp;&emsp;_El Bosco, El jardín de las delicias, 1500-1505. | Sergent-Marceau, 1832, para Histoire Naturelle des Îles Canaries. | Marianne North, Drago San Juan de la Rambla, 1875._
 
-**Dragos de Gran Canaria**
+##### Dragos de Gran Canaria
 En Gran Canaria hay algunos dragos silvestres. Después de tantos siglos, se identificó, en 1990, una nueva especie denomina drago de Gran Canaria _Dracaena tamaranae_. 
 El hallazgo de esta especie es para mí una historia casi increíble: se cuenta [en este artículo](https://pellagofio.es/islas/naturaleza-y-territorio/flora-y-fauna/la-primera-floracion-veinte-anos-despues/). Actualmente deben quedar alrededor de 70-80 ejemplares silvestres en la isla, además de otros en el Jardín Canario, de semillas recolectadas. 
 
@@ -167,7 +167,7 @@ Puede usarse como ornamental en zonas bajas y de medianías. Su cultivo es muy f
 El nombre del género _Hypericum_ deriva del griego _hyper_, "sobre", y eikon, "icono" o "aparición". Se creía que las plantas de este nombre tenían la capacidad de proteger contra los espíritus malignos.
 Nombres que quizá se relacionan con esta planta son: Granadilla: pueblo en el Sur de Tenerife, Granadillos; un caserío de Betancuria en Fuerteventura. 
 
-**El granadillo como exótica invasora**:
+##### El granadillo como exótica invasora:
 Como algo bastante peculiar en una especie proveniente de unas pequeñas islas en el Atlántico, esta especie se encuentra asilvestrada, y se ha convertido en exótica invasora en varios lugares del planeta, lugares tan lejanos como [a lo largo de la costa de California y en Hawaii](https://www.invasiveplantatlas.org/subject.html?sub=5734#maps); el sur y suroeste de Australia; Nueva Zelanda; [Sudáfrica](https://www.sciencedirect.com/science/article/pii/S0254629921004786) (Ciudad del Cabo, Hermanus y Gqeberha).
 
 ![Granadillo como invasora](images/jard11granadilloinvasora.jpg)
