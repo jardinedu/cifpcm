@@ -64,9 +64,12 @@ El estudio [La ilustración científica de la Dracaena draco de Canarias (1576-1
 ![Drago ilustraciones](images/jard04ilustracionesdrago.jpg)
 &emsp;&emsp;_El Bosco, El jardín de las delicias, 1500-1505. | Sergent-Marceau, 1832, para Histoire Naturelle des Îles Canaries. | Marianne North, Drago San Juan de la Rambla, 1875._
 
-**Dragos de Gran Canaria**
-En Gran Canaria hay algunos dragos silvestres. Después de tantos siglos, se identificó, en 1990, una nueva especie denomina drago de Gran Canaria _Dracaena tamaranae_. 
-El hallazgo de esta especie es para mí una historia casi increíble: se cuenta [en este artículo](https://pellagofio.es/islas/naturaleza-y-territorio/flora-y-fauna/la-primera-floracion-veinte-anos-despues/). Actualmente deben quedar alrededor de 70-80 ejemplares silvestres en la isla, además de otros en el Jardín Canario, de semillas recolectadas. 
+##### Dragos de Gran Canaria
+En Gran Canaria hay algunos dragos silvestres. Después de tantos siglos en que solo se había identificado una especie de drago (_Dracaena draco_) se identificó, en 1990, una nueva especie denomina drago de Gran Canaria _Dracaena tamaranae_. 
+El hallazgo de esta nueva especie es para mí una historia casi increíble: se cuenta [en este artículo](https://pellagofio.es/islas/naturaleza-y-territorio/flora-y-fauna/la-primera-floracion-veinte-anos-despues/). Actualmente deben quedar alrededor de 70-80 ejemplares silvestres en la isla, además de otros en el Jardín Canario, de semillas recolectadas. 
+
+ACTUALIZACIÓN:
+Un censo realizado en 2024 por el investigador Rafael Almeida contabilizó 76 dragos silvestres, de los que solo 12 eran adultos reproductores. Un problema grave es que el drago de Gran Canaria apenas consigue regenerarse de forma natural, por lo que se necesita mejorar las condiciones de los lugares donde crecen y favorecer la aparición de nuevos dragos, además de mantener el seguimiento de los que todavía sobreviven. En los últimos años se han plantado algo más de 400 dragos, 144 figuran como consolidados. En marzo de 2026 el Gobierno de Canarias aprobó un plan de recuperación para intentar alcanzar al menos 300 ejemplares, estableciendo cuatro núcleos de población adicionales a los existentes.
 
 Un artículo interesante:  [Los dragos del archipiélago canario](https://www.rinconesdelatlantico.es/num6/lector.php?id=142) por Rafael S. Almeida, en la revista Rincones del Atlántico.
 
