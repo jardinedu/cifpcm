@@ -465,7 +465,7 @@ Puede usarse como ornamental en zonas bajas y de medianías. Su cultivo es muy f
 El nombre del género _Hypericum_ deriva del griego _hyper_, "sobre", y eikon, "icono" o "aparición". Se creía que las plantas de este nombre tenían la capacidad de proteger contra los espíritus malignos.
 Nombres que quizá se relacionan con esta planta son: Granadilla: pueblo en el Sur de Tenerife, Granadillos; un caserío de Betancuria en Fuerteventura. 
 
-**El granadillo como exótica invasora**:
+##### El granadillo como exótica invasora:
 Como algo bastante peculiar en una especie proveniente de unas pequeñas islas en el Atlántico, esta especie se encuentra asilvestrada, y se ha convertido en exótica invasora en varios lugares del planeta, lugares tan lejanos como [a lo largo de la costa de California y en Hawaii](https://www.invasiveplantatlas.org/subject.html?sub=5734#maps); el sur y suroeste de Australia; Nueva Zelanda; [Sudáfrica](https://www.sciencedirect.com/science/article/pii/S0254629921004786) (Ciudad del Cabo, Hermanus y Gqeberha).
 
 ![Granadillo como invasora](images/jard11granadilloinvasora.jpg)
