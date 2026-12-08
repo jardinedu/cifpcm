@@ -90,6 +90,8 @@ Predominan el término simple Mocán (con más de 80 registros) y el derivado Mo
 
 Cuando huelo el perfume de los crisantemos inevitablemente me transporto al cementerio de mi pueblo, los días de finados, enramando con mi madre las tumbas de la familia; el tacto del mármol arqueado de la tumba de mi abuela, las conversaciones, las lamparitas de aceite que quedaban encendidas por la noche y veía desde la azotea de mi casa. 
 
+![Momias guanches](images/2026momiasguanches.jpg)
+
 El mocán era un gran alimento, tenía propiedades curativas, se usaba en el proceso de embalsamar momias. El mocán de nuestros jardines florece hacia noviembre-diciembre, dejando caer bajo él una alfombra de florecitas blancas, y despidiendo una fragancia tan intensa que llega a ser mareante. Los guanches  que llegaron a la isla tuvieron que descubrir el mocán, un árbol nuevo para ellos, y descubrir sus frutos, para qué servía, y a partir de ahí construir un imaginario práctico y simbólico que se iría transmitiendo y enriqueciendo generación a generación. ¿Cómo olía un bosque de mocanes en flor? ¿Qué imágenes llegaban a la mente de los guanches que visitaban este bosque, impacientes por la llegada de sus frutos?. Debía ser un olor asociado a la curación, al mundo de ultratumba, a la otra realidad más allá de la muerte. ¿Tenían una palabra para ese olor?
 
 
