@@ -133,19 +133,45 @@ Tina Modotti, italiana, tuvo una relación profunda con México, donde desarroll
 ***
 
 ![Agapanto](images/specplaagapanto.jpg)
+_Ilustración de: The Botanical Register, una revista ilustrada hortícola de la primera mitad del siglo XIX._
 
 ### Agapanto
 _Agapanthus praecox_
 
 Ilustración: The Botanical Register. Posteriormente conocido como Edwards's Botanical Register fue una revista ilustrada hortícola que se editó desde 1815 hasta 1847.
 
+Agapanto es una planta de jardín popular en todo el mundo, especialmente en climas mediterráneos. Es originaria del Cabo de Buena Esperanza en Sudáfrica. 
+
+El nombre Agapanthus procede de las palabras griegas _agape_, amor y _anthos_, flor, por lo que significa "flor del amor". En países de habla inglesa se la conoce como "African Lily" o "Blue Lily", en afrikáans es "bloulelie" o "agapant", en xhosa se la llama "isicakathi" y en zulú, "ubani". En español recibe varios nombres, tales como "lirio africano", "flor del amor", "tuberosa azul", si bien el más popular es "agapanto".
+
+Son especies sumamente adaptables, rústicas y de fácil cultivo, razón por la que se las utiliza mucho en parques y jardines de bajo mantenimiento. La época de floración es fines de primavera y verano. La especie se ha naturalizado en Australia, Nueva Zelanda, las islas Sorlingas, Madeira, las islas Canarias, Cádiz, Eritrea, Etiopía, isla de Santa Elena, isla Norfolk, México, Honduras, Costa Rica y Tristán de Acuña.
+
+El género _Agapanthus_ fue establecido por Charles Louis L'Héritier en 1788. Desde su creación, la inclusión del género en una determinada familia ha sido materia de debate. Durante décadas Agapanthus fue dispuesto en la familia _Liliaceae_, luego fue trasladado a la familia _Amaryllidaceae_ y más tarde nuevamente trasladado, a la familia _Alliaceae_. 
+Actualmente, mediante caracteres como el contenido de ADN nuclear, color y vitalidad del polen y estudios morfológicos, se considera que hay sólo dos especies perennifolias (_A. africanus_ y _A. praecox_) y cuatro especies caducifolias (_A. campanulatus, A. caulescens, A. coddii_ y _A. inapertus_), lo que hace un total de 6 especies.
 
 ***
 
-![Agapanto](images/specplalirios.jpg)
+![Lirio](images/specplalirios.jpg)
 
 ### Lirio
 _Iris pallida_
+
+El _Iris pallida_ (lirio pálido o lirio de Dalmacia) es una planta perenne rizomatosa de la familia de las iridáceas, muy valorada tanto en jardinería como en la alta perfumería, Es originaria de la costa dálmata (Croacia), aunque se ha naturalizado ampliamente en otras regiones. Crece a partir de un rizoma. Su tallo alcanza una altura de entre 50 y 80 cm. Presenta hojas de color verde azulado con forma de espada, de 40 a 50 cm de longitud y entre 2,5 y 3 cm de anchura. La inflorescencia, que aparece en mayo o junio, tiene forma de abanico y consta de dos o tres flores, generalmente de un tono que va del púrpura pálido al blanquecino. 
+
+Se reconocen tres subespecies de _Iris pallida_ como especies: _Iris pallida_ subsp. _cengialti_ (con flores de color púrpura intenso), originaria de Eslovenia y zonas adyacentes de Italia; _Iris pallida* subsp. _illyrica_ de la costa norte de Dalmacia; e _Iris pallida_ subsp. _pseudopallida_, de la costa sur de Dalmacia.
+
+Vincent van Gogh pintó la famosa serie de pinturas sobre lirios (Les Iris) en mayo de 1889 y mayo de 1890 en el jardín del asilo de Saint-Rémy-de-Provence, Francia. Se se suele identificar a los lirios que pintó como el Iris pallida o el Iris germanica. Van Gogh asociaba los lirios con Japón, donde los lirios eran un motivo habitual en el arte. Aunque hoy vemos los lirios de Van Gogh de un tono azul intenso, originalmente eran violetas y púrpuras, el color natural característico del Iris pallida y sus híbridos mediterráneos. En la pintura del MET vemos que la pared pálida detrás del ramo originalmente era de color rosa y las flores tenían un tono más violáceo. El pigmento rojo (laca de geranio), mezclado con azul cobalto y azul ultramar, se ha degradado, cambiando los colores. 
+
+![Iris Van Gogh](images/2026irisvangogh.jpg)
+&emsp;&emsp;_Iris. Vincent van Gogh, 1890. The Metropolitan Museum of Art_
+
+En la industria cosmética el iris es considerada una de las materias primas más exclusivas y costosas, conocida como el "oro azul". La esencia no proviene de la flor, sino del rizoma (raíz subterránea). Se necesitan tres años de cultivo antes de la cosecha y otros dos o tres años de secado y envejecimiento. Durante este tiempo se desarrollan moléculas responsables de su fragancia (ironas). Se necesitan varias toneladas de rizomas para 500kg de rizoma seco, que se destila para producir 1kg de manteca de iris ("orris butter"), de aroma empolvado, mantequilloso, amaderado y con matices florales que recuerdan a la violeta. Dependiendo se su pureza el valor de ese kilogramo puede oscilar entre 40.000 y 100.000 euros. Ejemplos de perfumes basados en esta esencia: _Iris Pallida Extrait 6_ de Guerlain o _Iris Pallida_ de Marie Jeanne
+
+![Iris perfumeria](images/2026irisperfumeria.jpg)
+&emsp;&emsp;_Iris en flor en la Toscana, 2025 | Perfumes de Guerlain y Marie Jeanne basados en la esencia de iris_
+
+La Toscana, en Italia, es uno de los principales centros de producción de iris. Ahí se le llama _giaggiolo_ y es el emblema histórico de la ciudad de Florencia. Su cultivo es una labor agrícola prácticamente artesanal. El ciclo completo desde la plantación hasta que el rizoma está listo para la destilación dura alrededor de seis años.  Durante los tres años que permanece bajo tierra, la planta apenas requiere cuidados salvo deshierbes manuales. Cada primavera, entre finales de abril y mediados de mayo, las colinas toscanas se tiñen de tonos azul violáceo. Aunque la flor es muy vistosa, para el agricultor es secundaria: todo el valor económico está bajo tierra.
+
 
 
 ***
