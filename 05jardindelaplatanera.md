@@ -113,8 +113,7 @@ _aethiopica_: (de Etiopía), deriva del hecho que en los tiempos de Linneo, que 
 
 La línea elegante y curvilínea de esta planta, casi escultórica, la convirtió en motivo recurrente en el Art Nouveau y Déco y en tema de pinturas y fotografías. 
 
-*_Mexico as Muse_. México como musa.*
-
+##### _Mexico as Muse_. México como musa.
 Tomo prestado el título de la [exposicón de 2007 en el San Francisco Museum of Modern Art](https://www.tfaoi.org/aa/6aa/6aa406.htm) para mostrar pinturas y fotos sobre las zantedeschias, unidas por México, amistades y afinidades políticas. 
 
 ![Pinturas de calas](images/2026calaspinturas.jpg)
@@ -126,7 +125,7 @@ Diego Rivera está fotografiado ante "La vendedora de alcatraces", una pintura s
 &emsp;&emsp;_Tina Modotti | Imogen Cunningham_
 
 
-Tina Modotti, italiana, tuvo una relación profunda con México, donde desarrolló su obra fotográfica más influyente (viajó allí con Edward Weston, de quien aprendió fotografía), se sumó al activismo de izquierda (estuvo afiliadfa al Partido Comunista mexicano) y vivió allí gran parte de su vida: se integró en el ambiente cultural y político del Renacimiento mexicano, junto a artistas como Diego Rivera, Frida Kahlo, Siqueiros, Orozco y Manuel Álvarez Bravo, a quien influyó a su vez. Imogen Cunningham conoció a Frida Kahlo en San Franciso donde la retrató, escribiendo: "Esta fotografía representa a una mujer cuyo trabajo admiro enormemente, ¡más de lo que admiro a su marido!"; fotografió plantas y flores en la década de 1920, en primeros planos muy cerrados, trabajando con sus estructura geométricas, fotografías que influyeron luego en Edward Weston (más tarde los dos estarían en la fundación del grupo f/64), a quien le hizo una impresionante serie de fotos junto a Margrethe Mather, pero ese es otro tema. 
+Tina Modotti, italiana, tuvo una relación profunda con México, donde desarrolló su obra fotográfica más influyente (viajó allí con Edward Weston, de quien aprendió fotografía), se sumó al activismo de izquierda (estuvo afiliadfa al Partido Comunista mexicano) y vivió allí gran parte de su vida: se integró en el ambiente cultural y político del Renacimiento mexicano, junto a artistas como Diego Rivera, Frida Kahlo, Siqueiros, Orozco y Manuel Álvarez Bravo, a quien influyó a su vez. Imogen Cunningham conoció a Frida Kahlo en San Franciso donde la retrató, escribiendo: _"Esta fotografía representa a una mujer cuyo trabajo admiro enormemente, ¡más de lo que admiro a su marido!"_; fotografió plantas y flores en la década de 1920, en primeros planos muy cerrados, trabajando con sus estructura geométricas, fotografías que influyeron luego en Edward Weston (más tarde los dos estarían en la fundación del grupo f/64), a quien le hizo una impresionante serie de fotos junto a Margrethe Mather, pero ese es otro tema. 
 
 ***
 
