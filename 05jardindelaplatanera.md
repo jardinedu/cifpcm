@@ -104,6 +104,30 @@ La azucena de México es una especie de planta bulbosa perteneciente a la famili
 ### Cala
 _Zantyedeschia aethiopica_
 
+La planta conocida comúnmente como cala es una planta perenne herbácea de origen sudafricano, de la familia de las aráceas.
+
+Tiene un rizoma oblongo y grueso del que surgen raíces de hasta 15 cm de largo. Produce numerosas hojas de color verde brillante basales, sagitadas (en forma de flecha) y con un largo peciolo. Las inflorescencias erectas se llaman espádices, pueden medir de 4 a 18 cm de largo y están envueltas por una espata (bráctea modificada) blanca de forma acampanada. En las variedades pueden ser de diversos colores. Se cultiva como planta ornamental o para flor cortada por sus vistosas espatas de color blanco. Toda la planta es tóxica, ya que contiene cristales de oxalato de calcio, y su savia puede ser irritante. Tiene muchos nombres comunes como cala, alcatraz (que significa cucurucho, en México), lirio de agua, calla lily, lily of the Nile, arum d’Ethiopie, cala-branca, etc.
+
+_Zantedeschia_: nombre genérico por el médico y botánico italiano Giovanni Zantedeschi 
+_aethiopica_: (de Etiopía), deriva del hecho que en los tiempos de Linneo, que la describió con el nombre _Calla aethiopica_, Etiopía indicaba toda la región de África centro meridional, no solo el actual país.
+
+La línea elegante y curvilínea de esta planta, casi escultórica, la convirtió en motivo recurrente en el Art Nouveau y Déco y en tema de pinturas y fotografías. 
+
+*_Mexico as Muse_. México como musa.*
+
+Tomo prestado el título de la [exposicón de 2007 en el San Francisco Museum of Modern Art](https://www.tfaoi.org/aa/6aa/6aa406.htm) para mostrar pinturas y fotos sobre las zantedeschias, unidas por México, amistades y afinidades políticas. 
+
+![Pinturas de calas](images/2026calaspinturas.jpg)
+&emsp;&emsp;_Diego Rivera | Tamara de Lempicka | Georgia O'keeffe_
+
+Diego Rivera está fotografiado ante "La vendedora de alcatraces", una pintura suya de 1938, por Manuel Álvarez Bravo, fotógrafo mexicano con quien tuvo una larga amistad y colaboración. Álvarez Bravo también conoció a Tina Modotti, y de hecho heredó su cámara de fotos cuando ella fue deportada de México. Tamara de Lempicka, pintora netamente Art Déco, trabajó en Europa, pero al final de su vida se trasladó a México, sus cenizas fueron esparcidas sobre el volcán Popocatépetl. Georgia O'Keeffe, pintora establecida en Nuevo México, conoció a Frida Kahlo y Diego Rivera en Nueva York, y con Frida surgió una estrecha amistad, se escribieron cartas durante décadas.
+
+![Fotos de calas](images/2026calasfotos.jpg)
+&emsp;&emsp;_Tina Modotti | Imogen Cunningham_
+
+
+Tina Modotti, italiana, tuvo una relación profunda con México, donde desarrolló su obra fotográfica más influyente (viajó allí con Edward Weston, de quien aprendió fotografía), se sumó al activismo de izquierda (estuvo afiliadfa al Partido Comunista mexicano) y vivió allí gran parte de su vida: se integró en el ambiente cultural y político del Renacimiento mexicano, junto a artistas como Diego Rivera, Frida Kahlo, Siqueiros, Orozco y Manuel Álvarez Bravo, a quien influyó a su vez. Imogen Cunningham conoció a Frida Kahlo en San Franciso donde la retrató, escribiendo: "Esta fotografía representa a una mujer cuyo trabajo admiro enormemente, ¡más de lo que admiro a su marido!"; fotografió plantas y flores en la década de 1920, en primeros planos muy cerrados, trabajando con sus estructura geométricas, fotografías que influyeron luego en Edward Weston (más tarde los dos estarían en la fundación del grupo f/64), a quien le hizo una impresionante serie de fotos junto a Margrethe Mather, pero ese es otro tema. 
+
 ***
 
 ![Agapanto](images/specplaagapanto.jpg)
