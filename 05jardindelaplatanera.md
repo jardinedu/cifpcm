@@ -100,6 +100,32 @@ _Hippeastrum reginaex_
 
 La azucena de México es una especie de planta bulbosa perteneciente a la familia de las amarilidáceas. Se distribuye por el sur de América tropical.
 
+La azucena de México o lirio mexicano es una especie de planta bulbosa de la familia de las amarilidáceas. El género _Hippeastrum_ incluye alrededor de 90 especies naturales y centenares de híbridos ornamentales desarrollados por horticultores. Su distribución natural abarca regiones tropicales y subtropicales de América Central y Sudamérica, especialmente Brasil, Perú, Bolivia y las estribaciones andinas. Muchas especies viven en sabanas cálidas, bosques abiertos o ambientes con alternancia de estaciones húmedas y secas.
+
+Descrita por Carl Linnaeus en 1759 como _Amaryllis reginae_, fue la especie tipo del género. William Herbert, botánico del siglo XIX que fue una autoridad en las amarilidáceas, se dio cuenta de que a pesar de que son superficialmente similares estas plantas sudamericanas no estaban estrechamente relacionadas con las azucenas de enero o azucenas del Cabo (_Amaryllis belladonna_). Por esta razón, Herbert las separó del género Amaryllis y acuñó un nuevo nombre genérico.
+
+_Hippeastrum_: nombre genérico que deriva del griego, creado por el botánico William Herbert a partir de _hippeus_ (“caballero” o “jinete”) y _astron_ (“estrella”). El significado aproximado sería "estrella del caballero". _reginae_: "reina" en latín.
+
+Desde el punto de vista botánico, ecológico y biogeográfico, _Amaryllis_ e _Hippeastrum_ son géneros claramente distintos, con historias evolutivas diferentes y adaptaciones ecológicas casi opuestas. Sin embargo, se arrastran dos siglos de confusión y se siguen llamando “amarilis” a lo que son especies e híbridos de _Hippeastrum_. La historia de la confusión comenzó en los siglos XVIII y XIX, cuando los naturalistas europeos empezaron a importar bulbosas exóticas desde África y América. Durante un tiempo, muchas especies americanas fueron clasificadas erróneamente dentro de _Amaryllis_. Más tarde, los estudios taxonómicos demostraron que constituían un grupo diferente. 
+
+Las especies de _Hippeastrum_ evolucionaron en ecosistemas donde el frío apenas existe. Por ello toleran mal las heladas y prosperan en ambientes cálidos y luminosos. La planta mantiene una estrategia más típica de las bulbosas tropicales: crecimiento rápido durante la estación favorable y reposo temporal cuando disminuyen las lluvias. _Hippeastrum_ suele producir entre dos y seis flores muy grandes, a veces de más de veinte centímetros de diámetro. Los híbridos modernos han sido seleccionados precisamente por el gigantismo floral.
+
+
+***
+
+![Azucena](images/specplatazucena.jpg)
+_Les Liliacées de Pierre-Joseph Redouté, 1807_
+
+### Azucena
+_Amaryllis belladonna_
+
+El género _Amaryllis_ contiene una única especie aceptada: Amaryllis belladonna. Su área de origen se encuentra en la región del Cabo, en Sudáfrica. Allí domina un clima mediterráneo: inviernos suaves y lluviosos, veranos secos y cálidos. La planta evolucionó para sobrevivir a ese régimen climático. Su estrategia ecológica le hace entrar en reposo subterráneo como bulbo durante el verano. Con las primeras lluvias del otoño produce rápidamente los tallos florales antes incluso que las hojas. Esta floración “desnuda” explica uno de sus nombres populares: “dama desnuda”. Así la planta aprovecha la humedad inicial de otoño, evita competir por recursos con el desarrollo foliar, y hace que las flores sean muy visibles para los polinizadores. Después de la floración aparecen las hojas largas en forma de cinta, que realizan la fotosíntesis durante el invierno húmedo y almacenan reservas para el año siguiente.
+
+_Amaryllis belladonna_ produce racimos de flores pequeñas, delicadas y elegantes.
+
+Los bulbos de azucena están plantados en octubre 2026, así que llegaron tarde para la floración. Hay que esperar a 2027 para saber si vamos a tener azucenas  y en qué mes.
+
+
 ***
 
 ![Cala](images/specplatcala.jpg)
