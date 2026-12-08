@@ -53,10 +53,10 @@ _(Algunos datos se han obtenido de "Ramón Díaz Hernández: [Sobre el paisaje d
 
 ![Malanga](images/specplamalanga.jpg)
 
-### Malanga, oreja de elefente
+### Malanga, oreja de elefante
 _Xanthosoma sagittifolium_
 
-El género _Xanthosoma_ es de origen americano desde México hasta Brasil, y se le considera una de las plantas cultivadas más antiguas del mundo, actualmente su cultivo se concentra en la zona del Caribe. En Puerto Rico es uno de los cultivos más antiguos heredados de los aborígenes Arawak.Esta especie fue dispersada posteriormente al sudeste de Asia, donde hoy se cultiva más superficie que en su tierra natal, las islas del Pacífico y África donde fue introducida durante el siglo XIX, el macal ya era un cultivo importante en Centroamérica, Colombia, Venezuela y Antillas en la época del descubrimiento de América.
+El género _Xanthosoma_ es de origen americano desde México hasta Brasil, y se le considera una de las plantas cultivadas más antiguas del mundo, actualmente su cultivo se concentra en la zona del Caribe. En Puerto Rico es uno de los cultivos más antiguos heredados de los aborígenes Arawak. Esta especie fue dispersada posteriormente al sudeste de Asia (donde hoy se cultiva más superficie que en su tierra natal), las islas del Pacífico y África donde fue introducida durante el siglo XIX, el macal ya era un cultivo importante en Centroamérica, Colombia, Venezuela y Antillas en la época del descubrimiento de América.
 
 El género fue descrito por Schott en Meletemata Botanica 19, 1832. El nombre genérico _Xanthosoma_ proviene del griego _xanthos_, amarillo + _soma_, cuerpo, y significa: "de cuerpo amarillo", por el color en el estigma, en el tejido de los rizomas, o en el tejido de los tallos. El nombre específico _sagittifolia_ significa "con hojas en forma de flecha". 
 
@@ -79,8 +79,11 @@ _Acanto en junio 2026_
 _Acanthus mollis_
 
 Es un arbusto de grandes hojas brillantes y espinosas y con una floración muy elegante en espiga, de altas flores blancas y lilas.
-Las tres especies de acanto son nativas del centro y este de la región mediterránea, adaptada desde la antigüedad en el cultivo de jardines, y ahora naturalizada y cultivada prácticamente en todo el mundo.
-Se describió y publicó por vez primera en Species Plantarum, en 1753 por Carlos Linneo.
+Las tres especies de acanto son nativas del centro y este de la región mediterránea, adaptada desde la antigüedad en el cultivo de jardines, y ahora naturalizada y cultivada prácticamente en todo el mundo. Se describió y publicó por vez primera en _Species Plantarum_, en 1753 por Carlos Linneo.
+
+Acanto viene del latín _acanthus_ y este del griego antiguo _ákanthos_, "planta espinosa", por los bordes espinosos de sus hojas.
+
+Por su resistencia y capacidad de rebrotar tras periodos secos o de descanso, en la Grecia clásica se asoció con la vida eterna y la inmortalidad, apareciendo con frecuencia en monumentos funerarios.
 
 Tiene usos medicinales pero sobre todo, presencia en el arte. El motivo de la hoja de acanto como elemento decorativo se remonta a la antigua Grecia y Roma. Según el arquitecto romano Vitruvio, un escultor griego llamado Calímaco (siglo V a.C.) lo inventó para el capitel de estilo corintio tras ver crecer una planta de acanto a través de una cesta colocada sobre la tumba de una niña, copiando esa forma para crear un nuevo tipo de capitel. A lo largo de los siglos, este elegante diseño de hojas apareció en capiteles de columnas corintias, frisos, tallas de madera y otros elementos. Con múltiples variantes se utiliza en las épocas griega, romana, bizantina, y en toda la historia de la arquitectura hasta los neoclasicismos, el _nouveau_ y _deco_, etc. 
 La revista Espores dedicó un artículo al [acanto en el arte](https://espores.org/es/es-plantas/el-acanto-en-el-arte/)
@@ -155,7 +158,7 @@ Un ejemplar de esta especie apareció espontáneamente. Ha florecido varias vece
 
 Su hábitat es el tabaibal-cardonal, bosque termófilo, lavas históricas y recientes. Forma parte de los matorrales del piso basal. Con mucha frecuencia se le puede observar recolonizando bancales de cultivos abandonados, zonas roturadas y antropizadas donde puede formar amplios inciensales.
 
-Tiene unas hojas de color blanquecino-plateado, con un olor muy fuerte y característico al rozarlas y unas inflorescencias densas y alargadas con flores muy pequeñas de color amarillo-dorado o amarillo marrón. Es una planta muy utilizada en la medicina popular y se le atribuyen numerosas propiedades medicinales.
+Tiene unas hojas de color blanquecino-plateado, con un olor muy fuerte y característico al rozarlas y unas inflorescencias densas y alargadas con flores muy pequeñas de color amarillo-dorado. Es una planta muy utilizada en la medicina popular y se le atribuyen numerosas propiedades medicinales.
 
 ***
 
