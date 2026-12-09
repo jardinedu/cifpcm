@@ -198,7 +198,48 @@ En la industria cosmética el iris es considerada una de las materias primas má
 
 La Toscana, en Italia, es uno de los principales centros de producción de iris. Ahí se le llama _giaggiolo_ y es el emblema histórico de la ciudad de Florencia. Su cultivo es una labor agrícola prácticamente artesanal. El ciclo completo desde la plantación hasta que el rizoma está listo para la destilación dura alrededor de seis años.  Durante los tres años que permanece bajo tierra, la planta apenas requiere cuidados salvo deshierbes manuales. Cada primavera, entre finales de abril y mediados de mayo, las colinas toscanas se tiñen de tonos azul violáceo. Aunque la flor es muy vistosa, para el agricultor es secundaria: todo el valor económico está bajo tierra.
 
+_Ilustración de "Figures of Plants in the Gardeners Dictionary"_
 
+***
+
+![Watsonia](images/specplatwatsonia.jpg)
+
+### Watsonia
+_Watsonia borbonica_
+
+_Watsonia_ (conocida comúnmente como lirio del Cabo o varita de San José) es un género de plantas bulbosas originarias de Sudáfrica, La especie más cultivada es la _Watsonia borbonica_. El género es endémico del sur de África, con su mayor diversidad concentrada en la región florística del Cabo Occidental (Sudáfrica), un ecosistema caracterizado por inviernos lluviosos y veranos secos.
+
+Perteneciente a la familia de las iridáceas (_Iridaceae_), desarrolló órganos subterráneos de reserva llamados cormos, una especie de bulbo redondeado y aplanado envuelto por una túnica fibrosa, que le permiten sobrevivir a las sequías estivales y a los incendios naturales del matorral sudafricano (fynbos), brotando con fuerza tras las lluvias. El cormo, que sirve de Órgano de reserva y de reproducción, se agota durante la floración; después produce de uno a tres cormos nuevos, justo por encima, que sustituyen al anterior y aseguran la reproducción de la planta.
+
+El género fue descrito formalmente por el botánico escocés Philip Miller en 1758, en su obra _Figures of Plants in the Gardeners Dictionary_. Miller bautizó el género en honor a Sir William Watson (1715–1787), un destacado médico, físico y botánico inglés que fue fundamental para introducir y difundir el sistema de clasificación binomial de Carlos Linneo en el Reino Unido. A partir del siglo XIX, gracias a la hibridación y a la resistencia de sus varas florales, la _Watsonia_ se convirtió en una planta ornamental muy apreciada en jardines de clima mediterráneo y templado de todo el mundo, tanto para macizos como para flor cortada.
+
+Debido a su facilidad para reproducirse por semillas y cormos, algunas especies (como _Watsonia meriana_) se escaparon de cultivo y se han naturalizado —e incluso convertido en especies invasoras— en regiones con climas similares al sudafricano, como Australia, Nueva Zelanda, California y partes de la península ibérica y Canarias. 
+
+#####  Figures of Plants in the Gardeners Dictionary.
+_Figures of the most Beautiful, Useful, and Uncommon Plants described in the Gardeners Dictionary_ (abreviada en botánica como Fig. Pl. Gard. Dict.) es una monumental obra ilustrada del siglo XVIII publicada por el botánico escocés Philip Miller entre 1755 y 1760 en Londres. Es, de alguna manera, el Anexo con imágenes de su famoso tratado de horticultura, _The Gardeners Dictionary_, mostrando plantas exóticas, medicinales o singulares cultivadas en el Jardín Botánico de Chelsea (Chelsea Physic Garden), del cual Miller era jardinero jefe. Los dibujos fueron tomados directamente del natural por los mejores artistas botánicos de la época, destacando Georg Dionysius Ehret (considerado uno de los mayores ilustradores botánicos de la historia y cuñado de Miller), además de John Sebastian Miller (Johann Mueller) y Richard Lancake. 
+
+El frontispicio de _The Gardeners Dictionary_, la obra madre, por así decirlo, es una escena barroca llena de simbolismo botánico, y también de colonialismo botánico: Sentada frente a un invernadero clásico y bajo un gran árbol, una figura (Britania) representa la ciencia y la horticultura británica recibiendo los frutos del mundo. Varias figuras alegóricas (de la Ciencia, la Industria y la Naturaleza) le ofrecen una cornucopia rebosante de flores, frutas exóticas y plantas traídas de las colonias y expediciones ultramarinas. En primer plano aparecen herramientas de jardinería de la época.
+
+
+[_Figures of Plants_...](https://bibdigital.rjb.csic.es/idurl/1/13254), en dos tomos, se puede consultar en la biblioteca digital de Real Jardín Botánico.
+
+![Chelsea PG](images/2026chelseapg.jpg)
+&emsp;&emsp;_Plano del Jardín Botánico de Chelsea | Frontispicio de The Gardeners Dictionary | Lámina de Digitalis canariensis_
+
+Dentro de las 300 láminas grabadas que componen el libro solo hay un endemismo de Canarias: _Digitalis canariensis_ (Cresta de gallo o Gibalbera). La mayoría de las plantas del archipiélago cultivadas en el Jardín Botánico de Chelsea fueron descritas solo en el texto del diccionario principal (_The Gardeners Dictionary_) y no llegaron a grabarse en lámina. 
+
+- Un motivo: la falta de floración, el ejemplo del drago:
+
+Philip Miller explica detalladamente en _The Gardeners Dictionary_ cómo cultivaba el árbol del drago (_Draco arbor_) a partir de semillas llegadas desde Canarias y Cabo Verde. Como el clima de Londres es demasiado frío para que sobreviva a la intemperie en invierno, Miller lo mantenía en maceta dentro de los invernaderos calefactados del Chelsea Physic Garden, que contaban con los primeros sistemas de calefacción de Inglaterra. El propio Miller dejó escrito que, aunque tenía ejemplares sanos creciendo en Chelsea, en el clima inglés tardaban muchísimos años en alcanzar el tamaño y la madurez necesarios para emitir su vara floral y sus frutos, razón por la cual no llegó a retratarlo en _Figures of Plants_, donde solo ilustraba especies en plena floración o fructificación.
+
+- Otro motivo, cronológico: faltaron unos pocos años:
+
+La escasez de láminas canarias en esta obra de 1755–1760 tiene también una razón cronológica: la recolección sistemática de flora endémica de Tenerife y Gran Canaria para los jardines ingleses no comenzó hasta 1773–1775, cuando el cazador de plantas escocés Francis Masson (enviado por los Jardines de Kew) exploró el archipiélago y envió a Londres decenas de especies (tajinastes, cinerarias, bejeques, etc.) que serían ilustradas décadas después en obras como _Curtis's Botanical Magazine_ o _Hortus Kewensis_.
+
+![Chelsea PG 2](images/2026chelseapgdrago.jpg)
+&emsp;&emsp;_Jardín Botánico de Chelsea: Dracaena draco resistiendo los inviernos de Londres | Invernadero de las Islas Atlánticas: se pueden distinguir, quizá, algunos verodes, una bencomia, un cardoncillo, una lavanda_
+
+Hoy en día el Chelsea Physic Garden sigue conservando ejemplares jóvenes de _Dracaena draco_. También hay un parterre exterior y un invernadero de las Islas Atlánticas.
 
 ***
 ![Incienso](images/specpincienso.jpg)
