@@ -144,6 +144,20 @@ Oficialmente el drago es el símbolo vegetal oficial de la isla de Tenerife. Obv
 
 ***
 
+![Magarza](images/specmontmagarzas.jpg)
+
+### Margarita / Magarza
+_Argyranthemum frutescens_
+
+Nativa de las Islas Canarias, ha ido estableciéndose en esta zona, transportada por el viento o por los pájaros. Ir cuidando de las pequeñas magarzas nacidas junto a otras hierbas adventicias, desyerbando a su alrededor, regándolas, podándolas tras una primerea flroación, esparciendo sus semillñas, ha sido un trabajo de algo más de un año.
+
+La magarza canaria llegó a Inglaterra, transportada por algún botánico para la colección de la reina Mary II en el [palacio de Hampton Court](https://www.hrp.org.uk/hampton-court-palace/whats-on/hampton-court-gardens/national-plant-collections/) ya en el siglo XVI, luego a Holanda, Francia etc, y desde entonces se han desarrollado (y siguen desarrollándose y patentándose) miles de cultivares con todo tipo de tamaños, colores y adaptaciones a otros climas. 
+Su familia, las _Asteraceae_, está formada por unas 24 especies de Canarias y Madeira.
+
+Su nombre _Argyranthemum_ procede del griego _argyros_, "plateado" y _anthemom_ "planta de flor", aludiendo a sus flores radiantes pálidas. _Frutescens_ del latín frutescere, que significa "echar o producir vástagos o renuevos" como referencia a su ramificación exuberante.
+
+***
+
 ![Gildana](images/specmontgildana.jpg)
 
 ### Gildana
