@@ -198,11 +198,10 @@ En la industria cosmética el iris es considerada una de las materias primas má
 
 La Toscana, en Italia, es uno de los principales centros de producción de iris. Ahí se le llama _giaggiolo_ y es el emblema histórico de la ciudad de Florencia. Su cultivo es una labor agrícola prácticamente artesanal. El ciclo completo desde la plantación hasta que el rizoma está listo para la destilación dura alrededor de seis años.  Durante los tres años que permanece bajo tierra, la planta apenas requiere cuidados salvo deshierbes manuales. Cada primavera, entre finales de abril y mediados de mayo, las colinas toscanas se tiñen de tonos azul violáceo. Aunque la flor es muy vistosa, para el agricultor es secundaria: todo el valor económico está bajo tierra.
 
-_Ilustración de "Figures of Plants in the Gardeners Dictionary"_
-
 ***
 
 ![Watsonia](images/specplatwatsonia.jpg)
+_Ilustración de "Figures of Plants in the Gardeners Dictionary"_
 
 ### Watsonia
 _Watsonia borbonica_
@@ -234,12 +233,13 @@ Philip Miller explica detalladamente en _The Gardeners Dictionary_ cómo cultiva
 
 - Otro motivo, cronológico: faltaron unos pocos años:
 
-La escasez de láminas canarias en esta obra de 1755–1760 tiene también una razón cronológica: la recolección sistemática de flora endémica de Tenerife y Gran Canaria para los jardines ingleses no comenzó hasta 1773–1775, cuando el cazador de plantas escocés Francis Masson (enviado por los Jardines de Kew) exploró el archipiélago y envió a Londres decenas de especies (tajinastes, cinerarias, bejeques, etc.) que serían ilustradas décadas después en obras como _Curtis's Botanical Magazine_ o _Hortus Kewensis_.
+La escasez de láminas canarias en esta obra de 1755–1760 tiene también una razón cronológica: la recolección sistemática de flora endémica de Tenerife y Gran Canaria para los jardines ingleses no comenzó hasta 1773–1775, cuando el cazador de plantas escocés Francis Masson (enviado por los Jardines de Kew) exploró el archipiélago y envió a Londres decenas de especies (tajinastes, cinerarias, bejeques, etc.) que serían ilustradas décadas después en obras como _Curtis's Botanical Magazine_ o _Hortus Kewensis_. 
+
+Hoy en día el Chelsea Physic Garden sigue conservando ejemplares jóvenes de _Dracaena draco_. También hay un parterre exterior y un invernadero de las Islas Atlánticas.
 
 ![Chelsea PG 2](images/2026chelseapgdrago.jpg)
 &emsp;&emsp;_Jardín Botánico de Chelsea: Dracaena draco resistiendo los inviernos de Londres | Invernadero de las Islas Atlánticas: se pueden distinguir, quizá, algunos verodes, una bencomia, un cardoncillo, una lavanda_
 
-Hoy en día el Chelsea Physic Garden sigue conservando ejemplares jóvenes de _Dracaena draco_. También hay un parterre exterior y un invernadero de las Islas Atlánticas.
 
 ***
 ![Incienso](images/specpincienso.jpg)
