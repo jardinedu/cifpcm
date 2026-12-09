@@ -223,9 +223,7 @@ _Picconia excelsa_
 
 _Picconia excelsa_, o palo blanco, es una especie de árbol o a veces arbusto siempreverde de aspecto parecido al laurel, perteneciente a la familia Oleaceae
 
-Florece entre febrero y julio.
-
-Es una especie nativa en Canarias, estando presente en todas las islas excepto Lanzarote, en Fuerteventura es escasa. Es un árbol majestuoso, de un bello verdor y con una característica corteza gris blanquecina: en los ejemplares jóvenes y adultos es de color pardo muy claro, salpicada de lenticelas grandes bilobuladas poco prominentes y muy separadas de color blanco, de ahí su nombre vulgar. Se reconoce fácilmente por tener hojas opuestas dos a dos, glabras (es decir, lisas, sin vellosidad) y sin agallas o glándulas, como otras especies de la laurisilva. Tiene pequeñas flores blancas con cuatro lóbulos profundos y dos estambres grandes con anteras amarillas muy visibles. El fruto es una drupa carnosa pequeña que pasa de verde a negro azulado al madurar, muy parecida a una aceituna (ambos pertenecen a la familia _Oleaceae_)
+Es una especie nativa en Canarias, estando presente en todas las islas excepto Lanzarote, en Fuerteventura es escasa. Es un árbol majestuoso, de un bello verdor y con una característica corteza gris blanquecina: en los ejemplares jóvenes y adultos es de color pardo muy claro, salpicada de lenticelas grandes bilobuladas poco prominentes y muy separadas de color blanco, de ahí su nombre vulgar. Se reconoce fácilmente por tener hojas opuestas dos a dos, glabras (es decir, lisas, sin vellosidad) y sin agallas o glándulas, como otras especies de la laurisilva. Florece entre febrero y julio con pequeñas flores blancas con cuatro lóbulos profundos y dos estambres grandes con anteras amarillas muy visibles. El fruto es una drupa carnosa pequeña que pasa de verde a negro azulado al madurar, muy parecida a una aceituna (ambos pertenecen a la familia _Oleaceae_)
 
 Tiene un porte muy variable según el emplazamiento que ocupe en el monteverde. En los lugares más húmedos, dentro de la laurisilva y del fayal brezal, puede llegar a alcanzar e incluso superar los 12 metros de altura y un diámetro entre los 40 a 60 cm, con en estos enclaves presenta un follaje verde oscuro y muy denso. En las zonas más soleadas, su porte es arbustivo, entre los 4 y 6 metros, en este caso su follaje presenta un color verde más claro y es frecuente observar en los ejemplares varios troncos delgados: este es el caso del paloblanco de nuestros jardines.
 
@@ -246,6 +244,7 @@ Una ruta sencilla es el ascenso por el Sitio de Interés Científico del Barranc
 ![Ruta paloblancos](images/2026paloblancoruta.jpg)
 
 [Subida Barranco Ruiz- La Vera, en Wikiloc](https://es.wikiloc.com/rutas-senderismo/subida-barranco-ruiz-la-vera-222769642)
+
 Punto de inicio y final. Área Recreativa del Barranco de Ruiz (junto al km 44,6 de la carretera TF-5, en el límite entre Los Realejos y San Juan de la Rambla). Se realiza de ida y vuelta por el mismo trazado. Unos 3,5km. de recorrido, con un desnivel importante de 330m. Duración aproximada: 1,5 a 2,5 horas con paradas para observación botánica.
 Al ganar altura desde el fondo del barranco hacia las paredes de la ladera de Tigaiga, el paisaje cambia rápidamente de tabaibales y vegetación rupícola (asentada en las paredes) a un reducto relíctico de monteverde. Hay que fijarse en los ejemplares de corteza grisácea clara y hojas opuestas brillantes que crecen junto a laureles, barbusanos, follaos y fayas en las zonas más soleadas de las laderas.
 
