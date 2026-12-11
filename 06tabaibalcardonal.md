@@ -7,6 +7,8 @@ feature_image:
 
 ![separador asterisco verde](images/bseparadorverde1000px.jpg)
 
+![Esquema de especies malpais](images/esquemamalpais.jpg)
+
 # 6. Tabaibal-Cardonal
 
 ![Tabaibal cardonal](images/jard16tabaibalcardonal1.png)
@@ -22,6 +24,113 @@ En la foto vemos lo que debió ser el inicio de la infección: el grupo de acali
 El terreno ha quedado a cero. Considerando su orientación, insolación y la posibilidad de que permanezca la plaga, la idea es ubicar aquí los cardones que voy a retirar del Pabellón 4 porque tendrán unas condiciones más adecuadas a lo que necesitan. Esos cardones serán el centro de un pequeño reducto de tabaibal-cardonal: cardones, tabaibas dulces, cardoncillo, orijama, cornical, todo ello sobre una cobertura de zahorra (jable), que mantenga la humedad del suelo y evite en parte las malas hierbas y en poco tiempo haga que este conjunto de especies no necesite riegos ni más cuidados que alguna limpieza anual.
 
 ![Tabaibal cardonal especies](images/jard16cincoespecies.jpg)
+
+***
+
+## ESPECIES NATIVAS DE CANARIAS
+
+![Cardon](images/specmalcardon.jpg)
+
+### Cardón
+_Euphorbia canariensis_
+
+
+***
+
+![Magarza](images/specmalmagarza.jpg)
+
+### Magarza
+_A, frutescens_
+
+
+***
+
+![Tabaiba dulce](images/specmaltabaibadulce.jpg)
+
+### Tabaiba dulce
+_Euphorbia balsamifera_
+
+***
+
+![T amarga](images/specmaltabaibaamarga.jpg)
+
+### Tabaiba amarga
+_Euphorbia lamarckii_
+
+***
+
+![Cornical](images/specmalcornical.jpg)
+
+### Cornical
+_Periploca laevigata_
+
+***
+
+![Salado](images/specmalsalado.jpg)
+
+### Salado
+_S. sericea_
+
+
+***
+
+![Orijama](images/specmalorijama.jpg)
+
+### Orijama
+_N. pulverulenta_
+
+
+***
+
+![Cardoncillo](images/specmalcardoncillo.jpg)
+
+### Cardoncillo
+_Ceropegia fusca_
+
+
+***
+
+![Ratonera](images/specmalratonera.jpg)
+
+### Ratonera
+_F. angustifolia_
+
+
+
+***
+***
+
+
+## ESPECIES NO NATIVAS DE CANARIAS
+
+![Palmera W](images/specmalblanco.jpg)
+
+### Palmera washingtonia
+_Washingtonia filifera_
+
+
+***
+
+![Jacaranda](images/specmalblanco.jpg)
+
+### Jacaranda
+_Jacaranda mimosifolia_
+
+
+***
+
+![Datura](images/specmaldatura.jpg)
+
+### Datura
+_Datura_
+
+
+
+
+***
+
+
+
 
 [INICIO](https://jardinedu.github.io/cifpcm/inicio) | [ÍNDICE DE JARDINES](https://jardinedu.github.io/cifpcm/jardines) | [BIBLIOGRAFÍA-REFERENCIAS-APÉNDICES](https://jardinedu.github.io/cifpcm/biblio) | [PROYECTO2026](https://jardinedu.github.io/cifpcm/proyecto2026) | [VISUAL](https://jardinedu.github.io/cifpcm/visual) | [NOTAS](https://jardinedu.github.io/cifpcm/notas)
 
