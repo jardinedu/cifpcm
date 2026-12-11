@@ -34,6 +34,7 @@ El terreno ha quedado a cero. Considerando su orientación, insolación y la pos
 ### Cardón
 _Euphorbia canariensis_
 
+![Esquejes de cardón](images/2026cardon5esquejes.jpg)
 
 ***
 
