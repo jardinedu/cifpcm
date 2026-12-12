@@ -21,9 +21,11 @@ En la foto vemos lo que debió ser el inicio de la infección: el grupo de acali
 
 ![Plaga](images/jard16plagaacalifas.jpg)
 
-El terreno ha quedado a cero. Considerando su orientación, insolación y la posibilidad de que permanezca la plaga, la idea es ubicar aquí los cardones que voy a retirar del Pabellón 4 porque tendrán unas condiciones más adecuadas a lo que necesitan. Esos cardones serán el centro de un pequeño reducto de tabaibal-cardonal: cardones, tabaibas dulces, cardoncillo, orijama, cornical, todo ello sobre una cobertura de zahorra (jable), que mantenga la humedad del suelo y evite en parte las malas hierbas y en poco tiempo haga que este conjunto de especies no necesite riegos ni más cuidados que alguna limpieza anual.
+El terreno ha quedado a cero. Considerando su orientación, insolación y la posibilidad de que permanezca la plaga, la idea es ubicar aquí los cardones que voy a retirar del Pabellón 4 porque tendrán unas condiciones más adecuadas a lo que necesitan. Esos cardones serán el centro de un pequeño reducto de tabaibal-cardonal propio de los malpaíses: cardones, tabaibas dulces, cardoncillo, orijama, cornical, todo ello sobre una cobertura de zahorra (jable), que mantenga la humedad del suelo y evite en parte las malas hierbas y en poco tiempo haga que este conjunto de especies no necesite riegos ni más cuidados que alguna limpieza anual.
 
 ![Tabaibal cardonal especies](images/jard16cincoespecies.jpg)
+
+##### Malpaís
 
 Un malpaís es un terreno volcánico de coladas de lava solidificada con superficie irregular, abrupta, árida y cortante, improductivo para la agricultura y difícil de transitar, de ahí su nombre. Con el paso del tiempo, cientos o miles de años, estos territorios van siendo colonizados inicialmente por líquenes y flora adaptada a la aridez, como tabaibas y cardones.
 
@@ -121,8 +123,7 @@ Forma parte de ambientes nitrófilos y antropizados creciendo en bordes de camin
 _Forsskaolea_: por el botánico sueco Peter Forsskål.
 _angustifolia_: del latín _angustus_, que significa "estrecha" y _folius_, que significa "follaje", es decir, con hojas angostas. Se diferencia así de las especies continentales africanas y asiáticas del mismo género, cuyas hojas son más anchas y redondeadas.
 
-El género fue bautizado por Carlos Linneo en 1764 en honor a uno de sus discípulos más brillantes, el naturalista sueco-finlandés Pehr Forsskål.
-Pehr Forsskål estudió ciencias naturales bajo la tutela directa de Carlos Linneo. Con 27 años escribió y publicó _Reflexiones sobre las libertades civiles_, en el que defendía la libertad de expresión, la abolición de la censura previa y el acceso público a los documentos oficiales. El gobierno sueco prohibió el panfleto y confiscó los ejemplares. Tras esto se integró como botánico y zoólogo en la Expedición Real Danesa a Arabia (1761–1767).
+El género fue bautizado por Carlos Linneo en 1764 en honor a uno de sus discípulos más brillantes, el naturalista sueco-finlandés **Pehr Forsskål**, quien estudió ciencias naturales bajo su tutela directa, siendo uno de sus 17 "apóstoles" o alumnos que llevaron a cabo expediciones botánicas y zoológicas por todo el mundo. Con 27 años escribió y publicó _Reflexiones sobre las libertades civiles_, en el que defendía la libertad de expresión, la abolición de la censura previa y el acceso público a los documentos oficiales. El gobierno sueco prohibió el panfleto y confiscó los ejemplares. Tras esto se integró como botánico y zoólogo en la **Expedición Real Danesa a Arabia** (1761–1767).
 
 ##### La Expedición
 
@@ -137,7 +138,7 @@ Forsskål trabajó recolectando miles de muestras de plantas, peces del mar Rojo
 
 Niebuhr dedicó los años siguientes a ordenar y publicar los diarios y notas de sus compañeros fallecidos. En 1775 editó las obras póstumas de Forsskål: _Flora Ægyptiaco-Arabica_ (que describía cerca de 2.000 especies vegetales) y _Descriptiones Animalium_. Las ilustraciones botánicas y zoológicas están en un volumen complementario separado _Icones rerum naturalium_ (1776).Antes de que Niebuhr regresara, algunos pliegos de herbario enviados por Forsskål desde Oriente llegaron a manos de Carlos Linneo. Conmovido por la muerte de su joven discípulo, Linneo creó en 1764 el género botánico _Forsskaolea_, eligiendo una planta áspera y resistente de las zonas árida para simbolizar el carácter indomable de su alumno: _Forsskaolea tenacissima_ a partir de las semillas que Forsskål le envió desde Egipto y que germinaron en el jardín botánico de Upsala. El pariente canario de está planta sería descrito años después como _Forsskaolea angustifolia_. 
 
-La ratonera se se describió científicamente por Retzius en 1783, a partir de las muestras recolectadas en Canarias por el explorador británico Francis Masson, enviado en una expedición por la Macaronesia por los Reales Jardines Botánicos de Kew, quien recogió ejemplares en la isla de Tenerife en 1778. Otros botánicos recogieron _Forsskaolea angustifolia_ en Canarias en el siglo XIX, como Philip Barker Webb, Sabin Berthelot y Eugène Bourgeau.
+La ratonera se describió científicamente por Retzius en 1783, a partir de las muestras recolectadas en Canarias por el explorador británico Francis Masson, enviado en una expedición por la Macaronesia por los Reales Jardines Botánicos de Kew, quien recogió ejemplares en la isla de Tenerife en 1778. Otros botánicos recogieron _Forsskaolea angustifolia_ en Canarias en el siglo XIX, como Philip Barker Webb, Sabin Berthelot y Eugène Bourgeau.
 
 ![Forskaoleas](images/2026forskaangus.jpg)
 &emsp;&emsp;_Distribución de las especies de Forskaolea | Pliego de Bourgeau de la F. angustifolia._
