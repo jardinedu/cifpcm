@@ -25,6 +25,20 @@ El terreno ha quedado a cero. Considerando su orientación, insolación y la pos
 
 ![Tabaibal cardonal especies](images/jard16cincoespecies.jpg)
 
+Un malpaís es un terreno volcánico de coladas de lava solidificada con superficie irregular, abrupta, árida y cortante, improductivo para la agricultura y difícil de transitar, de ahí su nombre. Con el paso del tiempo, cientos o miles de años, estos territorios van siendo colonizados inicialmente por líquenes y flora adaptada a la aridez, como tabaibas y cardones.
+
+El término malpaís es un canarismo nacido durante la conquista de las islas en el siglo XV a partir de la influencia del francés antiguo. A principios del siglo XV, las expediciones lideradas por los franceses Jean de Béthencourt y Gadifer de la Salle utilizaron las expresiones mauvais pays ("mal país" o "tierra mala") y fort pays ("tierra dura") en sus crónicas para describir el fondo escarpado y de lava del barranco de Pozo Negro, en Fuerteventura, que dificultaba enormemente su avance. Los colonos de Canarias adoptaron la expresión para nombrar una realidad geográfica volcánica que no existía en la Península. En el año 1500 ya aparece plenamente integrada en documentos oficiales y repartimientos de tierras en Tenerife. La abundancia de estos terrenos y su uso cotidiano en el habla popular generaron variantes fonéticas, como malpéis, malpéi, malpái o maipés (esta última muy característica de Gran Canaria, como el Maipés de Agaete). Con la colonización americana, los canarios y españoles llevaron el término al Nuevo Mundo para designar paisajes volcánicos similares (como el Monumento Nacional El Malpaís en Nuevo México o diversas zonas de México y El Salvador). Hoy es un término geológioo.
+
+- Ejemplos de malpaíses en Canarias: Malpaís de Güímar y Malpaís de Rasca en Tenerife, Malpaís de La Arena en Fuerteventura, Malpaís de La Corona y Malpaís de Timanfaya en Lanzarote, Malpaís de La Restinga en El Hierro, Maipés de Agaete en Gran Canaria.
+
+Los primeros organismos en asentarse sobre la roca volcánica fría son los líquenes, tiñéndola de tonos blancos, verdes y anaranjados. Descomponen lentamente la lava para crear los primeros milímetros de suelo fértil. Luego llegarán plantas adaptadas a la escasa pluviometría, altas temperaturas y aire cargado de sal. El cardón (_Euphorbia canariensis_) es un elemento icónico: sus tallos carnosos y con aristas funcionan como depósitos de agua y sus hojas se han convertido en espinas. Las tabaibas dulce y amarga (_Euphorbia balsamifera_ y _E. lamarckii_) pierden sus hojas durante los meses más secos del verano para ahorrar energía y retener humedad y con las primeras lluvias del invierno desarrollan rápidamente hojas, flores y frutos. El cardoncillo (_Ceropegia fusca_), de tallos grises también está en letargo gran parte del año y en los meses de (escasas) lluvias desarrolla ramas nuevas, flores y frutos. El cornical (Periploca laevigata) se refugia entre los tallos de los cardones. El balo (_Plocama pendula_) tiene raíces que profundizan varios metros buscando humedad. En las zonas más próximas al mar se establecen plantas resistentes a la sal como la lechuga de mar (_Astydamia latifolia_) y la siempreviva (_Limonium pectinatum_). Hay una fauna importante, casi invisible: reptiles, que que actúan como dispersores de semillas al alimentarse de los frutos de las tabaibas, balos, etc. Más del 80 % de los insectos y arácnidos de los malpaíses son endémicos. Muchos viven exclusivamente ligados a una sola planta, o habitan en los tubos volcánicos. Por último hay aves y aves marinas como la pardela cenicienta.
+
+![Malpais de Guimar](images/2026malpaisdeguimar.jpg)
+&emsp;&emsp;_Malpaís de Güímar, ejemplo de un malpaís costero en estado puro. Al fondo, el cono volcánico de Montaña Grande, origen del campo de lavas. | Franja de arenas y su recorrido desde la playa._
+
+En el Malpaís de Güímar la zona de arenas donde la lava queda cubierta por depósitos de arena fina y clara, con origen en depósitos submarinos de arena organógena, arrastrada por las corrientes a la playa y por el viento hacia el interior del malpaís. Este fenómeno transforma el paisaje volcánico en un ecosistema dunar costero muy singular con especies adaptadas a suelos sueltos y móviles, como la aulaga, el cerrillo y gramíneas, y alberga fauna que polinizando todo el territorio contribuye a la alta biodiversidad y el equilibrio ecológico.
+
+
 ***
 
 ## ESPECIES NATIVAS DE CANARIAS
@@ -94,7 +108,41 @@ _Ceropegia fusca_
 ![Ratonera](images/specmalratonera.jpg)
 
 ### Ratonera
-_F. angustifolia_
+_Forsskaolea. angustifolia_
+
+La especie _F. angustifolia_, también conocida en las Islas Canarias como hierba ratonera, ratonera o ratonera picona (en referencia a los pelos rígidos y espinas marginales que cubren sus hojas y tallos, que hace que se adhiera con facilidad a la ropa y a la piel, es endémica de las Islas y único representante del género. Es una especie pionera y altamente adaptable a condiciones de aridez, insolación elevada y suelos pobres o alterados. Planta herbácea que puede llegar a pequeño arbusto de hasta 1 metro de altura. Su tallo es leñoso y muy ramificado desde la base, presentando un color rojizo o morado; la distribución de sus hojas es alterna, siendo la morfología de las mismas estrecha, lanceolada, aserrada y bordes espinosos. De color verde bastante vivo en el haz y un verde más apagado en el envés. Tiene inflorescencias axilares con flores rosadas y de pequeño tamaño.
+
+Los estudios sobre usos farmacológicos populares de la flora de Canarias recogen su empleo en infusión (febrífuga, sudorífica, diurética y para afecciones pulmonares o urinarias) y en uso tópico (cataplasmas del jugo machacado para desinfectar, cicatrizar y cortar hemorragias). Con la llegada de la medicina moderna, los antibióticos y el abandono progresivo de la agricultura de secano en favor del sector servicios y el turismo, el uso práctico de la planta decayó drásticamente. Las infusiones de ratonera fueron reemplazadas por fármacos comerciales en los hogares, quedando su conocimiento relegado a las generaciones de mayor edad en entornos rurales. 
+
+A partir de la década de 1980, investigadores de la Universidad de La Laguna (como Pedro Luis Pérez de Paz, José Jaén Otero o Victoriano Darias) iniciaron una labor urgente de rescate documental. Recopilaron los testimonios orales antes de que desaparecieran, fijando por escrito las recetas, dosis y aplicaciones tradicionales de la planta. Estudios recientes de microbiología en la Universidad de La Laguna han confirmado que sus extractos poseen actividad antifúngica y antimicrobiana real, dando respaldo científico a su histórico uso como desinfectante de heridas y remedio contra infecciones.
+
+Forma parte de ambientes nitrófilos y antropizados creciendo en bordes de caminos, carreteras, en terrenos de cultivo abandonados, en barranqueras de conos volcánicos, suelos erosionados, terrenos pedregosos, escombrera, etc. No está presente en bosques densos y en la cumbre. 
+
+_Forsskaolea_: por el botánico sueco Peter Forsskål.
+_angustifolia_: del latín _angustus_, que significa "estrecha" y _folius_, que significa "follaje", es decir, con hojas angostas. Se diferencia así de las especies continentales africanas y asiáticas del mismo género, cuyas hojas son más anchas y redondeadas.
+
+El género fue bautizado por Carlos Linneo en 1764 en honor a uno de sus discípulos más brillantes, el naturalista sueco-finlandés Pehr Forsskål.
+Pehr Forsskål estudió ciencias naturales bajo la tutela directa de Carlos Linneo. Con 27 años escribió y publicó _Reflexiones sobre las libertades civiles_, en el que defendía la libertad de expresión, la abolición de la censura previa y el acceso público a los documentos oficiales. El gobierno sueco prohibió el panfleto y confiscó los ejemplares. Tras esto se integró como botánico y zoólogo en la Expedición Real Danesa a Arabia (1761–1767).
+
+##### La Expedición
+
+Impulsada por el teólogo alemán Johann David Michaelis, la misión buscaba recolectar manuscritos orientales, catalogar la flora y fauna y cartografiar la región para comprender mejor el contexto histórico de la Biblia fue la primera expedición científica multidisciplinar en Oriente Medio. Estaba compuesto por seis miembros con perfiles complementarios: Pehr Forsskål como naturalista, un cartógrafo y astrónomo (Carsten Niebuhr), un filólogo (Frederik Christian von Haven), un médico (Christian Carl Kramer), un dibujante (Georg Wilhelm Baurenfeind) y un escolta (Lars Berggren).
+
+Zarparon de Copenhague en enero de 1761 rumbo a Constantinopla, pasaron casi un año en Egipto, luego en la mítica Arabia Felix (actual Yemen). El viaje estuvo plagado de tensiones personales dificultades logísticas y brotes constantes de enfermedades. 
+
+![Forskaal y la expedicion](images/2026forskaal.jpg)
+&emsp;&emsp;_Mapa del recorrido | Pehr Forsskål | Jerim, donde muró de paludismo | Dibujos de Baurenfeind_
+
+Forsskål trabajó recolectando miles de muestras de plantas, peces del mar Rojo, insectos y aves. En mayo de 1763 falleció Von Haven de malaria en Moca, y apenas dos meses después, en julio de 1763, murió el propio Pehr Forsskål en Yemen a los 31 años, víctima del paludismo. Poco después murieron el dibujante, el médico y el escolta. De los seis solo sobrevivió el cartógrafo Carsten Niebuhr. Parte del problema fue la rigidez cultural del grupo: viajaban por Egipto y Yemen vistiendo pelucas empolvadas, casacas de lana pesada, espadas ceremoniales y botas altas, asándose bajo el sol tropical para mantener su estatus de enviados reales. Cuando todos sus compañeros murieron, Niebuhr quemó su ropa occidental, se dejó crecer la barba, adoptó el turbante y la túnica árabe y comenzó a comer arroz y dátiles locales, logrando sobrevivir cuatro años más hasta volver a a Copenhague en 1767 tras cruzar India, Persia y Mesopotamia.
+
+Niebuhr dedicó los años siguientes a ordenar y publicar los diarios y notas de sus compañeros fallecidos. En 1775 editó las obras póstumas de Forsskål: _Flora Ægyptiaco-Arabica_ (que describía cerca de 2.000 especies vegetales) y _Descriptiones Animalium_. Las ilustraciones botánicas y zoológicas están en un volumen complementario separado _Icones rerum naturalium_ (1776).Antes de que Niebuhr regresara, algunos pliegos de herbario enviados por Forsskål desde Oriente llegaron a manos de Carlos Linneo. Conmovido por la muerte de su joven discípulo, Linneo creó en 1764 el género botánico _Forsskaolea_, eligiendo una planta áspera y resistente de las zonas árida para simbolizar el carácter indomable de su alumno: _Forsskaolea tenacissima_ a partir de las semillas que Forsskål le envió desde Egipto y que germinaron en el jardín botánico de Upsala. El pariente canario de está planta sería descrito años después como _Forsskaolea angustifolia_. 
+
+La ratonera se se describió científicamente por Retzius en 1783, a partir de las muestras recolectadas en Canarias por el explorador británico Francis Masson, enviado en una expedición por la Macaronesia por los Reales Jardines Botánicos de Kew, quien recogió ejemplares en la isla de Tenerife en 1778. Otros botánicos recogieron _Forsskaolea angustifolia_ en Canarias en el siglo XIX, como Philip Barker Webb, Sabin Berthelot y Eugène Bourgeau.
+
+![Forskaoleas](images/2026forskaangus.jpg)
+&emsp;&emsp;_Distribución de las especies de Forskaolea | Pliego de Bourgeau de la F. angustifolia._
+
+Los [pliegos históricos de Forsskaolea angustifolia](https://www.gbif.org/occurrence/1056139716#location) recolectados en Canarias en el siglo XIX por Eugène Bourgeau en mayo de 1855 (en GUímar) se pueden ver en el Herbario del Natural History Museum, Londres.
 
 
 
