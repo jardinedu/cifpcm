@@ -82,14 +82,105 @@ Oficialmente el drago es el símbolo vegetal oficial de la isla de Tenerife. Obv
 ### Cardón
 _Euphorbia canariensis_
 
-Tenemos dos ejemplares de cardón, aproximadamente de unos 30 años de edad.
-Aunque la primera impresión es que es un cactus, no es así, es de otro grupo de plantas, las euforbias. Las espinas que vemos en el cardón son en realidad hojas transformadas en defensas. Su savia es una especie de látex blanco, tóxico e irritante para la piel y -mucho cuidado- para los ojos.
-Florece a principios de verano, con unas curiosas flores rojas, como cápsulas exóticas, que a finales del verano ya son frutos y los días de calor estallan para lanzar las semillas a distancia, un sistema de esparcir semillas muy singular (y con nombre también singular: autocoria).
+En este jardín dos ejemplares de cardón, aproximadamente de unos 30 años de edad. 
 
-Euphorbos era el nombre del médico del rey Juba II, que escribió sobre botánica y dio este nombre al género. 
-La palabra deriva del griego _eu-_ ‘bueno’, y _-phorbe_ ‘pasto o forraje’, por lo que _Euphorbos_ tendría el significado de ‘bien alimentado’. _Canariensis_, por las Canarias, aunque hay más euforbias en las Islas.
+El cardón canario (Euphorbia canariensis) es una especie endémica que evolucionó hace unos 8 millones de años y se ha convertido en un símbolo vegetal y cultural de las Islas Canarias. Aunque su aspecto recuerda a un cactus, pertenece a la familia de las euforbiáceas. El término "cardón" proviene probablemente del francés _chardon_ (planta con espinas), introducido por los conquistadores normandos en el siglo XV. 
 
-Oficialmente es el símbolo vegetal oficial de la isla de Gran Canaria.
+Aunque la primera impresión es que es un cactus, no es así, es de otro grupo de plantas, las euforbias. Las espinas que vemos en el cardón son en realidad hojas transformadas en defensas. Su savia es una especie de látex blanco, tóxico e irritante para la piel y, mucho cuidado, para los ojos. Florece a principios de verano, con unas curiosas flores rojas, como cápsulas exóticas, que a finales del verano ya son frutos y los días de calor estallan para lanzar las semillas a distancia, un sistema de esparcir semillas muy singular (y con nombre también singular: _autocoria_).
+
+El cardón canario fue clasificado botánicamente de forma oficial por Carlos Linneo en 1753, quien le dio el nombre científico _Euphorbia canariensis_. Linneo describió la especie en su obra _Species Plantarum_ (1753), el libro que estableció el sistema moderno de nomenclatura binomial para las plantas. Linneo mantuvo el nombre clásico dedicado a Euforbo (Euphorbus), el médico griego del rey Juba II de Mauritania (siglo I a. C.), quien ya había estudiado las propiedades medicinales y tóxicas de otras plantas suculentas similares del norte de África. _canariensis_ Hace referencia directa a su origen geográfico exclusivo en las Islas Canarias.
+
+
+Dentro de los cardones crecen sobre todo plantas trepadoras y arbustos endémicos que aprovechan sus brazos espinosos y tóxicos como escudo frente a herbívoros como cabras y conejos:
+
+- Cornical (_Periploca laevigata_) es la compañera más habitual: esta trepadora leñosa se enreda entre los tallos del cardón buscando altura y luz. 
+- Tasaigo (_Rubia fruticosa_) es un arbusto trepador muy común que utiliza la estructura del cardón como soporte físico para elevarse y quedar fuera del alcance del ganado.
+- Esparragueras silvestres, balillo, verodes y tabaibas, etc.
+
+Sus espinas curvas y su látex cáustico disuaden a los herbívoros, permitiendo que germinen y florezcan especies que en campo abierto serían comidas de inmediato. En zonas áridas con alta insolación, el entramado de brazos reduce la temperatura del suelo en su interior y retiene mejor la humedad del rocío nocturno.
+Muchos pájaros (como currucas, mosquiteros o alcaudones) usan el interior del cardón como dormidero o lugar de nidificación seguro, depositando en su base semillas de frutos carnosos (como el cornical, el tasaigo o la esparraguera) que germinan allí mismo.
+
+
+
+##### Las primeras imágenes de cardones (que sepamos)
+
+Aunque Linneo fijó el nombre científico definitivo, varios botánicos europeos del siglo XVII ya habían dibujado y descrito ejemplares llevados desde las islas antes de la creación del sistema de clasificación moderno.  
+
+El botánico inglés Leonard Plukenet describió el cardón en su obra _Almagestum_ Botanicum, su dibujo aparece en la obra gráfica complementaria [_Phytographia, Pars quarta_](https://bibdigital.rjb.csic.es/idurl/1/14265) de 1694 bajo el nombre (anterior a la clasificación de Linneo) _Tithymalus aizoides triangularis et quadrangularis_. 
+
+El botánico neerlandés Jan Commelin describió y cultivó el cardón en el Jardín Botánico de Ámsterdam a finales del siglo XVII, documentación que Linneo consultó décadas después para redactar su descripción formal. Este dibujo de un cardón está en su obra [_Horti Medici Amstelodamensis Rariorum Plantarum Descriptio et Icones_](https://bibdigital.rjb.csic.es/records/item/13564-horti-medici-amstelodamensis-pars-altera) publicado en Ámsterdam en 1701.
+
+
+IMG _Cardón de Plukenet, en Almagestum Botanicum | Cardón de Commelin, en Horti Medici_
+
+##### El Origen evolutivo y expansión de los cardones: estudios recientes
+
+En 2024, un equipo de investigadores del **Consejo Superior de Investigaciones Científicas** (CSIC) en el **Real Jardín Botánico** (RJB) y de la **Universidad Autónoma de Madrid** (UAM) ha llevado a cabo estudios de secuenciación de ADN, demostraron que sus parientes más cercanos viven en el sudeste asiático (Vietnam, Tailandia y Nepal), estudiando también la secuencia de colonización dentro de las islas Canarias: [Phylogenetics and phylogeography of Euphorbia canariensis reveal an extreme Canarian-Asian disjunction but limited inter-island colonization](https://onlinelibrary.wiley.com/doi/full/10.1111/plb.13635). Los investigadores son A. J. Coello, P. Vargas, E. Cano, R. Riina, M. Fernández-Mazuecos. 
+
+
+Hasta ahora, no se tenía claro cuál era su pariente más cercano, aunque los primeros indicios apuntaban a parientes en el lejano sudeste asiático. Sin embargo, sus frutos y semillas no parecen ser adecuados para dispersarse a tan largas distancias. Los cardones tienen una baja capacidad de dispersión y colonización. Es sorprendente que podamos encontrar esta especie ampliamente distribuida por las Canarias, pero muy aislada de sus parientes más próximos. El cardón canario está emparentado con un pequeño grupo de especies de Euforbias del sudeste asiático, de las cuales se diferenció hace alrededor de 8 millones de años. Esos parientes vivos tan lejanos se llaman _E. epiphylloides_, _E. lacei_, _E. sessiliflora_.
+
+IMG _Colonización del Archipiélago por el cardón | Parientes lejanos del cardón_
+
+
+La enorme distancia que separa estas especies se explica si consideramos que hace millones de años, un corredor verde conectaba África y Asia. La posterior desertificación del Sahara y Oriente Próximo aisló a las poblaciones ancestrales haciendo que la especie evolucionara de forma independiente en el archipiélago, extinguiendo linajes africanos intermedios entre E. canariensis y sus parientes asiáticos. También es posible que esos otros parientes hipotéticos más cercanos del cardón canario podrían estar hoy en día todavía sin descubrir en África o se extinguieron tiempo atrás y puedan encontrarse ejemplares fósiles. Esto es lo que se llama patrón biogeográfico "flora de los márgenes" (_Rand Flora_). 
+
+
+La colonización del cardón canario dentro del archipiélago no ha sido tan exitosa como otras especies canarias, posiblemente porque no cuenta con estructuras especializadas en la dispersión en sus frutos y semillas. Las cápsulas secas estallan en verano lanzando las semillas, pero solo a unos pocos metros de la planta madre. Si paseas en en calor del verano cerca de cardones a veces puedes oír los chasquidos de las pequeñas explosiones de semillas. Sus semillas no flotan ni vuelan con el viento, y sus frutos tóxicos no atraen a aves ni reptiles que puedan transportarlas lejos. Solo las hormigas mueven algunas semillas a distancias muy cortas atraídas por su carúncula, (una pequeña protuberancia carnosa, muy rica en lípidos, proteínas y azúcares) por lo que su colonización natural es extremadamente lenta. Las hormigas recolectan estas semillas, las llevan a sus hormigueros subterráneos para comerse únicamente esa parte nutritiva, con lo cual la transportan (a poca distancia). El problema actual: las especies invasoras. En el archipiélago se conocen 21 especies de hormigas potencialmente invasoras, que pueden causar daños sobre nuestra biodiversidad. Por ejemplo comiendo la carúncula de los frutos de cardones y tabaibas _in situ_ sin transportar la semilla a lugares seguros, rompiendo el ciclo natural de dispersión de estas plantas.
+
+
+Para finalizar, el estudio propone que habría que estudiar las muchas especies de _Euphorbia_ del este de África y el sur de la península arábiga, que aún no han sido incluidas en análisis filogenéticos. En los jardines de nuestro Centro tenemos 4 grandes ejemplares de _Euphorbia candelabrum_, una especie de viene esa zona del Cuerno de África y el este del continente, ¿es pariente del cardón?. También se recomienda cuidar la conservación de las poblaciones de cardón en el Parque Natural de Jandía en de Fuerteventura) y localizar posibles poblaciones supervivientes en Lanzarote.
+
+
+
+##### Cardones y toponimia
+
+El cardón ha dado nombre a decenas de nombres de lugares costeros y de medianías bajas en todas las islas: El Cardón, Los Cardones, El Cardonal o La Cardonera. 
+Consultando la [Toponimia de las Islas Canarias](https://biblioteca.ulpgc.es/blogs/digitaliza/2021/01/27/toponimia-islas-canarias) aparecen 143 topónimos como "cardón",  19 topónimos como "cardonal" y 33 topónimos como "cardonera". En Gran Canaria y Tenerife se usan cardonal / cardonera de forma indistinta para nombrar lugares poblados por cardones. En el resto del archipiélago se emplea casi exclusivamente cardonal.
+
+
+IMG _Los Cardones en Alajeró, La Gomera | El Cardón, Arona, Tenerife | Punta cardones, Puntallana, la Palma | Riscos de Los cardones, Echedo, El Hierro | Casas de la Cardonera, la Aldea, Gran Canaria_
+
+
+##### Cardones gigantes
+
+Hay algunos cardones históricos que asombraron por su tamaño. Los dos quizá más famosos son el de Gáldar y el de Buenavista del Norte
+
+El cardón gigante de Gáldar, en Gran Canaria, fue un ejemplar monumental en el Barranco de la Agazaga, junto al antiguo camino real hacia Agaete. Talado y vendido por los dueños del terreno como leña en 1904, además parece que por una cantidad de dinero miserable. Los botánicos y cronistas estimaban que su origen se remontaba a época prehispánica y contaba con varios siglos de antigüedad, superando los 5 metros de altura. La fotografía de Luis Ojeda Pérez, hacia 1890, es imagen más antigua que nos queda de esta pobre planta. 
+
+El cardón de Buenavista del Norte fue un ejemplar colosal ubicado junto al camino hacia Punta de Teno (Tenerife, en el paraje hoy llamado El Cardón. Llegó a cubrir unos 150 m², más de 4 metros de altura y una masa impenetrable de tallos. Durante la Guerra Civil de 1936 varios vecinos perseguidos por sus ideas políticas excavaron un hueco en el interior de la planta y lo usaron como escondite durante meses. A mediados del siglo XX, un incendio arrasó casi por completo el ejemplar histórico, sobrevivió un retoño de tamaño normal que hoy se conserva en el mismo lugar. Para preservar su memoria en la identidad local, el Ayuntamiento de Buenavista del Norte lo incluyó oficialmente en su escudo heráldico.
+
+
+IMG _Cardón de Buenavista | Cardón de Gáldar, foto de Luis Ojeda_
+
+
+##### Usos del cardón: el embarbascado y la Fiesta del Charco
+
+
+Para los guanches —y el resto de antiguos pobladores aborígenes de Canarias—, el cardón (Euphorbia canariensis) fue un recurso tecnológico y medicinal. Usaban tanto su látex altamente tóxico como sus restos secos para la pesca, la medicina y la vida cotidiana en las zonas bajas de las islas: Usaban el polvo del cardón seco o gotas controladas de su látex para quemar y eliminar verrugas, callosidades con su acción abrasiva; en casos graves de intoxicación alimentaria, empleaban diluciones mínimas del látex para provocar el vómito o limpiar el tracto intestinal, etc.
+
+Es el uso más célebre documentado por las crónicas tras la conquista y mantenido en la tradición popular es el "embarbascado" para la pesca. Aprovechaban la bajamar, cuando los peces quedaban atrapados en los charcos naturales del litoral (o cerraban pequeñas caletas con muros de piedra seca) y vertían en el agua ramas machacadas o el látex blanco del cardón. Los compuestos tóxicos de la savia paralizaban o aturdían el sistema respiratorio de los peces, haciendo que flotaran atontados en la superficie, lo que permitía capturarlos fácilmente a mano o con cestas.
+
+Tras la conquista, las ordenanzas coloniales (como las de Tenerife en 1526) prohibieron embarbascar porque agostaba la cría de pescado y contaminaba los charcos, aunque la práctica sobrevivió de forma clandestina hasta el siglo XX y dio origen a celebraciones actuales como la Fiesta del Charco en La Aldea de San Nicolás (Gran Canaria). 
+
+
+**La Fiesta del Charco**
+
+En la playa de La Aldea se forma una laguna costera de agua salobre llamada La Marciega (donde quedaban atrapadas numerosas lisas tras las mareas altas y las crecidas del barranco). Junto a ella existía un importante asentamiento prehispánico (el yacimiento de Los Caserones). Tras las primeras incursiones mallorquinas en el siglo XIV (que levantaron una ermita en la cercana Cueva de El Roque) y la posterior colonización castellana, la pesca colectiva estival acabó vinculándose a la festividad religiosa de San Nicolás de Tolentino, fijándose su celebración cada 11 de septiembre (al día siguiente de la fiesta principal del patrón).
+
+En el siglo XVIII, la mezcla de hombres y mujeres semidesnudos chapoteando en el barro y el ambiente festivo chocó con las autoridades religiosas. En 1766, el obispo Francisco Javier Delgado y Venegas intentó prohibir la «embarbasca o Fiesta del Charco» bajo pena de excomunión por considerarla un "desorden", aunque el arraigo popular impidió que desapareciera.
+
+> el desorden que siempre ha habido en este lugar cuando se celebra la embarbascá o Fiesta del Charco (…) echándose en él y mezclándose hombres y mujeres casi desnudos (…) pecando mortalmente en tal depravada diversión (…).
+
+En 1887, Víctor Grau-Bassas, médico y etnógrafo, deja dibujos de escenas divertidas de la Fiesta del Charco, que seguía celebrándose más de un siglo después del incidente con el obispo. La primera fotografía, o más bien la más antigua que se conserva, fue tomada hacia 1900 por el fotógrafo grancanario Luis Ojeda Pérez, y el original se custodia actualmente en el archivo de la FEDAC (Fundación para la Etnografía y el Desarrollo de la Artesanía Canaria) del Cabildo de Gran Canaria.
+
+
+IMG _Dibujo de Grau-Bassas, 1887 | Fotografía de Luis Ojeda, hacia 1900_
+
+Hoy, la fiesta está declarada Bien de Interés Cultural (BIC) en la categoría de Sitio Etnológico, la fiesta conserva reglas estrictas que recuerdan aquella pesca comunal: Antes del inicio, se traza una línea de cal alrededor de La Marciega que nadie puede cruzar para garantizar que todos entren en igualdad de condiciones. A las 17:00 horas del 11 de septiembre, el alcalde lanza un volador y miles de personas entran simultáneamente en el agua vestidas y calzadas para intentar atrapar lisas. Como fiesta multitudinaria, cada año, suelen acudir y participar de esta actividad unas 15 000 personas.
+
+
+En la Fiesta del Charco se puede hablar de un sincretismo nativo-católico, aunque se trata más de una yuxtaposición o superposición temporal y espacial: la ermita de San Nicolás de Tolentino se levantó en el siglo XIV en la Cueva de El Roque, en el entorno inmediato del gran asentamiento aborigen de Los Caserones y de la laguna de La Marciega, donde los antiguos canarios practicaban la pesca colectiva mediante el embarbascado con cardón y tabaiba. El 10 de septiembre, festividad de San Nicolás de Tolentino, coincidía con el final del verano, época en la que el nivel del agua de La Marciega bajaba y las lisas quedaban concentradas, facilitando su captura. Así, el 11 de septiembre quedó fijado para la pesca comunal. En lugar de erradicar por completo una costumbre profundamente arraigada en la población campesina (descendiente directa de la población aborigen y de los colonos), se integró el rito profano dentro del programa festivo del santo patrón.
 
 ***
 
