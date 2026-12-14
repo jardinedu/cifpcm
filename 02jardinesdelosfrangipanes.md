@@ -523,16 +523,50 @@ Tiene un uso importante como planta ornamental debido a sus vistosas flores y su
 
 ![Senecio](images/specpkleinia.jpg)
 
-### Senecio / Verode
+### Verode
 _Kleinia neriifolia_
 
-Se le suele llamar también verode, aunque el nombre, como muchos nombres comunes, va cambiando según las islas y las zonas. Esto es confuso ya que también se llama verodes a casi todo el género Aeonium.
-Es una planta muy resistente, que aquí se reproduce por sí misma con las semillas transportadas por el viento. En verano pierde todas sus hojas y las recupera en invierno.
+En esta zona planté en noviembre de 2023  un grupo de verodes, trasladando ejemplares de otras zonas del Instituto que habían nacido espontáneamente.
+Es una planta muy resistente, casi indestructible. Desde el punto de vista de la jardinería tiene sus más y sus menos: en verano pierde toda la hoja (como defensa frente a la deshidratación) y queda como una estructura de tallos de poco interés. En otoño empieza a recuperar sus hojas y cambia su aspecto. Un par de veces al año florece y fructifica de forma espectacular, dejando que el viento disperse sus semillas voladoras, que de repente están por todas partes, con lo que también suelen aparecer ejemplares nuevos por cualquier sitio. De hehco, ya ha ido colizando casi todos los espacios del Centro.
 
-Se ha plantado un grupo de senecios, trasladando ejemplares de otras zonas del Instituto que habían nacido espontáneamente.
-Es una planta muy resistente, casi indestructible. Desde el punto de vista de la jardinería tiene sus más y sus menos: en verano pierde toda la hoja (como defensa frente a la deshidratación) y queda como una estructura de tallos de poco interés. 
-En otoño empieza a recuperar sus hojas y cambia su aspecto. Un par de veces al año florece y fructifica de forma espectacular, dejando que el viento disperse sus semillas voladoras, que de repente están por todas partes, con lo que también suelen aparecer ejemplares nuevos por cualquier sitio.
 
+_Kleinia neriifolia_, conocida popularmente en las islas como verode o verol, es un arbusto suculento endémico de Canarias del piso basal, cardonal-tabaibal, en todas las islas del archipiélago. A pesar de su aspecto, que recuerda mucho a una tabaiba, no es de la familia de las euforbias, sino a la de las margaritas (_Asteráceas_), lo que le da ventajas ecológicas sobre todo en su dispersión. Puede llegar a tener entre 1 y 3 metros de altura con tallos gruesos y articulados. Sus hojas son alargadas y carnosas (similares a las de la adelfa, por eso _neriifolia_) y crecen agrupadas en los extremos de las ramas. Es una planta de hoja caduca pero al estilo subtropical: pierde las hojas no en invierno sino en verano, y así no pierde agua, haciendo la fotosíntesis a través de su corteza verde hasta que llega el otoño, crea nuevas hojas y repite el ciclo. Al pertenecer a las asteráceas, sus semillas tienen con un vilano plumoso que le permite viajar kilómetros con el viento y ser una colonizadora: crece por todas partes.
+
+
+El nombre científico actual (_Kleinia neriifolia_) fue establecido por el botánico inglés Adrian Hardy Haworth en 1812, quien publicó la descripción de la especie en su obra _Synopsis plantarum succulentarum_. 
+
+_Kleinia_ por el naturalista alemán Jacob Theodor Klein. _neriifolia_ por el parecido de sus hojas alargadas del verode con las de la adelfa (_Nerium_).
+
+Otros nombres: Linneo ya la había descrito esta planta canaria en 1753 bajo el nombre _Cacalia kleinia_, y también está el nombre _Senecio kleinia_ propuesto por Christian Friedrich Lessing en 1831: se usó forma mayoritaria en la literatura botánica desde 1831 hasta finales de los años 1980 y principios de los 2000, momento en el que se consolidó la rehabilitación del género _Kleinia_. Guías populares en las islas (como las primeras ediciones de _Flores silvestres de las Islas Canarias_ de David y Zoë Bramwell, siguieron usando _Senecio kleinia_ por costumbre. Yo mismo, hacia finales de la década de 1970, usaba _el Bramwell_ para conocer e identificar plantas, y aún me cuesta dejar de decir _Senecio_ a esta especie. Con los análisis filogenéticos moleculares de la década de 2000 se acepta únicamente _Kleinia neriifolia_.
+
+
+**Dibujos**
+
+Me encanta el dibujo científico, y quiero incluir aquí las primeras imágenes de nuestro verode, en blanco y negro y a color: 
+
+- La primera representación científica detallada de la planta aparece en [_Hortus Elthamensis_](https://bibdigital.rjb.csic.es/idurl/1/10700) (1732), de Johann Jakob Dillenius, quien la dibujó y grabó personalmente a partir de ejemplares vivos cultivados en el jardín botánico de James Sherard en Eltham (Londres), bajo el nombre pre-linneano _Cacalianthemum folio Nerii glauco_. 
+
+- En la obra [_Plantarum Historia Succulentarum_](https://www.biodiversitylibrary.org/bibliography/503) el verode aparece ilustrado a todo color por Pierre-Joseph Redouté bajo el nombre linneano Cacalia kleinia. Redouté usó una técnica de grabado impreso en color y retocado a pincel, una técnica que perfeccionó para lograr degradados suaves sin líneas negras marcadas, capturando el tono verde glauco y ceroso de los tallos jóvenes del verode, acompañados de detalles de los flósculos individuales, los estambres y el vilano plumoso de la semilla.
+
+![Dibujos verode](images/2026kleiniadibujos.jpg)
+
+
+
+El nombre común en las islas es **verode** (con sus variantes berode, verol, berol). Esta palabra es un guanchismo de origen amazigh (bereber) que sobrevivió a la conquista castellana, como ocurre con buena parte de la flora endémica más abundante de las islas (tabaiba, cardón, tajinaste, mocán o balo). El término procede de las lenguas líbico-bereberes habladas por los primeros pobladores del archipiélago, vinculado a raíces relacionadas con el color verde o el rebrote vegetal tras las lluvias. Ya en el siglo XVIII, el historiador José de Viera y Clavijo lo recogía explícitamente como una voz _del antiguo lenguaje de los habitantes del Archipiélago Canario_. Para añadir algo más de confusión al asunto, en zonas de Tenerife es habitual llamar también berol o berode a los bejeques (_Aeonium spp._), esas plantas crasas en forma de roseta que crecen sobre los tejados antiguos, paredes de piedra y riscos.  
+
+Hay numerosos topónimos en todo el archipiélago como El Berodal o Los Verodes. La abundante presencia de estos términos en la toponimia canaria nos dice de forma directa la abundancia de esta planta en los suelos semidesérticos de las costas de las islas.
+
+
+En el ámbito etnobotánico de las islas se ha utilizado de forma tópica para varias dolencias:. pero ¡cuidado con ingerirlo, es tóxico!, contiene sustancias que dañan el hígado.
+
+Hoy en día se valora mucho en xerojardinería y restauración paisajística en Canarias por su nula necesidad de riego y su porte escultórico.
+
+
+##### Origen y distribución
+
+_Kleinia neriifolia_ es una especie estrictamente endémica de las Islas Canarias, por lo que como especie única surgió y evolucionó exclusivamente dentro del archipiélago canario. Sus ancestros directos llegaron desde el continente africano (concretamente del Cuerno de África y el sur de Arabia) hace unos 5 millones de años (a finales del Mioceno y principios del Plioceno). Una vez que las semillas plumosas alcanzaron Canarias transportadas por el viento, la planta se adaptó a los suelos volcánicos y al clima macaronésico dando lugar a una especie nueva y exclusiva. La especie se estableció primero en las islas centrales (Tenerife y Gran Canaria), y desde ahí colonizó hacia el oeste (La Gomera, La Palma y El Hierro) y hacia el este (Fuerteventura y Lanzarote, incluido el islote de Lobos.
+
+El verode funciona como una única gran población conectada por el viento a lo largo de todo el archipiélago, el polen y las semillas crucen el mar entre islas de forma recurrente, mezclando los genes y evitando que una población insular quede aislada durante milenios, con lo que no ha generado múltiples especies distintas en cada isla, como le ha ocurrido a otras plantas (por ejemplo los tajinastes).
 ***
 
 ![Salado](images/specpsalado.jpg)
