@@ -14,7 +14,7 @@ La propia dinámica de los sitios ha ido llevando este proyecto a un *jardín de
 3. [Jardín de los filodendros](https://jardinedu.github.io/cifpcm/03jardindelosfilodendros)
 4. [Jardines de las belesas](https://jardinedu.github.io/cifpcm/04jardindelasbelesas)
 5. [Jardín de la platanera](https://jardinedu.github.io/cifpcm/05jardindelaplatanera)
-6. [Tabaibal-Cardonal](https://jardinedu.github.io/cifpcm/06tabaibalcardonal)
+6. [Cardonal-tabaibal](https://jardinedu.github.io/cifpcm/06cardonaltabaibal)
 7. [El monte](https://jardinedu.github.io/cifpcm/07elmonte)
 8. [Jardín de cactus](https://jardinedu.github.io/cifpcm/08.jardindecactus)
 9. [Jardín de L.](https://jardinedu.github.io/cifpcm/09jardindel)
