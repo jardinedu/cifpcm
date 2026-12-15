@@ -353,7 +353,7 @@ Los [pliegos históricos de Forsskaolea angustifolia](https://www.gbif.org/occur
 
 ## ESPECIES NO NATIVAS DE CANARIAS
 
-![Palmera W](images/specmalblanco.jpg)
+![Palmera W](images/specmalpalmera.jpg)
 
 ### Palmera washingtonia
 _Washingtonia filifera_
@@ -361,10 +361,34 @@ _Washingtonia filifera_
 
 ***
 
-![Jacaranda](images/specmalblanco.jpg)
+![Jacaranda](images/specmaljacaranda.jpg)
 
 ### Jacaranda
 _Jacaranda mimosifolia_
+
+
+***
+
+![Tartaguero](images/specmalricino.jpg)
+
+### Tartaguero
+_Ricinus communis_
+
+El ricino o tartaguero (Ricinus communis) es un arbusto de crecimiento muy rápido originario de África tropical (familia Euphorbiaceae), célebre tanto por ser la fuente del aceite de ricino como por contener en sus semillas ricina, una de las toxinas naturales más potentes conocidas. En España y Canarias está catalogado como especie exótica invasora.
+
+En climas cálidos crece como un arbusto perenne o arbolillo leñoso en la base que alcanza entre 2 y 5 metros de altura. Sus tallos son huecos, lisos y a veces de tonos rojizos o purpúreos. Tiene hojas alternas muy grandes palmeadas de color verde intenso o rojos y púrpuras según la variedad. Forma racimos de flores terminales erguidos con flores masculinas amarillentas en la base y flores femeninas con estigmas rojizos en la parte superior. El fruto es una cápsula globosa de tres lóbulos cubierta de espinas blandas que, al secarse, estalla y expulsa tres semillas ovaladas, brillantes y jaspeadas (parecidas a pequeñas alubias o garrapatas, origen del nombre ricinus en latín).
+
+Las semillas contienen ricina, una proteína tóxica que bloquea la síntesis celular de proteínas. Masticar e ingerir unas pocas semillas provoca gastroenteritis hemorrágica grave, daño hepático y renal y puede resultar mortal. paradójicamente, el aceite de ricino, extraído industrialmente de las semillas —rico en ácido ricinoleico— no contiene ricina, ya que esta proteína es hidrosoluble y se destruye con el calor del procesado. Se emplea como purgante farmacológico, en cosmética y como lubricante industrial.
+
+El cultivo del ricino (Ricinus communis) tiene más de 4.000 años de historia documentada desde el noreste de África y el Antiguo Egipto. Es originaria del Cuerno de África (Etiopía, Eritrea y Somalia), y fue domesticada muy pronto:  hace al menos 4.000 años ya se cultivaba de forma intensiva en el valle del Nilo. Se han hallado semillas de ricino depositadas como ajuar funerario en tumbas egipcias predinásticas y faraónicas.
+
+Los egipcios extraían su aceite como combustible para lámparas de aceite, como purgante, para tratar afecciones oculares, heridas y problemas dermatológicos, como base para aceites corporales, cuidado del cabello y procesos de embalsamamiento. Autores griegos como Heródoto, Teofrasto y Dioscórides describieron su cultivo egipcio y medicinal bajo el nombre de krótōn o kíki. Desde el Mediterráneo y Egipto pasó hacia la India y China durante la dinastía Tang (siglos VII–X d. C.) y, tras el siglo XV, fue llevado a América y a los archipiélagos atlánticos como Canarias.
+
+_Ricinus_ en latín clásico significaba literalmente garrapata. Plinio el Viejo, en el siglo I d.C. dejó constancia en su Historia Natural de que la planta recibió ese nombre porque sus semillas ovaladas, brillantes y jaspeadas de marrón y gris se parecen extraordinariamente a una garrapata hinchada de sangre. Linneo conservó el término latino de Plinio al fijar el género en 1753.
+
+_communis_ que significa "común" o «muy extendido», por su amplia difusión como planta cultivada y asilvestrada en los climas cálidos y templados.
+
+En Europa también se llamó Palma Christi (palma de Cristo), por la forma de mano abierta de sus grandes hojas. En España y Canarias se conoce como ricino, tártago, tartaguero o higuerilla.
 
 
 ***
