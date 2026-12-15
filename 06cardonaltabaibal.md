@@ -9,11 +9,11 @@ feature_image:
 
 ![Esquema de especies malpais](images/esquemamalpais.jpg)
 
-# 6. Tabaibal-Cardonal
+# 6. Cardonal-tabaibal
 
-![Tabaibal cardonal](images/jard16tabaibalcardonal1.png)
+![Cardonal tabaibal](images/jard16tabaibalcardonal1.png)
 
-Un proyecto para 2026-2027 es convertir una pequeña ladera en el patio del Salón de Actos en una zona de tabaibal-cardonal exclusivamente con especies nativas de Canarias. 
+Un proyecto para 2026-2027 es convertir una pequeña ladera en el patio del Salón de Actos en una zona de cardonal-tabaibal exclusivamente con especies nativas de Canarias. 
 
 En 2025 una plaga arrasó unas _Acalyphas_ que llevaban años en esa zona. Es difícil saber la causa concreta: pudo ser consecuencia del cambio climático, pudo ser una debilidads previa de las acalifas, o incluso puede que la plaga viniera con árbol que se plantó en diciembre 2023, un pino de oro (_Grevillea robusta_) que llegó con las ramas de un lado dañadas (quizá por haber crecido junto a una pared), nunca tuvo buen desarrollo, estaba en la zona probable de inicio de esta plaga, y sucumbió junto a las acalifas. 
 
@@ -27,9 +27,9 @@ El terreno ha quedado a cero. Considerando su orientación, insolación y la pos
 
 ##### Malpaís
 
-Un malpaís es un terreno volcánico de coladas de lava solidificada con superficie irregular, abrupta, árida y cortante, improductivo para la agricultura y difícil de transitar, de ahí su nombre. Con el paso del tiempo, cientos o miles de años, estos territorios van siendo colonizados inicialmente por líquenes y flora adaptada a la aridez, como tabaibas y cardones.
+Un cardonal-tabaibal es una de las comunidades típicas de los malpaíses costeros. Un malpaís es un terreno volcánico de coladas de lava solidificada con superficie irregular, abrupta, árida y cortante, improductivo para la agricultura y difícil de transitar, de ahí su nombre. Con el paso del tiempo, cientos o miles de años, estos territorios van siendo colonizados inicialmente por líquenes y flora adaptada a la aridez, como tabaibas y cardones.
 
-El término malpaís es un canarismo nacido durante la conquista de las islas en el siglo XV a partir de la influencia del francés antiguo. A principios del siglo XV, las expediciones lideradas por los franceses Jean de Béthencourt y Gadifer de la Salle utilizaron las expresiones mauvais pays ("mal país" o "tierra mala") y fort pays ("tierra dura") en sus crónicas para describir el fondo escarpado y de lava del barranco de Pozo Negro, en Fuerteventura, que dificultaba enormemente su avance. Los colonos de Canarias adoptaron la expresión para nombrar una realidad geográfica volcánica que no existía en la Península. En el año 1500 ya aparece plenamente integrada en documentos oficiales y repartimientos de tierras en Tenerife. La abundancia de estos terrenos y su uso cotidiano en el habla popular generaron variantes fonéticas, como malpéis, malpéi, malpái o maipés (esta última muy característica de Gran Canaria, como el Maipés de Agaete). Con la colonización americana, los canarios y españoles llevaron el término al Nuevo Mundo para designar paisajes volcánicos similares (como el Monumento Nacional El Malpaís en Nuevo México o diversas zonas de México y El Salvador). Hoy es un término geológioo.
+El término **malpaís** es un canarismo nacido durante la conquista de las islas en el siglo XV a partir de la influencia del francés antiguo. A principios del siglo XV, las expediciones lideradas por los franceses Jean de Béthencourt y Gadifer de la Salle utilizaron las expresiones _mauvais pays_ ("mal país" o "tierra mala") y _fort pays_ ("tierra dura") en sus crónicas para describir el fondo escarpado y de lava del barranco de Pozo Negro, en Fuerteventura, que dificultaba enormemente su avance. Los colonos de Canarias adoptaron la expresión para nombrar una realidad geográfica volcánica que no existía en la Península. En el año 1500 ya aparece plenamente integrada en documentos oficiales y repartimientos de tierras en Tenerife. La abundancia de estos terrenos y su uso cotidiano en el habla popular generaron variantes fonéticas, como malpéis, malpéi, malpái o maipés (esta última muy característica de Gran Canaria, como el Maipés de Agaete). Con la colonización americana, los canarios y españoles llevaron el término al Nuevo Mundo para designar paisajes volcánicos similares (como el Monumento Nacional El Malpaís en Nuevo México o diversas zonas de México y El Salvador). Hoy es un término geológioo.
 
 - Ejemplos de malpaíses en Canarias: Malpaís de Güímar y Malpaís de Rasca en Tenerife, Malpaís de La Arena en Fuerteventura, Malpaís de La Corona y Malpaís de Timanfaya en Lanzarote, Malpaís de La Restinga en El Hierro, Maipés de Agaete en Gran Canaria.
 
