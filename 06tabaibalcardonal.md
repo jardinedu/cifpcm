@@ -394,6 +394,20 @@ El códice fue encargado en el **Colegio de la Santa Cruz de Tlatelolco** para d
 
 Este libro hizo un largo viaje: tras llegar a la corte española y pasar por manos del boticario real Diego de Cortavila, en torno a 1625 fue adquirido en Roma por el coleccionista Cassiano dal Pozzo y poco después pasó a la biblioteca del cardenal Francesco Barberini (donde se llamó **Códice Barberini**). En 1902, el papa León XIII compró toda la colección Barberini para la Biblioteca Apostólica Vaticana. Allí estuvo olvidado hasta 1929, cuando el historiador estadounidense Charles Upson Clark lo redescubrió y lo dio a conocer al mundo académico. En mayo de 1990, durante su visita a México, el papa Juan Pablo II devolvió el manuscrito original al país. Hoy se conserva en la Biblioteca Nacional de Antropología e Historia (BNAH) en la Ciudad de México.
 
+<table>
+<tr>
+<th>  **💀 ¡Cuidado!** </th>
+
+</tr>
+<tr>
+<td>
+
+
+Aunque solo su olor ya nos produce un fuerte rechazo y nos avisa, recordemos que toda esta planta (especialmente las semillas y las hojas) es altamente tóxica y potencialmente mortal si se ingiere. Contiene altas concentraciones de escopolamina, hiosciamina y atropina, que provocan delirio, alucinaciones severas, taquicardia, hipertermia, parálisis respiratoria y coma.
+
+</td>
+</tr>
+</table>
 
 
 ***
