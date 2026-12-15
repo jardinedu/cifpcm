@@ -372,8 +372,27 @@ _Jacaranda mimosifolia_
 ![Datura](images/specmaldatura.jpg)
 
 ### Datura
-_Datura_
+_Datura innoxia_
 
+El toloache o estramonio de flores blancas (_Datura innoxia_) es una planta herbácea o subarbustiva perenne originaria de América (México, Centroamérica y el suroeste de EE. UU.) perteneciente a la familia Solanaceae, que en Canarias está introducida y naturalizada como especie exótica en zonas alteradas. Aquí germinó por su cuenta, quien sabe de dónde llegaron sus semillas.
+
+Alcanza entre 0,6 y 1,5 metros de altura. Toda la planta está cubierta de un indumento denso de pelos suaves y grisáceos que le dan un tacto aterciopelado y un olor algo desagradable al frotarla. Produce grandes flores solitarias blancas en forma de trompeta muy fragantes que se abren al atardecer y durante la noche para atraer polillas esfíngidas, cerrándose al día siguiente. Su fruto es una cápsula globosa y colgante cubierta de numerosas espinas llena de semillas. 
+
+_Datura_: nombre genérico que proviene del hindi _dhatūrā_ ("manzana espinosa") por el aspecto de los frutos, latinizado. El nombre se utilizaba ya en sánscrito.
+El botánico inglés Philip Miller la bautizó como innoxia (del latín _innoxius_, «inofensiva») porque las espinas de su fruto son más blandas y menos punzantes que las del estramonio común (_Datura stramonium_), pero no porque la planta carezca de toxicidad. 
+
+. **💀 ¡Cuidado!**: Toda la planta (especialmente las semillas y las hojas) es altamente tóxica y potencialmente mortal si se ingiere. Contiene altas concentraciones de escopolamina, hiosciamina y atropina, que provocan delirio, alucinaciones severas, taquicardia, hipertermia, parálisis respiratoria y coma. Aunque solo su olor ya nos produce un fuerte rechazo.
+
+En las culturas prehispánicas de México y del suroeste de Norteamérica, el toloache (_Datura innoxia_ y especies afines como _D. stramonium_) ocupó un lugar central como planta sagrada, medicinal y visionaria, rodeada de un profundo respeto por su potencia y peligrosidad. Tras la conquista, los cronistas y misioneros españoles la bautizaron como yerba del diablo al asociar sus trances delirantes con prácticas idolátricas, llevando semillas a Europa como curiosidad botánica (desde donde terminó naturalizándose en el Mediterráneo y Canarias).
+
+En el _Libellus de Medicinalibus Indorum Herbis_, conocido como **Códice de la Cruz-Badiano**, redactado en 1552 por el médico nahua Martín de la Cruz y traducido al latín por Juan Badiano, el género _Datura (registrado bajo el nombre náhuatl _tolohuaxíhuitl_) aparece como un recurso terapéutico externo altamente especializado para aliviar dolores agudos, espasmos e inflamaciones, separado deliberadamente de cualquier uso visionario o idolátrico. En el **Códice de la Cruz-Badiano**, el _tolohuaxíhuitl_ se receta exclusivamente mediante aplicación tópica (emplastos, ungüentos o lavados), aprovechando el efecto analgésico y antiespasmódico local de sus alcaloides tropánicos sin exponer al paciente a la intoxicación por vía oral.
+
+![Forskaoleas](images/2026toloachecodicenahual.jpg)
+
+
+El códice fue encargado en el **Colegio de la Santa Cruz de Tlatelolco** para demostrar ante la Corona española el alto nivel científico y médico de los sabios indígenas de la Nueva España. Dado que los misioneros españoles perseguían el consumo ritual del toloache al asociarlo con trances y prácticas religiosas prehispánicas, Martín de la Cruz y Juan Badiano presentaron el _tolohuaxíhuitl_ estrictamente dentro del marco de la farmacopea hipocrática y galénica comprensible en Europa: como un potente analgésico externo, omitiendo las referencias a sus usos rituales.
+
+Este libro hizo un largo viaje: tras llegar a la corte española y pasar por manos del boticario real Diego de Cortavila, en torno a 1625 fue adquirido en Roma por el coleccionista Cassiano dal Pozzo y poco después pasó a la biblioteca del cardenal Francesco Barberini (donde se llamó **Códice Barberini**). En 1902, el papa León XIII compró toda la colección Barberini para la Biblioteca Apostólica Vaticana. Allí estuvo olvidado hasta 1929, cuando el historiador estadounidense Charles Upson Clark lo redescubrió y lo dio a conocer al mundo académico. En mayo de 1990, durante su visita a México, el papa Juan Pablo II devolvió el manuscrito original al país. Hoy se conserva en la Biblioteca Nacional de Antropología e Historia (BNAH) en la Ciudad de México.
 
 
 
