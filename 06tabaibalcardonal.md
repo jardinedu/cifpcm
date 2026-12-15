@@ -105,6 +105,55 @@ _N. pulverulenta_
 _Ceropegia fusca_
 
 
+Aunque se llame cardoncillo es una especie totalmente diferente al cardón.
+El cardoncillo gris (_Ceropegia fusca)_ es una planta suculenta endémica de Tenerife y Gran Canaria 
+
+Se ramifica desde la base formando grupos de tallos carnosos y articulados, inicialmente erectos y luego algo tumbados, de entre 0,60 y 1,20 m de largo. Los brotes jóvenes más oscuros, pero al madurar segregan una cera blanquecina o gris ceniza que refleja la radiación solar y evita la pérdida de agua. Sus hojas son muy estrechas (lineares, de 2 a 6 cm) y aparecen brevemente en los brotes nuevos durante la época. Pronto caen y la fotosíntesis la hacen principalmente los tallos. En los nudos superiores produce flores tubulares de color marrón rojizo oscuro o púrpura por fuera y anaranjado en su interior. Funcionan como flores _trappola_ que retienen temporalmente a pequeños dípteros para asegurar la polinización. Luego forma parejas de cápsulas alargadas de semillas, que tinen un apéndice (vilano) para dispersarse con el viento. 
+
+Las flores _trappola_ (término de origen italiano que significa literalmente "flores trampa") son flores que han desarrollado estructuras mecánicas o químicas para retener temporalmente a los insectos polinizadores en su interior, para que queden impregnados de polen antes de dejarlos escapar para polinizar otra flor. Estas flores no matan ni digieren al insecto; simplemente lo mantienen atrapado unas horas o días. Además de los cardoncillos, tanto el _fusca_ como el _dichotoma_, también tienen flores-trampa el zumillo candil (_Arisarum simorrhinum)_ en el norte de Tenerife, el aro o orejaburro (_Arum italicum subsp. canariense_), y otras.
+
+
+**Etimología**:  
+En griego clásico y bizantino, _kēropḗgion_ significaba literalmente "candelabro" o "soporte para velas". Linneo llamó así al género en 1753, a partir de _Ceropegia candelabrum_ porque sus inflorescencias erguidas con flores tubulares le recordaron a los brazos de un candelabro antiguo. 
+_fusca_ significa "oscura" o "marrón rojizo oscuro", por al color oscuro de sus flores tubulares (a diferencia de las flores amarillas de _Ceropegia dichotoma_)
+
+Es propia del cardonal-tabaibal, malpaíses y coladas volcánicas recientes desde la costa hasta unos 600–700 m de altitud. En Tenerife es especialmente habitual en las vertientes secas del sur y sureste (Güímar, Arico, Granadilla, El Médano, Arona o Adeje), compartiendo hábitat con tabaibas dulces, cardones y salados.
+
+Se conoce como cardoncillo gris, dedos de santo o mataperros, por su toxicidad: su savia es tóxica si se ingiere, pero aún así, en la medicina popular canaria se usó como cicatrizante y desinfectante sobre heridas o picaduras, siempre usado de forma externa. 
+
+El estudio químico y farmacológico del cardoncillo se ha desarrollado principalmente en el Instituto Universitario de Bio-Orgánica Antonio González. Investigadores de la ULL publicaron en 1996 en la revista _Phytotherapy Research_ el estudio "Preliminary study of the cicatrizant, haemostatic and chemotherapic activities of Ceropegia fusca Bolle". En él se evaluaron extractos de la planta para comprobar su capacidad para detener hemorragias (hemostática), favorecer la cicatrización de heridas y analizar su posible efecto citotóxico/quimioterápico, respaldando el uso tópico tradicional que se hacía de su savia en las islas.
+
+La especie _Ceropegia fusca_ (el cardoncillo gris) fue descrita científicamente por el botánico y naturalista alemán Carl August Bolle en 1861. Bolle realizó dos grandes estancias en las islas de Cabo Verde y Canarias entre 1852 y 1856, permaneciendo alrededor de dos años en el archipiélago canario. Durante sus estancias en Tenerife mantuvo una estrecha amistad con el naturalista Sabin Berthelot, entonces cónsul de Francia en Santa Cruz de Tenerife. Recolectó y estudió decenas de especies endémicas, publicando numerosas monografías y artículos en revistas científicas alemanas como Bonplandia. Además de describir el cardoncillo gris (_Ceropegia fusca_, 1861), describió o revisó especies emblemáticas como _Aeonium_, _Sonchus_, _Limonium_ y helechos de la laurisilva. Varias especies e híbridos endémicos de flora canaria se han dedicado a Bolle: Salvia blanca de La Palma (_Sideritis bolleana_), gongarillo de Bolle (_Aichryson bollei_), o siempreviva de Bolle (_Limonium bollei_). 
+
+Sus estudios sobre las aves de Canarias (_Mein zweiter Beitrag zur Vogelkunde der Canarischen Inseln_, 1857) sentaron las bases de la ornitología moderna en las islas. Tambnién escribió sobre la geografía, historia, costumbres e itinerarios de excursión por Tenerife, La Gomera y el resto del archipiélago
+
+##### Matilde Smith y sus dibujos de flora canaria
+La ilustración científica histórica más célebre del cardoncillo gris es la lámina de _Curtis’s Botanical Magazine_ dibujada en 1906 por la ilustradora botánica Matilda Smith, artista oficial de los  Jardines Botánicos de Kew a partir de un ejemplar cultivado en Inglaterra procedente de Canarias. 
+
+![Cardoncillo](images/2026matildacardoncillo.jpg)
+
+Matilda Smith nació en Bombay en 1854, fue una prolífica ilustradora botánica británica y la primera mujer en convertirse en artista oficial de los Jardines Botánicos de Kew, donde firmó más de 3.800 láminas científicas a lo largo de cuatro décadas. Desde India se trasladó de niña a Inglaterra, donde un primo segundo, el botánico Sir Joseph Dalton Hooker, entonces director de los jardines de Kew, la llevó a trabajar al herbario. Publicó su primera lámina en 1878 y en 1898 fue nombrada oficialmente artista única del Jardín Botánico de Kew, puesto que ocupó hasta su jubilación en 1921. Murió en Kew hacia 1926. Como algo poco habitual en momento dos géneros vegetales llevan su apellido: _Smithiantha_ y _Smithiella_, y no el de un hombre. El trabajo de las mujeres en el campo de la ilustración científica entre el siglo XIX y comienzo del XX da para otro extenso tema.
+
+Entre 1878 y 1923 realizó más de 2.300 láminas para _Curtis’s Botanical Magazine_ (entre ellas la de _Ceropegia fusca en 1906_) y otras 1.500 ilustraciones para _Icones Plantarum_, además de ser la primera artista en ilustrar exhaustivamente la flora de Nueva Zelanda en 1904, con _Illustrations of the New Zealand Flora_.  Su especialidad más admirada consistía en devolver el volumen, el color y la tridimensionalidad a especímenes secos y prensados llegados de expediciones de todo el mundo, apoyándose en disecciones microscópicas.
+
+**El famoso dibujo de la flor cadáver**
+
+Más veces de lo que parece normal, recordamos lo peor que nos ha pasado en un viaje, el peor guachinche donde estuvimos y olvidamos todo lo demás. O lo que nos llama la atención de una figura histórica es algún hecho raro, morboso, escatológico o absurdo. En el caso de Matilda, es inevitable citar esta anécdota: La _Amorphophallus titanum_ de las selvas de Sumatra es famosa porque su flor emite un olor fétido como el de la carne en descomposición, es su forma de atraer moscas carroñeras que la polinizan. (Por otra parte, y para añadir detalles, el bueno del botánico Carl Ludwig Blume ya había bautizado al género _Amorphopallus_: "Pene monstruoso"). Cuando la _titanum_ floreció en los invernaderos de Kew en 1889 fue un hito botánico en Europa que había que documentar con urgencia antes de que la flor se marchitara. Matilda Smith estuvo largas horas trabajando junto a la planta (hizo tres dibujos de diferenmtes fases) respirando su olor nauseabundo y rodeada de moscas, de hecho terminó enferma. El relato lo redactó su primo, el botánico Joseph Dalton Hooker:
+
+> "...the talented artist of this work... who in her efforts to do justice by her pencil to these plants, suffered in each case a prolonged martyrdom that terminated in illness."
+
+> «...la talentosa artista de esta obra... quien, en sus esfuerzos por hacer justicia con su lápiz a estas plantas, sufrió en cada caso un prolongado martirio que terminó en enfermedad.»
+
+![Flor cadaver](images/2026matildacadaver.jpg)
+&emsp;&emsp;_Uno de los escasos retratos de Matilda (solo dos, que se sepa) | Dibujos de la Amorphopallus_
+
+
+Además de Ceropegia fusca, Matilda Smith dibujó varias plantas endémicas de Canarias para Curtis’s Botanical Magazine a finales del siglo XIX y principios del XX, trabajando sobre ejemplares cultivados en los invernaderos de Kew Gardens a partir de semillas enviadas desde el archipiélago (muchas de ellas recolectadas por Hermann Wildpret en el Jardín Botánico de La Orotava). Por ejemplo, en la ilustración inferior, de izquierda a derecha: Tajinaste rojo (_Echium wildpretii_), Pico de paloma (_Lotus berthelotii_), Cerraja arbórea o lechuguilla de risco (_Sonchus jacquini_), Tajinaste azul de Tenerife (_Echium auberianum_)  
+
+![Flora canaria](images/2026matildafloracanaria.jpg)
+
+Todos los tomos históricos de Curtis’s Botanical Magazine pueden verse desde [Biodiversity Heritage Library}(https://www.biodiversitylibrary.org/bibliography/706).
+
 ***
 
 ![Ratonera](images/specmalratonera.jpg)
