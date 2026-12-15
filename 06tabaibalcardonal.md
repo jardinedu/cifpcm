@@ -387,7 +387,7 @@ En las culturas prehispánicas de México y del suroeste de Norteamérica, el to
 
 En el _Libellus de Medicinalibus Indorum Herbis_, conocido como **Códice de la Cruz-Badiano**, redactado en 1552 por el médico nahua Martín de la Cruz y traducido al latín por Juan Badiano, el género _Datura (registrado bajo el nombre náhuatl _tolohuaxíhuitl_) aparece como un recurso terapéutico externo altamente especializado para aliviar dolores agudos, espasmos e inflamaciones, separado deliberadamente de cualquier uso visionario o idolátrico. En el **Códice de la Cruz-Badiano**, el _tolohuaxíhuitl_ se receta exclusivamente mediante aplicación tópica (emplastos, ungüentos o lavados), aprovechando el efecto analgésico y antiespasmódico local de sus alcaloides tropánicos sin exponer al paciente a la intoxicación por vía oral.
 
-![Forskaoleas](images/2026toloachecodicenahual.jpg)
+![Codice toloache](images/2026codicenahual.jpg)
 
 
 El códice fue encargado en el **Colegio de la Santa Cruz de Tlatelolco** para demostrar ante la Corona española el alto nivel científico y médico de los sabios indígenas de la Nueva España. Dado que los misioneros españoles perseguían el consumo ritual del toloache al asociarlo con trances y prácticas religiosas prehispánicas, Martín de la Cruz y Juan Badiano presentaron el _tolohuaxíhuitl_ estrictamente dentro del marco de la farmacopea hipocrática y galénica comprensible en Europa: como un potente analgésico externo, omitiendo las referencias a sus usos rituales.
