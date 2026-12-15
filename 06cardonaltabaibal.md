@@ -381,7 +381,19 @@ Alcanza entre 0,6 y 1,5 metros de altura. Toda la planta está cubierta de un in
 _Datura_: nombre genérico que proviene del hindi _dhatūrā_ ("manzana espinosa") por el aspecto de los frutos, latinizado. El nombre se utilizaba ya en sánscrito.
 El botánico inglés Philip Miller la bautizó como innoxia (del latín _innoxius_, «inofensiva») porque las espinas de su fruto son más blandas y menos punzantes que las del estramonio común (_Datura stramonium_), pero no porque la planta carezca de toxicidad. 
 
-- **💀 ¡Cuidado!**: Aunque solo su olor ya nos produce un fuerte rechazo y nos avisa, recordemos que toda esta planta (especialmente las semillas y las hojas) es altamente tóxica y potencialmente mortal si se ingiere. Contiene altas concentraciones de escopolamina, hiosciamina y atropina, que provocan delirio, alucinaciones severas, taquicardia, hipertermia, parálisis respiratoria y coma.
+<table>
+<tr>
+<th>  💀 ¡Cuidado! </th>
+
+</tr>
+<tr>
+<td>
+
+Aunque solo su olor ya nos produce un fuerte rechazo y nos avisa, recordemos que toda esta planta (especialmente las semillas y las hojas) es altamente tóxica y potencialmente mortal si se ingiere. Contiene altas concentraciones de escopolamina, hiosciamina y atropina, que provocan delirio, alucinaciones severas, taquicardia, hipertermia, parálisis respiratoria y coma.
+
+</td>
+</tr>
+</table>
 
 En las culturas prehispánicas de México y del suroeste de Norteamérica, el toloache (_Datura innoxia_ y especies afines como _D. stramonium_) ocupó un lugar central como planta sagrada, medicinal y visionaria, rodeada de un profundo respeto por su potencia y peligrosidad. Tras la conquista, los cronistas y misioneros españoles la bautizaron como yerba del diablo al asociar sus trances delirantes con prácticas idolátricas, llevando semillas a Europa como curiosidad botánica (desde donde terminó naturalizándose en el Mediterráneo y Canarias).
 
@@ -394,20 +406,7 @@ El códice fue encargado en el **Colegio de la Santa Cruz de Tlatelolco** para d
 
 Este libro hizo un largo viaje: tras llegar a la corte española y pasar por manos del boticario real Diego de Cortavila, en torno a 1625 fue adquirido en Roma por el coleccionista Cassiano dal Pozzo y poco después pasó a la biblioteca del cardenal Francesco Barberini (donde se llamó **Códice Barberini**). En 1902, el papa León XIII compró toda la colección Barberini para la Biblioteca Apostólica Vaticana. Allí estuvo olvidado hasta 1929, cuando el historiador estadounidense Charles Upson Clark lo redescubrió y lo dio a conocer al mundo académico. En mayo de 1990, durante su visita a México, el papa Juan Pablo II devolvió el manuscrito original al país. Hoy se conserva en la Biblioteca Nacional de Antropología e Historia (BNAH) en la Ciudad de México.
 
-<table>
-<tr>
-<th>  **💀 ¡Cuidado!** </th>
 
-</tr>
-<tr>
-<td>
-
-
-Aunque solo su olor ya nos produce un fuerte rechazo y nos avisa, recordemos que toda esta planta (especialmente las semillas y las hojas) es altamente tóxica y potencialmente mortal si se ingiere. Contiene altas concentraciones de escopolamina, hiosciamina y atropina, que provocan delirio, alucinaciones severas, taquicardia, hipertermia, parálisis respiratoria y coma.
-
-</td>
-</tr>
-</table>
 
 
 ***
