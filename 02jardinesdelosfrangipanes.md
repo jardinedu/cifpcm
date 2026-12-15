@@ -633,6 +633,12 @@ Cuidado con su látex, que es irritante para la piel y sobre todo ojos y mucosas
 
 Hasta hace pocos años se la llamaba _Euphorbia regis-jubae_, en honor al rey Juba de Mauritania, pero un estudio más detallado encontró algunas diferencias que hacen que la especie de Gran Canaria mantiene el nombre _regis-jubae_ y la que se encuentra en Tenerife se llame ahora _Euphorbia lamarckii_, nombre puesto en honor al naturalista francés de los siglos XVIII y XIX Jean-Baptiste Lamarck. 
 
+Me permito incluir aquí un apunte para un desvío: Lamarck es quien estableció el término **biología**, y desarrolló la primera teoría sobre la evolución de la vida en su obra _Filosofía Zoológica_, publicada en 1809. La propuesta de Lamarck propició grandes debates, que hicieron posible las investigaciones de Darwin. Charles Darwin nació el mismo año de publicación de _Filosofía Zoológica_, y medio siglo después, en paralelo a Alfred Russel Wallace, desarrolló teorías que explicaban los mecanismos básicos de la evolución de las especies. Antes de eso Lamarck  ya había sido denostado y olvidado, terminando su vida en la miseria, dictando (estaba ciego) sus últimas obras a sus hijas. Sin embargo, a finales del siglo XX, científicas como Lynn Margulis han recuperado parte del pensamiento de Lamarck, por ejemplo en su obra _Planeta simbiótico_, de 1998, y con su hipótesis de la simbiogénesis como principal fuerza evolutiva. Esta hipótesis contradice el actual paradigma de la síntesis evolutiva moderna y los postulados de Darwin y por tanto del neodarwinismo. Vemos de nuevo cómo la Ciencia no trata de verdades absolutas, sino que propone teorías que más adelante serán extendidas o rebatidas. 
+
+![Evolucion](images/jard04lamarckdarwinmargulis.jpg)
+&emsp;&emsp;_Lamarck, Darwin y Margulis_
+
+
 ***
 
 ![Salvia](images/specpsalvia.jpg)
