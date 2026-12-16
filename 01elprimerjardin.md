@@ -194,6 +194,13 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC11082519/)
 ![mapaeuforbias](images/jard04mapaeuforbias.jpg)
 &emsp;&emsp;_E. balsamifera (círculos), E. adenensis_ (rombos) y E. sepium (triángulos) en África  | Poblaciones de E. balsamifera estudiadas en las Islas Canarias._
 
+La especie fue introducida en Inglaterra en 1779 por el recolector de Kew Francis Masson y descrita formalmente por el botánico escocés William Aiton en su catálogo _Hortus Kewensis_. Sin embargo, solo incluía descripciones breves en latín sin lámina ilustrada de la tabaiba dulce.
+La primera ilustración científica clásica de referencia de la tabaiba dulce aparece en _Histoire Naturelle des Îles Canaries_, la obra de Philip Barker Webb y Sabin Berthelot, dibujada por el ilustrador botánico Jean-Christophe Heyland, en 1846.
+
+
+![balsamifera](images/2026balsamiferahisto.jpg)
+&emsp;&emsp;_E. balsamifera dibujada por Heyland, 1846._
+
 
 ***
 
@@ -223,8 +230,13 @@ Tabaiba roja, o tabaiba mejorera o más comúnmente tabaiba majorera. A pesar de
 
 Al igual que otras especies del género _Euphorbia_, toda la planta tiene un látex de color blanco, pegajoso y tóxico.
 
+![atropurpurea](images/2026atropurpureahisto.jpg)
+&emsp;&emsp;_E. atropurpurea dibujada por Heyland, 1846._
+
+
 Ocasionalmente se hibrida con _Euphorbia lamarckii_, dando lugar a un híbrido denominado _Euphorbia x navae_, y con _Euphorbia aphylla_, generando el híbrido llamado _Euphorbia x petterssonii_. También se ha citado su hibridación con _Euphorbia bourgeana_ en la Ladera de Güímar.
 Este caso es un buen ejemplo de por qué en jardinería con plantas nativas es recomendable usar especies que estén dentro de su área de distribución natural, dado el peligro de contaminación genética que supone el ponerlas en contacto con poblaciones de otras especies de su mismo género. Por ejemplo, ¿qué pasaría si usaras tajinaste rojo, especie de Tenerife, especialmente Las Cañadas del Teide y La Palma (_Echium Wildpretii_) en jardines en la zona del campus de Tafira, en Gran Canaria? ¿Afectaría a las poblaciones endémicas de tajinaste blanco (_Echium decaisnei_). De hecho, ya se considera una especie traslocada a la isla de Gran Canaria, escapada de su uso en jardinería, lo que quizá no haya sucedido aún es esa contaminación genética.
+
 
 ***
 
