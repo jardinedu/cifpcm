@@ -332,10 +332,23 @@ _Schizogyne sericea_
 
 El salado blanco, también conocido como dama en algunas islas es un endemismo macaronésico presente en el Archipiélago Canario y en las islas Salvajes, al norte de Canarias. En El Hierro la única voz que se usa es _irama_, que ha dado nombre incluso a una zona de la costa del Sur de la isla, cercana a La Restinga, en plural, Iramas. El nombre le viene, evidentemente, de la abundancia de estas plantas en el lugar.
 
-Crece en la zona litoral de las islas, sobre sustratos de rocas, laderas y enclaves arenosos, donde la influencia de la maresía generalmente está presente. También es habitual encontrar el salado blanco colonizando los caminos y bordes de carreteras, así como aquellos terrenos alterados por la acción humana. Su área de distribución abarca desde las zonas costeras o litorales hasta altitudes de más de 400 metros. Se ha utilizado en la medicina popular canaria para el tratamiento de algunas dolencias.
-Estos ejemplares se han recolectado recién nacidos en la zona costera del Valle de Güímar. Se ha adaptado muy bien, y aparte de sus pequeñas flores amarillas sus hojas tienen un color verde pálido que da una buena nota de contraste.
+Crece en la zona litoral de las islas, sobre sustratos de rocas, laderas y enclaves arenosos, donde la influencia de la maresía generalmente está presente. También es habitual encontrar el salado blanco colonizando los caminos y bordes de carreteras, así como aquellos terrenos alterados por la acción humana. Su área de distribución abarca desde las zonas costeras o litorales hasta altitudes de más de 400 metros. Se ha utilizado en la medicina popular canaria para el tratamiento de algunas dolencias
+
+El primer ejemplar que traje aquí lo recolecté recién nacido en la zona costera del Valle de Güímar, en un sitio terrible, tierra baldía junto a aceras mal construidas en un Polígono Industrial, plantitas que serán arrasadas por una desbrozadora cuando pasen los operarios, a quienes quizá incluso se llame _jardineros_. Se adaptó muy bien, con sus pequeñas flores amarillas y sus hojas color verde pálido era una maravilla de metro y medio de altura y casi lo mismo de diámetro. La plaga de 2025, que cito en la página del [cardonal-tabaibal](https://jardinedu.github.io/cifpcm/06cardonaltabaibal) también le afectó y en pocos meses se secó completamente. Al retirar los restos se abrió un gran espacio, donde a finales de 2026 he colocado un nuevo salado (este cedido por el Vivero La Tahonilla) y varias magarzas.
 
 _Schizogyne_ procede del griego _schizein_, "partir o separar" y _gyne_, "hembra", refiriéndose al estigma partido de las flores. De la misma raíz viene la palabra “esquizofrenia” (esquizo: dividir, fren:mente). _Sericea_ procede del latín sericum, "seda", aludiendo a su textura sedosa al tacto.
+
+En Conect-E se recogen [usos medicinales tradicionales del salado](https://conecte.es/index.php/es/plantas/1997-schizogyne-sericea/usos-tradicionales), sobre todo para afecciones del sistema digestivo.
+
+**CONECT-e** (CONocimiento ECológico Tradicional) tiene como objetivo y difundir el conocimiento ecológico tradicional, o **CET**, que define como "saberes, creencias, tradiciones y prácticas relativas a las relaciones entre los seres vivos (incluyendo los seres humanos) y su medio, que han sido desarrolladas por una comunidad a lo largo del tiempo a partir de su experiencia, y que están adaptadas a su cultura y al medio ambiente local. Este conocimiento se transmite de una generación a otra y es dinámico, ya que con el tiempo va cambiando y adaptándose a las nuevas circunstancias".
+
+![Connecte](images/s2026connecte.jpg)
+
+Algunos ejemplos de CET son los usos de las plantas, ya sea medicinales, alimentarios, tecnológicos, o los conocimientos sobre cómo usar los recursos naturales como el agua, los bosques, los animales. Para que sea considerado como tradicional tiene que constatarse su uso durante al menos dos generaciones (aproximadamente 30 años) en un mismo lugar.
+
+**CONECT-e** funciona como plataforma interactiva de recogida y transmisión de conocimientos tradicionales, y propone un espacio de encuentro e intercambio: tiene un formato wiki, para que cualquier persona pueda registrarse y compartir a través de la web los conocimientos y prácticas tradicionales que han adquirido de sus mayores hablando con ellos o viendo cómo los aplicaban en el día a día. Es decir, si tienes información interesante, puedes aportarlña.
+
+Esa es la diferenmcia fundamental con otro repositorio similar, **IECBT**: aunque CONECT-e y el IECTB [Inventario Español de los Conocimientos Tradicionales relativos a la Biodiversidad](https://www.miteco.gob.es/es/biodiversidad/temas/inventarios-nacionales/inventario-espanol-de-los-conocimientos-tradicionales/inventario_esp_conocimientos_tradicionales.html) comparten el mismo equipo coordinador de investigadores españoles y persiguen preservar el saber tradicional, el IECTB es una obra oficial enciclopédica elaborada por científicos a partir de bibliografía publicada, mientras que CONECT-e es una plataforma web colaborativa abierta a la participación ciudadana.
 
 ***
 
