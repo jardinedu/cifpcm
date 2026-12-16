@@ -158,46 +158,64 @@ Dentro del ciclo de conferencias y cursos del Real Jardín Botánico (RJB-CSIC),
 
 ## Referencias: vídeos, manuales, guías, repositorios, etc.
 
-[Diversidad florística en los jardines públicos de la ciudad de La Laguna (Tenerife), Patrimonio de la Humanidad](https://www.museosdetenerife.org/assets/downloads/file-147-6011eda4a3.pdf)
-
-[Vídeo: Charla sobre jardines históricos en Canarias por Dr. Arnoldo Santos](https://youtu.be/gdMhMR-dAIs)
-
-[Guía de jardinería responsable en la Reserva de la Biosfera de La Palma](https://atajatusmatos.lapalmabiosfera.es/publicaciones/guia/)
-
-[Manual para creación de un jardín canario](https://fundacioncanarina.org/wp-content/uploads/2022/05/Manual-para-creacion-de-un-jardin-canario.pdf)
-
-[Species Plantarum](https://bibdigital.rjb.csic.es/idurl/1/10612)
 
 [Biblioteca Digital del Real Jardín Botánico](https://bibdigital.rjb.csic.es/)
 
-[Catálogo Español de Especies Exóticas Invasoras](https://www.miteco.gob.es/es/biodiversidad/temas/conservacion-de-especies/especies-exoticas-invasoras/ce-eei-catalogo.html)
-
-[Atlas de las plantas alóctonas invasoras](https://www.miteco.gob.es/es/biodiversidad/temas/inventarios-nacionales/inventario-especies-terrestres/inventario-nacional-de-biodiversidad/ieet_flora_vasc_aloct_invas.html)
-
 [Publicación del Jardín Botánico de la Universidad de Valencia](https://espores.org/es/)
+
+[Species Plantarum](https://bibdigital.rjb.csic.es/idurl/1/10612)
 
 [Histoire Naturelle des Îles Canaries](https://bibdigital.rjb.csic.es/idurl/1/9789)
 
 [Hortus Cliffortianus](https://bibdigital.rjb.csic.es/idurl/1/11198)
 
+Les roses. Pierre Joseph Redouté, 1759-1840. [Tome I](https://archive.org/details/CAT30984991_01) - [Tome II](https://archive.org/details/CAT30984991_02) - [Tome III](https://archive.org/details/CAT30984991_03) 
+
+...
+
+[Catálogo Español de Especies Exóticas Invasoras](https://www.miteco.gob.es/es/biodiversidad/temas/conservacion-de-especies/especies-exoticas-invasoras/ce-eei-catalogo.html)
+
+[Atlas de las plantas alóctonas invasoras](https://www.miteco.gob.es/es/biodiversidad/temas/inventarios-nacionales/inventario-especies-terrestres/inventario-nacional-de-biodiversidad/ieet_flora_vasc_aloct_invas.html)
+
 [Ecología del gato cimarrón en el ecosistema termófilo de El Hierro (Islas Canarias) y su impacto sobre el lagarto gigante ( Gallotia simonyi) (1999)](https://accedacris.ulpgc.es/bitstream/10553/18184/1/0570396_00000_0000.pdf)
 
 [Gatos en islas. Un problema global de conservación. CISIC 2016](https://digital.csic.es/bitstream/10261/215154/1/Cat-Nogales-2016-ElinDiferente.pdf)
 
-[Renaturalización de la ciudad](https://llibreria.diba.cat/cat/ebook/renaturalizacion-de-la-ciudad_62170)
+...
 
-[Naturaleza y Salud: la infraestructura verde en la transición ecológica de las ciudades, Guía de lectura y recursos de información](https://www.zaragoza.es/contenidos/medioambiente/cda/CONAMA-LOCAL-Zaragoza%202023.pdf)
+[Los dragos del archipiélago canario](https://www.rinconesdelatlantico.es/num6/lector.php?id=142
 
 [Notas taxonómicas y de nomenclatura sobre las Crassulaceae de las Islas Canarias, España](https://www.researchgate.net/publication/233493330_Taxonomic_and_nomenclatural_notes_on_Crassulaceae_of_the_Canary_Islands_Spain)
 
 [Vídeo: Mario Mairal Pisa – El Ocaso invisible de la laurisilva. XXVII Jornadas Forestales de Gran Canaria](https://youtu.be/z4OBsSvbLX8)
 
-Les roses. Pierre Joseph Redouté, 1759-1840. [Tome I](https://archive.org/details/CAT30984991_01) - [Tome II](https://archive.org/details/CAT30984991_02) - [Tome III](https://archive.org/details/CAT30984991_03) 
+[Diversidad florística en los jardines públicos de la ciudad de La Laguna (Tenerife), Patrimonio de la Humanidad](https://www.museosdetenerife.org/assets/downloads/file-147-6011eda4a3.pdf)
+
+[Vídeo: Charla sobre jardines históricos en Canarias por Dr. Arnoldo Santos](https://youtu.be/gdMhMR-dAIs)
+
+...
+
+[Renaturalización de la ciudad](https://llibreria.diba.cat/cat/ebook/renaturalizacion-de-la-ciudad_62170)
+
+[Naturaleza y Salud: la infraestructura verde en la transición ecológica de las ciudades, Guía de lectura y recursos de información](https://www.zaragoza.es/contenidos/medioambiente/cda/CONAMA-LOCAL-Zaragoza%202023.pdf)
+
+[CONECT-e CONocimiento ECológico Tradicional](https://conecte.es/index.php/es/) 
+
+[IECTB Inventario Español de los Conocimientos Tradicionales relativos a la Biodiversidad](https://www.miteco.gob.es/es/biodiversidad/temas/inventarios-nacionales/inventario-espanol-de-los-conocimientos-tradicionales/inventario_esp_conocimientos_tradicionales.html)
+
+[Toponimia de las Islas Canarias](https://biblioteca.ulpgc.es/blogs/digitaliza/2021/01/27/toponimia-islas-canarias)
+
+...
+
+[Guía de jardinería responsable en la Reserva de la Biosfera de La Palma](https://atajatusmatos.lapalmabiosfera.es/publicaciones/guia/)
+
+[Manual para creación de un jardín canario](https://fundacioncanarina.org/wp-content/uploads/2022/05/Manual-para-creacion-de-un-jardin-canario.pdf)
 
 [Manual para el Ajardinamiento Urbano de Canarias (PDF, 284 páginas)](https://renaturalizacionurbanacanaria.com/manual/)
 Catálogo de Vegetación Autóctona para los Entornos Urbanos de Canarias, en dos tomos: [Tomo I: Costa](https://renaturalizacionurbanacanaria.com/wp-content/uploads/2025/docs/Catalogo_T1_WEB.pdf) y [Tomo II: Medianías y Cumbres](https://renaturalizacionurbanacanaria.com/wp-content/uploads/2025/docs/Catalogo_T2_WEB.pdf)
 
 [Manual de buenas prácticas para el uso de flora nativa en jardinería en la Comunidad Autónoma de Canarias](https://www.gobiernodecanarias.org/medioambiente/descargas/Biodiversidad/conservacion_especies/flora/general/ajardinamiento/Documento%20buenas%20practicas.pdf) con su Anexo [Fichas de especies - ANEXO III (20 MB, PDF)](https://www.gobiernodecanarias.org/medioambiente/descargas/Biodiversidad/conservacion_especies/flora/general/ajardinamiento/FICHAS_AJARDINAMIENTO_V3.pdf)
+
 
 
 ![Barra verde](images/jard01barraverde.jpg)
