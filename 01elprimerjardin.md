@@ -342,7 +342,7 @@ En Conect-E se recogen [usos medicinales tradicionales del salado](https://conec
 
 **CONECT-e** (CONocimiento ECológico Tradicional) tiene como objetivo y difundir el conocimiento ecológico tradicional, o **CET**, que define como "saberes, creencias, tradiciones y prácticas relativas a las relaciones entre los seres vivos (incluyendo los seres humanos) y su medio, que han sido desarrolladas por una comunidad a lo largo del tiempo a partir de su experiencia, y que están adaptadas a su cultura y al medio ambiente local. Este conocimiento se transmite de una generación a otra y es dinámico, ya que con el tiempo va cambiando y adaptándose a las nuevas circunstancias".
 
-![Connecte](images/s2026connecte.jpg)
+![Connecte](images/2026connecte.jpg)
 
 Algunos ejemplos de CET son los usos de las plantas, ya sea medicinales, alimentarios, tecnológicos, o los conocimientos sobre cómo usar los recursos naturales como el agua, los bosques, los animales. Para que sea considerado como tradicional tiene que constatarse su uso durante al menos dos generaciones (aproximadamente 30 años) en un mismo lugar.
 
