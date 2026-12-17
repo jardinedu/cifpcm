@@ -87,6 +87,8 @@ Las Islas Canarias han tenido un importante papel en esta historia de expedicion
 
 > "La procedencia de las especies catalogadas en el ámbito de este estudio es muy diversa y abarca los cinco continentes, lo cual refleja la amplia y antigua tradición canaria de albergar en nuestros jardines una rica flora ornamental originaria de muchas zonas geográficas del planeta".
 
+* * *
+
 ## Algunos materiales de trabajo
 Voy reuniendo las recomendaciones que puedo encontrar, con un mínimo de rigor, sobre jardinería en estas islas. Cuando empecé este proyecto no había ninguna publicación específica, pero en los últimos se han editado varios manuales y guías imprescindibles, aunque la orientación de todos ellos es la dimensión ecológica, con el uso de flora nativa, y sigo echando en falta otros enfoques híbridos y que conecten con la historia de la jardinería y nuestra propia historia. En los últimos pocos años se han publicado manuales interesantes que insisten en el uso de flora nativa en jardinería, y es una buena línea de trabajo, aunque la jardinería no debe basar su identidad en una lista de especies nativas. La propia idea de _identidad_ que escuchamos con frecuencia es más un plan político que una realidad social, y la jardinería debería más bien, como todo arte, plantear preguntas, y no que evitar que se hagan.
 
@@ -124,9 +126,9 @@ Además de casi 30 fichas con una selección de especies nativas recomendadas, d
 - Los jardines autóctonos pueden servir de corredores ecológicos y ayudar así a minimizar los efectos negativos que causa la fragmentación de los hábitats naturales debido a la urbanización excesiva.
 - Un jardín canario da a conocer la flora local, poniéndola en valor desde un punto de vista paisajístico y didáctico. Proporciona, asimismo, el marco ideal para reivindicar la naturaleza de las islas frente a la vegetación exótica, tan utilizada en la jardinería convencional, acercando así la vegetación natural de nuestro archipiélago a la población residente y visitante. Nuestra vegetación es única y debemos conocerla y difundirla. 
 
-### Proyecto de Renaturalización Urbana en el marco de los Objetivos de Desarrollo Sostenible (ODS) y la Agencia Urbana Española (AUE)
+### Proyecto de Renaturalización Urbana
 
-En 2025 se desarrolla por GesPlan y la Consejería de Política Territorial, Cohesión Territorial y Aguas del Gobierno de Canarias [renaturalizacionurbanacanaria.com](https://renaturalizacionurbanacanaria.com/), un proyecto muy detallado y amplio, que:
+En 2025 se desarrolla el **Proyecto de Renaturalización Urbana en el marco de los Objetivos de Desarrollo Sostenible (ODS) y la Agencia Urbana Española (AUE)** por GesPlan y la Consejería de Política Territorial, Cohesión Territorial y Aguas del Gobierno de Canarias [renaturalizacionurbanacanaria.com](https://renaturalizacionurbanacanaria.com/), un proyecto muy detallado y amplio, que:
 
 > ... establece criterios interdisciplinares para orientar la renaturalización de ciudades y pueblos del archipiélago. Su finalidad es promover una infraestructura verde y azul multifuncional, integrada en el planeamiento urbanístico y en el diseño urbano
 
@@ -170,8 +172,9 @@ En resumen, un Manual interesante, orientado a lo que está: flora nativa y su u
 
 ![Fichas Manual buenas practicas GobCan](images/manualgobcanfichas.jpg)
 
+***
 
-# ¿Por qué es bueno tener jardines en nuestro CIFP?
+## ¿Por qué es bueno tener jardines en nuestro CIFP?
 
 ##### La barrera de árboles: aire más limpio y menos ruido. 
 Las barreras vegetales filtran contaminantes del tráfico, absorben ruido exterior y mejoran la calidad del aire interior, repercutiendo directamente en la función cognitiva. Por suerte, todo el perímetro del Centro que da a la Avenida y al tranvía tiene arbolado diverso, que está permanentemente amortiguando la contaminación sonora del tráfico, los humos y el ruido visual (si no estuvieran veríamos fachadas de viviendas con elementos arquitectónicas duros y colores discutibles). Cuando se construyó el Centro, hace más de 40 años, había mucha menos densidad de tráfico en la zona, no existía el tranvía, algunos de estos edificios no se habían construido, por lo que hay que agradecer a quienes tomaron la decisión de plantar esas barreras vegetales todo lo que han beneficiado a las personas del futuro, o sea, nosotras y nosotros.
@@ -196,7 +199,6 @@ Cito este fragmento del resumen de ese estudio porque cada vez que lo leo me par
 > Las comparaciones entre los cinco grupos de plantas estudiados revelaron que la observación de plantas con formas palmadas o compuestas (con orientación descendente) aumentó significativamente la potencia relativa de las ondas gamma y la frecuencia del borde espectral al 90 % en el lóbulo parietal izquierdo, lo que indica una mayor concentración (P < 0,05). Asimismo, la observación de plantas —en comparación con la observación de espacios vacíos— activó significativamente el espectro de potencia de las ondas beta altas en los lóbulos parietales izquierdo y derecho (P < 0,05), sin que se observaran diferencias significativas entre las distintas formas de las plantas. El análisis mediante el MDS mostró que los participantes se sentían más cómodos y estables al observar plantas de forma redondeada (P < 0,001), mientras que experimentaban un mayor grado de disfrute al observar plantas de forma palmada (P < 0,001). Estos hallazgos demuestran que la forma de las hojas de las plantas ornamentales influye de manera diferenciada en las respuestas psicofisiológicas y psicoemocionales humanas, y aportan evidencia para el diseño de espacios interiores con vegetación basado en la forma.
 > <cite>― [Effects of Leaf Shape of Foliage Plants on Human Psychophysiological Responses](http://journals.ashs.org/view/journals/hortsci/61/2/article-p466.xml)
 
-
 ##### Teoría de la Restauración de la Atención
 
 Los psicólogos Rachel y Stephen Kaplan desarrollaron a finales de la década de 1980 su Teoría de la Restauración de la Atención (ART), donde distinguen tres tipos de **atención**: 
@@ -217,10 +219,7 @@ En un centro educativo como el nuestro, al mirar plantas moverse ligeramente o c
 ![Portada libro Kaplan](images/2026librokaplan.jpg)
 &emsp;&emsp;_Portada del libro básico de Rachel y Stephen Kaplan y su dedicatoria: "A la buena tierra, y todas las cosas verdes y que crecen"_.
 
-
 El texto fundamental de Rachel y Stephen Kaplan es el libro [The Experience of Nature: A Psychological Perspective](https://archive.org/details/experienceofnatu00kapl), de 1989. Resume sus estudios de 20 años buscando comprender cómo perciben las personas la naturaleza y qué tipos de entornos naturales prefieren, qué beneficios psicológicos parecen obtener de las experiencias en la naturaleza y por qué los jardines pueden ser tan importantes.
-
-
 
 ##### Orden, caos y estímulos
 
@@ -260,17 +259,16 @@ Ya se ha hablado de los objetivos educativos, la educación ambiental, el conoci
 > “El jardín tiene su propio tiempo, sobre el que yo no puedo disponer. Cada planta tiene su propio tiempo específico. Es asombroso cómo cada planta tiene una conciencia del tiempo muy marcada, quizá incluso más que el hombre, que hoy de alguna manera se ha vuelto atemporal, pobre de tiempo. El jardín posibilita una intensa experiencia temporal. Durante mi trabajo en el jardín me he enriquecido de tiempo. El jardín para el que se trabaja devuelve mucho. Me da ser y tiempo. La espera incierta, la paciencia necesaria, el lento crecimiento, engendran un sentido especial del tiempo. En la Crítica de la razón pura, Kant describe el conocimiento como una actividad remunerada. Según Kant, el conocimiento trabaja por una «ganancia realmente nueva». En la primera edición de la Crítica de la razón pura, Kant habla de «cultivo» en lugar de «ganancia». ¿Qué motivo pudo haber tenido Kant para reemplazar «cultivo» por «ganancia» en la segunda edición? Acaso «cultivo» le recordara demasiado a Kant la amenazadora fuerza del elemento, la tierra, la incertidumbre y la imprevisibilidad inmanentes a ella, la resistencia, el poder de la naturaleza, que habrían incomodado sensiblemente el sentimiento de autonomía y libertad del sujeto kantiano. El asalariado urbanita podrá desempeñar su trabajo independientemente del cambio de las estaciones, pero eso le resulta imposible al campesino, que está sujeto a su ritmo.”
 > <cite>― Byung-Chul Han, en Loa a la tierra. Un viaje al jardín.</cite>
 
+***
 
-![Barra verde](images/jard01barraverde.jpg)
-
-# Algo de botánica
+## Algo de botánica
 
 
-## Conocer los nombres de las plantas
+### Conocer los nombres de las plantas
 
 La taxonomía botánica clasifica y nombra a las plantas. Los nombres de las plantas reflejan su origen, características, propiedades, su historia. La asignación de nombres botánicos no es un proceso arbitrario: tiene profundas raíces históricas y culturales. En el siglo XVIII, el botánico sueco Carl Linnaeus (en español Linneo) introdujo un sistema binomial de nomenclatura, donde cada especie se identifica mediante dos términos: el género y la especie. Este sistema se usa aún hoy en día y es la base de los nombres botánicos que conocemos. El género es un grupo de especies relacionadas, mientras que la especie es la unidad básica de clasificación. Por ejemplo, una de nuestras plantas, _Dracaena draco L._: _Dracaena_ es el género y _draco_ es la especie. Este enfoque sistemático permite una clasificación precisa y universal de las plantas. 
 
-### Los nombres comunes
+##### Los nombres comunes
 El  nombre común de _Dracaena draco_ es drago, y en este caso podríamos pensar que es un nombre inconfundible. Pero hay muchas plantas de nuestro Archipiélago que según la isla, zona de la isla o localidad se conocen con nombres distintos. Veamos un ejemplo extremo de una planta originaria de México y América del Sur y extendida por todo el mundo: la _Mirabilis jalapa_, que también está en estos jardines, tiene infinidad de nombres comunes en diversas partes del mundo, muchos de ellos en referencia a que abren sus flores y difunden su aroma al atardecer/anochecer:
 
 ![Mirabilis en Florida](images/02mirabilisflorida.jpg)
@@ -285,7 +283,7 @@ _dondiego de noche_ es quizá el nombre más común en España, pero por ejemplo
 
 Así pues, los nombres comunes pueden ser muy inexactos y no nos sirven para identificar ni por supuesto clasificar.
 
-### Linneo
+##### Linneo
 En 1753, Linneo publicó el primer volumen de su obra _Species plantarum_, recogiendo todas las especies de plantas conocidas, alrededor de 6.000 (hoy en día se calculan en unas 390.000).
 
 ![SPPlantarum](images/02speciesplantarum.jpg)
@@ -296,7 +294,7 @@ El nombre científico de una especie está compuesto en realidad por tres elemen
 
 ![LinneoWTF](images/02linneog.jpg)
 
-#### Nombrar es poseer
+##### Nombrar es poseer
 El entusiasmo por el sistema binomial de Linneo puede entibiarse un poco si, ya en el siglo XXI, leemos a Jamaica Kincaid (su libro lo puedes encontrar en la sección de [Bibliografía](https://jardinedu.github.io/cifpcm/biblio)) escribiendo lo siguiente:
 
 >Cuando el invasor español Hernán Cortés y su ejército llegaron a México, se encontraron con "jardines flotantes... rebosantes de flores y hortalizas, que se desplazaban como balsas sobre las aguas" ... Es muy probable que, en el transcurso de una sola generación, la mayoría de los habitantes de aquel lugar —México—, devastados espiritualmente, perdieran el contacto con esa idea tan singular: cultivar algo sin otro motivo que el puro placer de hacerlo... Sin duda, si tras la conquista una mujer azteca hubiera entrado en una tienda y dicho: "Es el cumpleaños de mi marido. Me gustaría regalarle unas flores. ¿Podría darme un ramo de _cocoxochitl_, por favor?", nadie habría podido ayudarla, porque _cocoxochitl_ ya no era el nombre de esa flor. Se había convertido en la _dalia_... ¿En qué momento se aloja en el corazón el germen de la posesión? ... [a la dalia] ¿quién la vio por primera vez y la deseó con tal intensidad que fue arrancada del lugar donde siempre había estado, transformada —mediante hibridación— y rebautizada? Hernán Cortés ni siquiera se habría fijado en ella; para él, la dalia no habría sido más que un detalle —un detalle insignificante— dentro de algo mucho mayor y más sombrío: la conquista. La dalia llegó a Europa; fue hibridada por el botánico sueco Andreas Dahl, en cuyo honor recibió su nombre... Es comprensible que un hombre como Andreas Dahl no pusiera reparos a que una planta llevara su nombre; al fin y al cabo, estábamos en el siglo XVIII y el honor se lo concedía un rey (un Carlos de España, quien bien podría haber bautizado la flor con su propio nombre, o con el de un pariente cercano, o incluso con el de cualquiera de los muchos secuaces a su servicio). Andreas Dahl estaba muy familiarizado con la costumbre de asignar nombres, pues había sido discípulo de Carlos Linneo... Nombrar las cosas es algo tan crucial para la posesión —como un candado espiritual cuya llave ha sido arrojada a un lugar irrecuperable— que equivale a un asesinato, a un borrado...
@@ -304,7 +302,7 @@ El entusiasmo por el sistema binomial de Linneo puede entibiarse un poco si, ya 
 ![hernan y dalia](images/2026hernanydalia.jpg)
 &emsp;&emsp;_Hernán Cortés | Dahlia superflua. [Curtis's Botanical Magazine, Vol. 44.](https://bibdigital.rjb.csic.es/records/item/1755239-curtis-s-botanical-magazine-1801-vol-44-vol-2-of-the-new-series)_
 
-## Un poco más de ciencia
+### Un poco más de ciencia
 
 Los nombres científicos de las plantas son estandarizados de acuerdo con el Código Internacional de Nomenclatura Botánica y facilitan su estudio, identificación y conservación.
 El Código Internacional de Nomenclatura para algas, hongos y plantas es el conjunto de reglas y recomendaciones que 
@@ -317,7 +315,7 @@ Este Código está coordinado por la [International Association for Plant Taxono
 La ciencia es algo vivo, y el Código se corrige cada seis años en un Congreso Internacional de Botánica (IBC). El Código actual, la 17.ª edición, es el resultado del XIX IBC celebrado en Shenzhen en 2017, así que ahora se llama **Shenzhen Code**.
 
 
-## Biodiversidad y el caso de las Islas Canarias
+### Biodiversidad y el caso de las Islas Canarias
 
 El Archipiélago canario es la región más biodiversa de España.
 A pesar de su escasa superficie, alberga 17.631 especies terrestres y 7.888 marinas, cifras del Banco de Datos de Biodiversidad de Canarias. Junto con los archipiélagos de la Macaronesia y la cuenca del Mediterráneo, las Islas Canarias forman parte de uno de los **25 puntos calientes de biodiversidad mundial**. 
@@ -332,7 +330,7 @@ En 2023 han sido descritos al menos 45 endemismos en el Archipiélago. No signif
 Desgraciadamente la **gran fragilidad** de los ecosistemas en Canarias también es una realidad. Nuestros endemismos disponen de menos recursos, sus poblaciones son reducidas y, por lo general, carecen de mecanismos de defensa ante depredadores. 
 El cambio climático, la introducción de especies exóticas invasoras (animales y vegetales), la presión humana, la saturación urbanística y el modelo de turistocracia afectan gravemente a las especies endémicas, muchas de ellas en peligro de extinción. 
 
-### Qué es la fragilidad: Tres ejemplos recientes para llorar: 
+##### Qué es la fragilidad: Tres ejemplos recientes para llorar: 
 
 - El pico de paloma de La Gomera (_Lotus gomerythus_). En la revista [Conservación vegetal, número 24, noviembre 2020. Boletín de la Sociedad Española de Biología de la Conservación de Plantas](https://www.conservacionvegetal.org/wp-content/uploads/2020/12/Conservacion_24.pdf), a partir de la página 30, los protagonistas del descubrimiento cuentan su historia, en febrero de 2016: descubren el único ejemplar conocido de _Lotus gomerythus_. Obviamente la nueva especie necesitó estudios taxonómicos que la confirmaron como tal en 2019. Desde 2019, de ese ejemplar se obtuvieron hasta 50 esquejes pero ninguno sobrevivió. Finalmente en febrero de 2025 ese único ejemplar silvestre, aislado en lo alto de un roque casi inaccesible, se secó y la especie se extinguió con él, quizá (es posible, solo posible, que se encuentren más ejemplares). Las causas no están claras: ¿cambio climático?¿sobreexplotación de acuíferos?¿qué pasó con el resto de ejemplares de esta especie?
 
