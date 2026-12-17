@@ -280,6 +280,12 @@ Este libro recién publicado en España es excelente. Aunque más que un libro d
 
 ***
 
+| Encabezado1 | Encabezado2 | Encabezado3 |
+|-------------|-------------|-------------|
+| Dato1       | Dato2       | Dato3       |
+| Dato4       | Dato5       | Dato6       |
 
 ***
 
+
+***
