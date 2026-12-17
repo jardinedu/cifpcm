@@ -55,6 +55,8 @@ Por último, no creo que ni siquiera sea necesario explicar los beneficios para 
 
 ![Portada La mente bien ajardinada](images/blamentebienajardinada1000px.jpg)
 
+Más adelante en esta página me he decidido a desarrollar un poco más este tema con un el apartado **¿Por qué es bueno tener jardines en nuestro CIFP?**. 
+
 * * *
 
 ## ¿Qué jardinería?
@@ -168,10 +170,95 @@ En resumen, un Manual interesante, orientado a lo que está: flora nativa y su u
 
 ![Fichas Manual buenas practicas GobCan](images/manualgobcanfichas.jpg)
 
+
+# ¿Por qué es bueno tener jardines en nuestro CIFP?
+
+##### La barrera de árboles: aire más limpio y menos ruido. 
+Las barreras vegetales filtran contaminantes del tráfico, absorben ruido exterior y mejoran la calidad del aire interior, repercutiendo directamente en la función cognitiva. Por suerte, todo el perímetro del Centro que da a la Avenida y al tranvía tiene arbolado diverso, que está permanentemente amortiguando la contaminación sonora del tráfico, los humos y el ruido visual (si no estuvieran veríamos fachadas de viviendas con elementos arquitectónicas duros y colores discutibles). Cuando se construyó el Centro, hace más de 40 años, había mucha menos densidad de tráfico en la zona, no existía el tranvía, algunos de estos edificios no se habían construido, por lo que hay que agradecer a quienes tomaron la decisión de plantar esas barreras vegetales todo lo que han beneficiado a las personas del futuro, o sea, nosotras y nosotros.
+
+![barrera de arboles](images/XXXXXXXXXXXXX.jpg)
+&emsp;&emsp;_Barrera de arbolado del CIFP_
+
+
+##### Las plantas de hoja grande
+La presencia de plantas en aulas, talleres y zonas comunes mejora la recuperación de la fatiga mental, el aprendizaje efectivo, la precisión en tareas prácticas y reduce el estrés académico o laboral. Estudios experimentales con medición electroencefalográfica (EEG) en estudiantes adultos demostró que observar plantas de interior de hoja grande durante solo 5 minutos entre tareas exigentes incrementa las ondas cerebrales alfa (asociadas a calma y concentración) y mejora la tasa de acierto al retomar el trabajo. Investigaciones recientes (de 2025) sobre función ejecutiva y fatiga en mayores de 18 años, por ejemplo [The potential of dynamic plants for attention and stress recovery](https://pubmed.ncbi.nlm.nih.gov/39835923/) muestran que las aulas Y zonas con vegetación y movimiento natural atenúan el agotamiento tras tareas prolongadas y mejoran el estado de ánimo. Las zonas arboladas y jardines transitadas en los descansos acelera la recuperación mental entre bloques de clase y mejora la interacción social entre compañeros.
+
+Observar plantas de hoja grande en jardines exteriores comunes produce una sensación inmediata de refugio, calma profunda y descanso visual más intenso que las especies de hoja muy pequeña o rígida. La psicología ambiental y los estudios sobre percepción foliar explican por qué el tamaño y la forma de la hoja marcan la diferencia en espacios compartidos: mayor efecto de "refugio" y calma visual, 
+
+![Hojas](images/2026hojasgrandes.jpg)
+&emsp;&emsp;_Canarina surgiendo entre las grandes hojas del filodendro, al llegar el otoño | Hojas de platanilo | Hojas de calas | Hoja recién nacida de monstera, paradigma de sensualidad_
+
+
+Las hojas anchas y grandes (como las de Monstera, Alocasia, Filodendros, presentes en nuestreos jardines) cubren una mayor superficie de nuestro campo visual con un tono verde homogéneo. Esto reduce el "ruido visual" de muros, cemento o vallas del recinto.
+Investigaciones, como por ejemplo las  publicadas en **HortScience**, midieron la actividad cerebral (EEG) y el ritmo cardíaco ante distintas morfologías vegetales. Comprobaron que las hojas redondeadas y amplias activan ondas cerebrales vinculadas a la relajación fisiológica, mientras que las hojas palmadas o divididas (como palmeras o Monsteras) estimulan la claridad mental y la concentración.
+
+Cito este fragmento del resumen de ese estudio porque cada vez que lo leo me parece igual de extraordinario:  
+
+> Las comparaciones entre los cinco grupos de plantas estudiados revelaron que la observación de plantas con formas palmadas o compuestas (con orientación descendente) aumentó significativamente la potencia relativa de las ondas gamma y la frecuencia del borde espectral al 90 % en el lóbulo parietal izquierdo, lo que indica una mayor concentración (P < 0,05). Asimismo, la observación de plantas —en comparación con la observación de espacios vacíos— activó significativamente el espectro de potencia de las ondas beta altas en los lóbulos parietales izquierdo y derecho (P < 0,05), sin que se observaran diferencias significativas entre las distintas formas de las plantas. El análisis mediante el MDS mostró que los participantes se sentían más cómodos y estables al observar plantas de forma redondeada (P < 0,001), mientras que experimentaban un mayor grado de disfrute al observar plantas de forma palmada (P < 0,001). Estos hallazgos demuestran que la forma de las hojas de las plantas ornamentales influye de manera diferenciada en las respuestas psicofisiológicas y psicoemocionales humanas, y aportan evidencia para el diseño de espacios interiores con vegetación basado en la forma.
+> <cite>― [Effects of Leaf Shape of Foliage Plants on Human Psychophysiological Responses](http://journals.ashs.org/view/journals/hortsci/61/2/article-p466.xml)
+
+
+##### Teoría de la Restauración de la Atención
+
+Los psicólogos Rachel y Stephen Kaplan desarrollaron a finales de la década de 1980 su Teoría de la Restauración de la Atención (ART), donde distinguen tres tipos de **atención**: 
+
+- Atención dirigida, provocada por estudiar, leer textos técnicos, mirar pantallas, conducir en tráfico o trabajar en un taller: exige esfuerzo consciente y bloquear distracciones. Agota al cerebro, provocando fatiga mental, irritabilidad y errores.
+
+- Fascinación dura (Hard Fascination), provocada por ver televisión intensa, videojuegos, notificaciones del móvil o luces de neón: captura la atención de golpe, pero satura los sentidos y no deja espacio para reflexionar ni descansar.
+
+- Fascinación blanda (Soft Fascination). provocada por ver el movimiento de hojas grandes con la brisa, las nubes, el agua corriendo o los patrones de luz entre ramas: atrae la mirada de forma amable y predecible. Apaga el esfuerzo mental y recarga nuestra capacidad de atención
+
+
+La **Soft Fascination** (o fascinación blanda) es un concepto clave de la psicología ambiental que describe un tipo de atención suave y sin esfuerzo que captan los estímulos naturales, permitiendo que nuestra mente descanse y recupere su capacidad de concentración. 
+
+En exteriores el viento mueve las hojas grandes con un balanceo lento y predecible. Según la ART, este movimiento suave capta la mirada sin exigir esfuerzo cognitivo, permitiendo que la mente descanse tras el uso intenso de pantallas, maquinaria o estudio. Desde la psicología evolutiva, el follaje exuberante y de hoja ancha se asocia inconscientemente con entornos fértiles, con agua y sombra, lo que disminuye la activación del sistema nervioso simpático (estrés) frente a vegetación espinosa o seca. Esa contemplación del movimiento suave reduce la fatiga atencional:
+
+En un centro educativo como el nuestro, al mirar plantas moverse ligeramente o contemplar un jardín exterior durante el descanso de clase, la corteza prefrontal (encargada del esfuerzo cognitivo) deja de trabajar forzosamente sin caer en el aburrimiento. A diferencia de mirar el móvil en el recreo (que sigue exigiendo procesar información rápida), la fascinación blanda deja suficiente "ancho de banda" mental para asimilar lo aprendido y bajar el ritmo cardíaco. Micro-pausas de 40 segundos a 5 minutos observando elementos naturales con fascinación blanda en zonas comunes (incluso desde una ventana) bastan para reducir fallos en la tarea siguiente.
+
+![Portada libro Kaplan](images/2026librokaplan.jpg)
+&emsp;&emsp;_Portada del libro básico de Rachel y Stephen Kaplan_
+
+
+El texto fundamental de Rachel y Stephen Kaplan es el libro [The Experience of Nature: A Psychological Perspective](https://archive.org/details/experienceofnatu00kapl), de 1989. Resume sus estudios de 20 años buscando comprender cómo perciben las personas la naturaleza y qué tipos de entornos naturales prefieren, qué beneficios psicológicos parecen obtener de las experiencias en la naturaleza y por qué los jardines pueden ser tan importantes.
+
+
+
+##### Orden, caos y estímulos
+
+El ser humano es un organismo «hambriento de información» que lee su entorno para orientarse, actuar y sobrevivir, y necesita entornos comprensibles, seguros y estimulantes para evitar el agotamiento mental. Cuando el entorno es caótico, monótono o exige demasiada atención forzada, aparece el agotamiento mental; los entornos naturales tienden a equilibrar comprensión (entender dónde estás) y exploración (querer seguir descubriendo). Por ejemplo, hablando de legibilidad frente a desorientación: Cuando un recinto (como un instituto o campus) es confuso o monótono, el cerebro gasta energía extra solo en orientarse, lo que aumenta el cansancio y la irritabilidad. El cerebro humano necesita espacios con coherencia y legibilidad. Un jardín organizado estéticamente, donde se distingue con claridad la estructura del espacio y los recorridos, evita la saturación visual y transmite seguridad, confort y amplitud. Combinar distintas texturas, alturas y ciclos de floración aporta complejidad y misterio al entorno. Esta diversidad despierta la curiosidad natural de alumnado y profesorado, manteniendo el interés visual a lo largo de todo el curso y fomentando una conexión positiva y duradera con el espacio educativo.
+
+
+El filósofo Byung-Chul Han explica esto desde otro punto de vista, y escribe en _Loa a la Tierra_: "El tiempo del jardín es un _tiempo de lo distinto_. El jardín tiene su propio tiempo, sobre el que yo no puedo disponer" y también: "El jardín es un _lugar de redención_"
+
+Nuestro cerebro, el cerebro humano, necesita espacios con coherencia y legibilidad, pero también con complejidad y cosas por descubrir. Un jardín organizado estéticamente, donde se distingue con claridad la estructura del espacio y los recorridos, evita la saturación visual y transmite seguridad, confort y amplitud. Combinar distintas texturas, alturas y ciclos de floración aporta complejidad y misterio al entorno. Esta diversidad despierta la curiosidad natural de alumnado y profesorado, manteniendo el interés visual a lo largo de todo el curso y fomentando una conexión positiva y duradera con el espacio educativo.
+
+Este equilibrio entre orden y caos es uno de los retos que presenta crear jardines, y uno de mis mayores retos: ni muy limpios ni llenos de restos vegetales; con algunas hierbas adventicias, pero no demasiadas; con flores, pero no todas a la vez; respetando las formas y saliéndose de ellas; con un crecimiento salvaje pero con alguna poda de vez en cuando, etc etc. 
+
+![Intro al patio](images/2026introalpatio.jpg)
+&emsp;&emsp;_Introducción al patio del CIFP_
+
+Un ejemplo: al entrar al CIFP y después de transitar el vestíbulo hay un punto de paso obligado para todo alumnado, profesorado y personal desde donde se tiene una primera visión panorámica del Patio Central. Esa esquina de un parterre es pues, muy importante, por lo que desde 2025 he estado trabajando en su diseño, que no ha sido totalmente planificado, sido guiado por la intuición (seguramente con raíz en la experiencia) y bastante prueba-y-error, con un resultado que me gusta mucho: cuando empecé a trabajar en él había allí una mezcla de especies con diferentes necesidades de riego, lo que ya era complicado, malas hierbas invadiéndolo todo, combinación de colores yu formas extraña, elementos decorativos innecesarios y deteriorados: era un espacio residual _invisible en su abandono_. Un año y medio después he conseguido que funcionen juntas varias especies, ni muchas ni pocas: tenemos plantas altas en el centro, que no impiden la visión de plantas más bajas en los bordes; variedad de texturas vegetales; el borde del parterre se desdibuja con una tradescantia morada que suele desbordarse a cada poco, junto con unas lavandas que dan un aroma sutil, quizá no lo notemos pero está ahí haciendo su efecto; las gauras tienen un movimiento de sus flores ejemplo perfecto de _soft fascination_, casi como la duranta, que también se mueve, pero menos; se combinan colores (inspirados en los colores corporativos del CIFP) en la gama de los fucsia a violeta, esa gama nos resulta equilibrada, todos sus colores están cercanos en el círculo cromático, y a la vez son tonos tan diversos como para generar interés. Ahora se ha convertido en un jardincito _invisible en su equilibrio_, que beneficia a nuestras mentes de forma inconsciente, y que a diario ven, o perciben, cientos de personas. 
+
+##### Conclusiones
+
+
+- Nuestro CIFP está rodeado de una barrera vegetal que nos protege de la contaminación acústica, contaminación del aire, contaminación visual y todo esto contribuye a rebajar el estrés en general y hace que estemos en "nuestro espacio". 
+
+- Los jardines del Centro ofrecen un espacio accesible de "fascinación blanda" (soft fascination), una cierta "naturaleza cercana". Contemplar vegetación entre clases permite desconectar de la presión académica y recuperar la atención dirigida, reduciendo la fatiga mental y el estrés sin necesidad de salir del recinto. 
+
+- Especies de hojas amplias y redondeadas, exuberantes y grandes en lugares muy transitados generan un impacto visual inmediato y envolvente. Su cobertura verde también suaviza la dureza arquitectónica, amortigua el ruido y ofrece micro-descansos visuales espontáneos que calman el ritmo acelerado de los desplazamientos. 
+
+- La organización de los jardines, con sus variaciones de especies de plantas con diferentes formas, texturas, colores, tamaños, son otro factor más que da a nuestros cerebros entornos comprensibles pero estimulantes, esto es positivo para nuestro equilibrio mental.
+
+![Dos vistas de los jardines, diciembre 2026](images/2026dicdetalles.jpg)
+&emsp;&emsp;_Dos vistas de los jardines, diciembre 2026_
+
+> **Integrar vegetación en un centro educativo actúa como una herramienta directa de bienestar cognitivo y emocional**
+
 ### Una cita para concluir este apartado
 
 
-Ya se ha hablado de los objetivos educativos, la educación ambiental, el conocimiento del medio de las Islas Canarias, la educación en sostenibilidad, la jardinería como cultura, solo quiero añadir una cita de uno de los libros que incluyo en la Bibliografía (no son libros técnicos de jardinería, sino de pensamiento):
+Ya se ha hablado de los objetivos educativos, la educación ambiental, el conocimiento del medio de las Islas Canarias, la educación en sostenibilidad, la jardinería como cultura, los beneficios para la salud mental de tener jardines a la vista, solo quiero añadir una cita de uno de los libros que incluyo en la Bibliografía (no son libros técnicos de jardinería, sino de pensamiento):
 
 > “El jardín tiene su propio tiempo, sobre el que yo no puedo disponer. Cada planta tiene su propio tiempo específico. Es asombroso cómo cada planta tiene una conciencia del tiempo muy marcada, quizá incluso más que el hombre, que hoy de alguna manera se ha vuelto atemporal, pobre de tiempo. El jardín posibilita una intensa experiencia temporal. Durante mi trabajo en el jardín me he enriquecido de tiempo. El jardín para el que se trabaja devuelve mucho. Me da ser y tiempo. La espera incierta, la paciencia necesaria, el lento crecimiento, engendran un sentido especial del tiempo. En la Crítica de la razón pura, Kant describe el conocimiento como una actividad remunerada. Según Kant, el conocimiento trabaja por una «ganancia realmente nueva». En la primera edición de la Crítica de la razón pura, Kant habla de «cultivo» en lugar de «ganancia». ¿Qué motivo pudo haber tenido Kant para reemplazar «cultivo» por «ganancia» en la segunda edición? Acaso «cultivo» le recordara demasiado a Kant la amenazadora fuerza del elemento, la tierra, la incertidumbre y la imprevisibilidad inmanentes a ella, la resistencia, el poder de la naturaleza, que habrían incomodado sensiblemente el sentimiento de autonomía y libertad del sujeto kantiano. El asalariado urbanita podrá desempeñar su trabajo independientemente del cambio de las estaciones, pero eso le resulta imposible al campesino, que está sujeto a su ritmo.”
 > <cite>― Byung-Chul Han, en Loa a la tierra. Un viaje al jardín.</cite>
