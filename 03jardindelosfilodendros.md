@@ -156,6 +156,25 @@ El epíteto específico _angelicanum_ recibe su nombre en honor a la botánica b
 
 ***
 
+![Filodendro Birkin](images/specpsfilobirkin.jpg)
+_Capa de la reina en febrero 2025_
+
+### Filodendro Birkin
+_ _Philodendron_ "Birkin"_
+
+El _Philodendron_ "Birkin" o _Philodendron erubescens_ "Birkin" sSurgió como una mutación espontánea del cultivar _Philodendron_ "Rojo Congo", que a su vez es un cruce artificial entre _Philodendron tatei_ y un cultivar de _Philodendron erubescens_
+
+Hay una historia que nos enseñas un par de asuntos sobre cómo funcionan la producción, comercialización y marjketing de plantas en estos años recientes:
+
+En 1996, en un vivero de Florida (EE. UU.), se cruzó _Philodendron_ "Imperial Red" con _Philodendron tatei_ para crear un híbrido compacto, erguido y de hojas rojizas llamado _Philodendron_ "Rojo Congo". Durante la reproducción masiva del "Rojo Congo" mediante cultivo de tejidos in vitro, entre 2000 y 2010, apareció una mutación quimérica espontánea: un ejemplar dejó de producir pigmento rojizo y empezó a sacar hojas verde oscuro con rayas blancas. Se introdujo comercialmente alrededor de 2010. 
+
+Se comercializó como "Birkin", se supone que inspirándose en el famoso bolso Birkin de Hermès, nombrado así por Jane Birkin, en una de esas estrategias de marketing de plantas de interior. Quería dársele un sello de exclusividad, lujo y poderlo vender a hasta 100 euros por planta. Más adelante, como suele ocurrir, cuando la producción crece los precios de las plantas bajan.
+
+También tiene otros nombres como White Wave, que describe mejor su aspecto. Curiosidad: como su variegación, es decir su patrón de líneas blancas, es quimérica e inestable, la planta "recuerda" su historia: no es raro que un Birkin saque de repente una hoja con manchas burdeos o completamente oscura, revirtiendo parcialmente hacia su progenitor, el Rojo Congo.
+
+
+***
+
 ![Capa de la reina](images/specpsfarfugium.jpg)
 _Capa de la reina en febrero 2025_
 
@@ -272,11 +291,14 @@ Planta de la familia de las _aráceas_ cuya raíz es el _ñame_. Las ñameras ne
 Parece ser originaria de una amplia zona desde el nordeste de la India al Sureste de Asia, según otros autores se extiende también hasta Australia, Nueva Guinea, Islas Marshall. Se cultiva desde hace miles de años en las montañas de Papúa Nueva Guinea, doinde se la conoce como _taro_. Puede vegetar en arrozales o en tierras altas donde el agua es suministrada constantemente por lluvia o irrigación. Algunas variedades crecen también fuera de los trópicos, en lugares como Galicia, Corea y Japón.
 
 Es un alimento tradicional en muchas áreas tropicales del mundo y la base para hacer el _poi_ en Hawái. La planta es indigerible si se come cruda (cruda es, de hecho, tóxica). Cocinada es rica en vitaminas y minerales y fuente de fibra. Se consume como acompañamiento de platos de carne, pollo o pescado o bien formando parte del popular sancocho (principalmente en Venezuela, Colombia, República Dominicana y Panamá). En Canarias se suele usar como parte de la cocina tradicional (el ñame cocido es una comida asociada a las celebraciones navideñas), siendo uno de tantos vínculos canarios con Cuba y el Caribe también. 
-Aún hay algunos cultivos en los barrancos de Anaga y sobre todo en La Palma y La Gomera, aunque se considera un cultivo en vías de extinción.
 
+Aún hay algunos cultivos en los barrancos de Anaga y sobre todo en La Palma y La Gomera, aunque se considera en vías de extinción.
 
 ![Cultivos de ñame en Anaga](images/jard12anaga.jpg)
 &emsp;&emsp;_Cultivos de Ñamera en el Macizo de Anaga, Tenerife. Típica plaza en Canarias con ñameras en una fuente_
+
+Recordemos que la _Colocasia_ está catalogada como especie exótica invasora en cauces de barrancos húmedos de las islas, por lo que no hay que usarla en jardinería cerca de esas zonas.
+
 
 ***
 
@@ -437,6 +459,27 @@ Estudios recientes han investigado la interacción entre las plantas y los colib
 
 ![heliconias y colibris](images/jard2026helicolib.jpg)
 &emsp;&emsp;___Colibrís y heliconias. Fotos: mbakok (licencia CCBy) y plantpollinator (licencia CCByNcSa), ambos en Flickr._
+
+***
+
+![Alocasia Micho](images/specpsalocasiamicho.jpg)
+
+### Alocasia
+_Alocasia micholitzian_
+
+La _Alocasia micholitziana_ 'Frydek' (conocida también como Alocasia de terciopelo verde o Green Velvet) es una planta tropical rizomatosa de hoja grande y textura aterciopelada de color verde oscuro intenso, atravesada por nervios muy marcados de color blanco brillante. Pertenece a la familia _Araceae_ y es una selección cultivada de una especie endémica de las selvas húmedas de Filipinas. Como otras aráceas, contiene oxalatos de calcio y resulta tóxica por ingestión para mascotas y niños.
+
+Lleva el apellido de Wilhelm Micholitz, un cazador de plantas alemán que recolectó la especie en Filipinas para el famoso vivero británico de Henry Frederick Conrad Sander, quien la describió formalmente en 1912.
+
+Aunque el nombre oficial se le dio por Micholitz, la revista _Curtis’s Botanical Magazine_ documentó que el primer europeo en encontrar esta planta fue el explorador y farmacéutico alemán August Loher, alrededor de 1898, en las selvas húmedas de montaña de la provincia de Benguet, al norte de la isla de Luzón (Filipinas). Sin embargo, aquel primer hallazgo pasó casi inadvertido en Europa. Unos diez años después, el recolector alemán Wilhelm Micholitz, famoso cazador de orquídeas y plantas exóticas que viajaba por el sudeste asiático recolectando ejemplares vivos en condiciones extremas, volvió a localizarla en las mismas selvas sombrías de Luzón. Micholitz trabajaba a sueldo para Henry Frederick Conrad Sander, dueño de _Sander & Sons_ en Inglaterra, el vivero de plantas tropicales más prestigioso de la época victoriana y eduardiana. Micholitz envió los rizomas vivos en barco hasta Inglaterra, donde lograron aclimatarse en invernadero hacia 1910. En 1912, el propio Henry Sander describió formalmente la especie en la revista británica _The Gardeners' Chronicle_ y decidió bautizarla _Alocasia micholitziana_ en honor a su recolector más incansable. La planta silvestre original desapareció casi por completo de los viveros europeos durante décadas y hoy está catalogada como especie vulnerable en Filipinas debido a la recolección ilegal. Décadas más tarde, en Estados Unidos (a partir de material reproducido mediante cultivo de tejidos _in vitro_ en un laboratorio de Texas), se seleccionó y estabilizó una línea comercial compacta y muy vigorosa, popularizada como _Alocasia micholitziana_ "Frydek", atribuido a un homenaje a un cultivador o viverista de apellido Frydek.
+
+En su apogeo, en las décadas de 1880 y 1890, los viveros  _Sander & Sons_ tenían unos 60 grandes invernaderos calefactados donde llegaron a manejarse cerca de dos millones de plantas tropicales enviadas por sus recolectores desde Asia y América. El vivero creció tanto que Sander construyó un ramal y apeadero propio junto a la línea de ferrocarril entre Hatfield y St. Albans para recibir toneladas de carbón con las que calentar los invernaderos y despachar plantas hacia Londres y Europa.
+
+En Canarias, las _Alocasias_, especialmente las especies grandes de jardín como _Alocasia macrorrhizos_, reciben popularmente nombres como oreja de elefante, ñamera o ñame, pero es que en las islas, en habla común, suelen mezclarse esos nombres para dos plantas diferentes: las _Alocasias_ ornamentales con su pariente cercana y naturalizada en barrancos húmedos, la _Colocasia esculenta_.
+
+En jardines y viveros locales es muy común llamar "ñamera" por extensión a cualquier _Alocasia_ de hoja grande, pero ¡CUIDADO!: mientras que la Alocasia es estrictamente ornamental y tóxica si se ingiere, la ñamera verdadera, la _Colocasia esculenta_, sí que es comestible (su tubérculo, una vez cocido, el famoso "ñame").
+
+Recordemos que la _Colocasia_ está catalogada como especie exótica invasora en cauces de barrancos húmedos de las islas, por lo que no hay que usarla en jardinería cerca de esas zonas.
 
 
 ***
