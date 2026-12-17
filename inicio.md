@@ -176,8 +176,8 @@ En resumen, un Manual interesante, orientado a lo que está: flora nativa y su u
 ##### La barrera de árboles: aire más limpio y menos ruido. 
 Las barreras vegetales filtran contaminantes del tráfico, absorben ruido exterior y mejoran la calidad del aire interior, repercutiendo directamente en la función cognitiva. Por suerte, todo el perímetro del Centro que da a la Avenida y al tranvía tiene arbolado diverso, que está permanentemente amortiguando la contaminación sonora del tráfico, los humos y el ruido visual (si no estuvieran veríamos fachadas de viviendas con elementos arquitectónicas duros y colores discutibles). Cuando se construyó el Centro, hace más de 40 años, había mucha menos densidad de tráfico en la zona, no existía el tranvía, algunos de estos edificios no se habían construido, por lo que hay que agradecer a quienes tomaron la decisión de plantar esas barreras vegetales todo lo que han beneficiado a las personas del futuro, o sea, nosotras y nosotros.
 
-![barrera de arboles](images/XXXXXXXXXXXXX.jpg)
-&emsp;&emsp;_Barrera de arbolado del CIFP_
+![barrera de arboles](images/2026barreravegetalcifp.jpg)
+&emsp;&emsp;_Barrera de arbolado entre CIFP y sus edificios y la Avenida, el tranvía, y los edifciios residenciales. Los lados sur y este dan hacia un gran parque y un gran espacio libre con un depósito de agua, respectivamente_
 
 
 ##### Las plantas de hoja grande
@@ -187,7 +187,6 @@ Observar plantas de hoja grande en jardines exteriores comunes produce una sensa
 
 ![Hojas](images/2026hojasgrandes.jpg)
 &emsp;&emsp;_Canarina surgiendo entre las grandes hojas del filodendro, al llegar el otoño | Hojas de platanilo | Hojas de calas | Hoja recién nacida de monstera, paradigma de sensualidad_
-
 
 Las hojas anchas y grandes (como las de Monstera, Alocasia, Filodendros, presentes en nuestreos jardines) cubren una mayor superficie de nuestro campo visual con un tono verde homogéneo. Esto reduce el "ruido visual" de muros, cemento o vallas del recinto.
 Investigaciones, como por ejemplo las  publicadas en **HortScience**, midieron la actividad cerebral (EEG) y el ritmo cardíaco ante distintas morfologías vegetales. Comprobaron que las hojas redondeadas y amplias activan ondas cerebrales vinculadas a la relajación fisiológica, mientras que las hojas palmadas o divididas (como palmeras o Monsteras) estimulan la claridad mental y la concentración.
@@ -227,8 +226,7 @@ El texto fundamental de Rachel y Stephen Kaplan es el libro [The Experience of N
 
 El ser humano es un organismo «hambriento de información» que lee su entorno para orientarse, actuar y sobrevivir, y necesita entornos comprensibles, seguros y estimulantes para evitar el agotamiento mental. Cuando el entorno es caótico, monótono o exige demasiada atención forzada, aparece el agotamiento mental; los entornos naturales tienden a equilibrar comprensión (entender dónde estás) y exploración (querer seguir descubriendo). Por ejemplo, hablando de legibilidad frente a desorientación: Cuando un recinto (como un instituto o campus) es confuso o monótono, el cerebro gasta energía extra solo en orientarse, lo que aumenta el cansancio y la irritabilidad. El cerebro humano necesita espacios con coherencia y legibilidad. Un jardín organizado estéticamente, donde se distingue con claridad la estructura del espacio y los recorridos, evita la saturación visual y transmite seguridad, confort y amplitud. Combinar distintas texturas, alturas y ciclos de floración aporta complejidad y misterio al entorno. Esta diversidad despierta la curiosidad natural de alumnado y profesorado, manteniendo el interés visual a lo largo de todo el curso y fomentando una conexión positiva y duradera con el espacio educativo.
 
-
-El filósofo Byung-Chul Han explica esto desde otro punto de vista, y escribe en _Loa a la Tierra_: "El tiempo del jardín es un _tiempo de lo distinto_. El jardín tiene su propio tiempo, sobre el que yo no puedo disponer" y también: "El jardín es un _lugar de redención_"
+El filósofo Byung-Chul Han explica esto desde otro punto de vista, y escribe en _Loa a la Tierra_: "El tiempo del jardín es un _tiempo de lo distinto_. El jardín tiene su propio tiempo, sobre el que yo no puedo disponer" y también: "El jardín es un _lugar de redención_". Más adelante incluiré una cita más larga de este pensador.
 
 Nuestro cerebro, el cerebro humano, necesita espacios con coherencia y legibilidad, pero también con complejidad y cosas por descubrir. Un jardín organizado estéticamente, donde se distingue con claridad la estructura del espacio y los recorridos, evita la saturación visual y transmite seguridad, confort y amplitud. Combinar distintas texturas, alturas y ciclos de floración aporta complejidad y misterio al entorno. Esta diversidad despierta la curiosidad natural de alumnado y profesorado, manteniendo el interés visual a lo largo de todo el curso y fomentando una conexión positiva y duradera con el espacio educativo.
 
@@ -256,7 +254,6 @@ Un ejemplo: al entrar al CIFP y después de transitar el vestíbulo hay un punto
 > **Integrar vegetación en un centro educativo actúa como una herramienta directa de bienestar cognitivo y emocional**
 
 ### Una cita para concluir este apartado
-
 
 Ya se ha hablado de los objetivos educativos, la educación ambiental, el conocimiento del medio de las Islas Canarias, la educación en sostenibilidad, la jardinería como cultura, los beneficios para la salud mental de tener jardines a la vista, solo quiero añadir una cita de uno de los libros que incluyo en la Bibliografía (no son libros técnicos de jardinería, sino de pensamiento):
 
