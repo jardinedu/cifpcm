@@ -162,11 +162,11 @@ _Capa de la reina en febrero 2025_
 ### Filodendro Birkin
 _ _Philodendron_ "Birkin"_
 
-El _Philodendron_ "Birkin" o _Philodendron erubescens_ "Birkin" sSurgió como una mutación espontánea del cultivar _Philodendron_ "Rojo Congo", que a su vez es un cruce artificial entre _Philodendron tatei_ y un cultivar de _Philodendron erubescens_
+El _Philodendron_ "Birkin" o _Philodendron erubescens_ "Birkin" surgió como una mutación espontánea del cultivar _Philodendron_ "Rojo Congo", que a su vez es un cruce artificial entre _Philodendron tatei_ y un cultivar de _Philodendron erubescens_.
 
-Hay una historia que nos enseñas un par de asuntos sobre cómo funcionan la producción, comercialización y marjketing de plantas en estos años recientes:
+Hay una historia que nos enseña un par de asuntos sobre cómo funcionan la producción, comercialización y marketing de plantas en estos años recientes:
 
-En 1996, en un vivero de Florida (EE. UU.), se cruzó _Philodendron_ "Imperial Red" con _Philodendron tatei_ para crear un híbrido compacto, erguido y de hojas rojizas llamado _Philodendron_ "Rojo Congo". Durante la reproducción masiva del "Rojo Congo" mediante cultivo de tejidos in vitro, entre 2000 y 2010, apareció una mutación quimérica espontánea: un ejemplar dejó de producir pigmento rojizo y empezó a sacar hojas verde oscuro con rayas blancas. Se introdujo comercialmente alrededor de 2010. 
+En 1996, en un vivero de Florida (EE. UU.), se cruzó _Philodendron_ "Imperial Red" con _Philodendron tatei_ para crear un híbrido compacto, erguido y de hojas rojizas llamado _Philodendron_ "Rojo Congo". Durante la reproducción masiva del "Rojo Congo" mediante cultivo de tejidos in vitro, entre 2000 y 2010, apareció una mutación quimérica espontánea: un ejemplar dejó de producir pigmento rojizo y empezó a sacar hojas verde oscuro con rayas blancas. Por supuesto esta rareza no se desechó, al contrario: se introdujo comercialmente alrededor de 2010. 
 
 Se comercializó como "Birkin", se supone que inspirándose en el famoso bolso Birkin de Hermès, nombrado así por Jane Birkin, en una de esas estrategias de marketing de plantas de interior. Quería dársele un sello de exclusividad, lujo y poderlo vender a hasta 100 euros por planta. Más adelante, como suele ocurrir, cuando la producción crece los precios de las plantas bajan.
 
@@ -477,7 +477,7 @@ En su apogeo, en las décadas de 1880 y 1890, los viveros  _Sander & Sons_ tení
 
 En Canarias, las _Alocasias_, especialmente las especies grandes de jardín como _Alocasia macrorrhizos_, reciben popularmente nombres como oreja de elefante, ñamera o ñame, pero es que en las islas, en habla común, suelen mezclarse esos nombres para dos plantas diferentes: las _Alocasias_ ornamentales con su pariente cercana y naturalizada en barrancos húmedos, la _Colocasia esculenta_.
 
-En jardines y viveros locales es muy común llamar "ñamera" por extensión a cualquier _Alocasia_ de hoja grande, pero ¡CUIDADO!: mientras que la Alocasia es estrictamente ornamental y tóxica si se ingiere, la ñamera verdadera, la _Colocasia esculenta_, sí que es comestible (su tubérculo, una vez cocido, el famoso "ñame").
+En jardines y viveros locales es muy común llamar "ñamera" por extensión a cualquier _Alocasia_ de hoja grande, pero ¡CUIDADO!: mientras que la ñamera verdadera, la _Colocasia esculenta_, sí que es comestible (su tubérculo, una vez cocido, es el famoso "ñame"), la _Alocasia_ es estrictamente ornamental y tóxica si se ingiere.
 
 Recordemos que la _Colocasia_ está catalogada como especie exótica invasora en cauces de barrancos húmedos de las islas, por lo que no hay que usarla en jardinería cerca de esas zonas.
 
