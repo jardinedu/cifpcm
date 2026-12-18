@@ -54,6 +54,7 @@ La propia dinámica de los sitios ha ido llevando este proyecto a un *jardín de
 - <i>Euphorbia balsamifera</i>. Tabaiba dulce<br>
 - <i>Euphorbia canariensis</i>. Cardón<br>
 - <i>Euphorbia lamarckii</i>. Tabaiba amarga<br>
+- <i>Forsskaolea angustifolia</i>. Ratonera<br>
 - <i>Hypericum canariense</i>. Granadillo<br>
 - <i>Kleinia neriifolia</i>. Senecio/Verode<br>
 - <i>Lavandula canariensis</i>. Lavanda/Matorrisco<br>
@@ -98,10 +99,11 @@ La propia dinámica de los sitios ha ido llevando este proyecto a un *jardín de
 - <i>Abelia grandiflora</i>. Abelia<br>
 - <i>Acanthus mollis</i>. Acanto<br>
 - <i>Adenium obesum</i>. Rosa del desierto<br>
-  - <i>Agapanthus praecox</i>. Agapanto<br>
+- <i>Agapanthus praecox</i>. Agapanto<br>
 - <i>Agave americana</i>. Pitera<br>
 - <i>Agave attenuata</i>. Ágave<br>
-- <i>Aloe vera</i>. Aloe<br>
+- <i>Alocasia micholitzian</i>. Alocasia<br>
+ - <i>Aloe vera</i>. Aloe<br>
 - <i>Asclepias curassavica</i>. Asclepias<br>
 - <i>Aspidistra elatior</i>. Hoja de salón<br>
 - <i>Breynia dischita</i>. Pompadour<br>
@@ -111,6 +113,7 @@ La propia dinámica de los sitios ha ido llevando este proyecto a un *jardín de
 - <i>Colocasia esculenta</i>. Ñamera<br>
 - <i>Crassula arborescens</i>. Suculenta<br>
 - <i>Crassula argentea</i>. Suculenta<br>
+- <i>Datura innoxia</i>. Datura<br>
 - <i>Dimorphoteca ecklonis</i>. Margarita del Cabo<br>
 - <i>Duranta erecta</i>. Duranta<br>
 - <i>Euphorbia candelabrum</i>. Candelabro<br>
@@ -122,13 +125,16 @@ La propia dinámica de los sitios ha ido llevando este proyecto a un *jardín de
 - <i>Heliconia psittacorum</i>. Heliconia<br>
 - <i>Hippeastrum reginaex</i>. Azucena mexicana<br>
 - <i>Iris pallida</i>. Lirio<br>
+- <i>Jacaranda mimosifolia</i>. Jacarandá<br>
+
 - <i>Loropetalum chinense</i>. Loropétalo/Arbusto chino<br>
 - <i>Maranta leuconeura</i>. Maranta<br>
 - <i>Maranta leuconeura</i> variegata. Maranta<br>
 - <i>Mirabilis jalapa</i>. Dondiego de noche<br>
 - <i>Monstera adansonii</i>. Planta “queso suizo”<br>
 
-- <i>Monstera deliciosa</i>. Costilla de Adán<br>
+- <i>Musa x paradisiaca</i>. Platanera<br>
+- <i>Nerium oleander</i>. Adelfa enana<br>
 - <i>Nerium oleander</i>. Adelfa enana<br>
 - <i>Oenothera lindheimeri</i>. Gaura<br>
 - <i>Opuntia ficus-indica</i>. Penca/Tunera<br>
@@ -136,6 +142,7 @@ La propia dinámica de los sitios ha ido llevando este proyecto a un *jardín de
 - <i>Osteospermium fruticans</i>. Margarita del Cabo<br>
 - <i>Pallenis maritima</i>. Margarita de mar<br>
 - <i>Philodendron bipinnatifidum</i>. Filodendro narrow<br>
+ - <i>Philodendron “Birkin”</i>. Filodendro Birkin<br>
 - <i>Philodendron erubescens</i>. Filodendro rojo<br>
 - <i>Philodendron hastatum</i>. Filodendro espada de plata<br>
 
@@ -145,6 +152,8 @@ La propia dinámica de los sitios ha ido llevando este proyecto a un *jardín de
 - <i>Ricinus communis</i>. Tartaguero<br>
 - <i>Salvia rosmarinus</i>. Romero<br>
 - <i>Schinus molle</i>. Pimentero<br>
+
+- <i>Ricinus communis</i>. Tartaguero<br>
 - <i>Tecoma stans</i>. Tecoma<br>
 - <i>Tecomaria capensis</i>. Tecomaria<br>
 - <i>Thaumatophyllum bipinnatifidum</i>. Filodendro selloum<br>
@@ -152,6 +161,7 @@ La propia dinámica de los sitios ha ido llevando este proyecto a un *jardín de
 - <i>Tradescantia pallida</i>. Tradescantia<br>
 
 - <i>Tulbaghia violacea</i>. Tulbaghia<br>
+- <i>Watsonia borbonica</i>. Watsonia<br>
 - <i>Westringia fruticosa</i>. Romero australiano<br>
 - <i>Xanthosoma sagittifolium</i>. Malanga<br>
 - <i>Zantyedeschia aethiopica</i>. Cala<br>
