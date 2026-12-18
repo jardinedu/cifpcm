@@ -104,7 +104,6 @@ La propia dinámica de los sitios ha ido llevando este proyecto a un *jardín de
 <br>
 <br>
 <br>
-<br>
 </small>
 </td>
 
