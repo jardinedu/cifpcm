@@ -112,19 +112,10 @@ La [Fundación Canarina](https://fundacioncanarina.org) publicó en 2021 el brev
 
 ![Portada Creacion de un jardin canario](images/bcreacionjardincanario1000px.jpg)
 
-Además de casi 30 fichas con una selección de especies nativas recomendadas, destaco varios puntos de su preámbulo que coinciden en lo fundamental con los que se han ido desarrollando en estos Jardines de CIFP:
-- Los jardines autóctonos están compuestos por plantas adaptadas al clima y al suelo de su entorno.
-- Se trata de plantas poco exigentes en cuanto al agua, por lo que las necesidades de riego serán bajas.
-- Las plantas autóctonas no tienen necesidad de fertilizantes y productos químicos, ya que presentan una mayor resistencia contra plagas y enfermedades.
-- Los jardines autóctonos son de bajo mantenimiento. Por ello, el jardín canario resulta más económico que un jardín convencional o exótico.
-- Existe una amplia variedad de plantas autóctonas para su uso en jardinería, lo que supone múltiples posibilidades de color, textura, forma y sus combinaciones.
-- Es posible encontrar diferentes especies de plantas autóctonas que florezcan a lo largo de todo el año, de modo que un jardín canario puede diseñarse para que esté florido en todas las estaciones.
-- La mayoría de plantas autóctonas son de hoja perenne, es decir, que no pierden su follaje. Por consiguiente, el jardín canario se mantiene siempre verde y vivo.
-- Este tipo de jardines son más diversos en cuanto a la flora y a la fauna, siendo mucho más valiosos ecológicamente que los jardines convencionales.
-- Asimismo, un jardín diverso es un jardín sano, con plantas que cumplen distintas funciones y se aportan beneficios mutuos.
-- Un jardín canario atrae especies autóctonas de animales (aves, insectos, polinizadores, etc.), ayudando así a la recuperación de la fauna asociada.
-- Los jardines autóctonos pueden servir de corredores ecológicos y ayudar así a minimizar los efectos negativos que causa la fragmentación de los hábitats naturales debido a la urbanización excesiva.
-- Un jardín canario da a conocer la flora local, poniéndola en valor desde un punto de vista paisajístico y didáctico. Proporciona, asimismo, el marco ideal para reivindicar la naturaleza de las islas frente a la vegetación exótica, tan utilizada en la jardinería convencional, acercando así la vegetación natural de nuestro archipiélago a la población residente y visitante. Nuestra vegetación es única y debemos conocerla y difundirla. 
+Además de casi 30 fichas con una selección de especies nativas recomendadas, sus ideas básicas coinciden en muchos puntos con los que he ido desarrollando en estos Jardines de CIFP.
+- Los jardines autóctonos están compuestos por plantas adaptadas al clima y al suelo de su entorno. Son plantas poco exigentes en cuanto al agua, por lo que las necesidades de riego serán bajas. Tienen mayor resistencia contra plagas y enfermedades. Los jardines autóctonos son de bajo mantenimiento: un jardín canario resulta más económico que un jardín convencional o exótico.
+- Hay una amplia variedad de plantas autóctonas para su uso en jardinería, con múltiples posibilidades de color, textura, forma y sus combinaciones, con especies wue florecen a lo largo de todo el año. La mayoría de plantas autóctonas son de hoja perenne, así que el jardín canario se mantiene siempre verde y vivo. Son jardines son más diversos en cuanto a la flora y a la fauna, más valiosos ecológicamente que los jardines convencionales, con plantas que cumplen distintas funciones y se aportan beneficios mutuos, atrayendo animales autóctonos (aves, insectos, polinizadores, etc.), ayudando así a la recuperación de la fauna asociada. Los jardines autóctonos pueden servir de corredores ecológicos y ayudar así a minimizar los efectos negativos que causa la fragmentación de los hábitats naturales.
+- Un jardín canario da a conocer la flora local, poniéndola en valor desde un punto de vista paisajístico y didáctico. Proporciona, asimismo, el marco ideal para reivindicar la naturaleza de las islas frente a la vegetación exótica, tan utilizada en la jardinería convencional.
 
 ### Proyecto de Renaturalización Urbana
 
@@ -132,7 +123,7 @@ En 2025 se desarrolla el **Proyecto de Renaturalización Urbana en el marco de l
 
 > ... establece criterios interdisciplinares para orientar la renaturalización de ciudades y pueblos del archipiélago. Su finalidad es promover una infraestructura verde y azul multifuncional, integrada en el planeamiento urbanístico y en el diseño urbano
 
-Curiosamente muchos de los principios de estos manuales coinciden con las corrientes actuales en jardinería, la jardinería naturalista o _new perennial_. Sin embargo, echo en falta reflexiones más allá de lo técnico y que completen los aspectos técnicos con conceptos sobre jardinería o simplemente pensamiento sobre paisajism. 
+Curiosamente muchos de los principios de estos manuales coinciden con las corrientes actuales en jardinería, la jardinería naturalista o _new perennial_. Sin embargo, echo en falta reflexiones más allá de lo técnico y que completen los aspectos técnicos con conceptos sobre jardinería o simplemente pensamiento sobre paisajismo. 
 
 Se puede consultar y descarga su [Manual para el Ajardinamiento Urbano de Canarias (PDF, 284 páginas)](https://renaturalizacionurbanacanaria.com/manual/)
 
@@ -143,9 +134,9 @@ o su Catálogo de Vegetación Autóctona para los Entornos Urbanos de Canarias, 
 
 ![Renaturalizacion 1](images/renatura3.jpg)
 
-### Manual de buenas prácticas para el uso de flora nativa en jardinería en la Comunidad Autónoma de Canarias
+### Manual de buenas prácticas para el uso de flora nativa
 
-Publicado recientemente (2026) por el **Servicio de Biodiversidad** de la Dirección General del Medio Natural. Consejería de Transición Ecológica y Energía. Gobierno de Canarias, es un documento de 29 páginas que propone _ofrecer recomendaciones e indicaciones para el manejo de flora nativa en jardinería en la Comunidad Autónoma de Canarias y promover el correcto uso de nuestras especies en la jardinería de espacios libres públicos y grandes zonas verdes privadas_.
+Publicado recientemente (2026) por el **Servicio de Biodiversidad** de la Dirección General del Medio Natural. Consejería de Transición Ecológica y Energía. Gobierno de Canarias, el **Manual de buenas prácticas para el uso de flora nativa en jardinería en la Comunidad Autónoma de Canarias** es un documento de 29 páginas que propone _ofrecer recomendaciones e indicaciones para el manejo de flora nativa en jardinería en la Comunidad Autónoma de Canarias y promover el correcto uso de nuestras especies en la jardinería de espacios libres públicos y grandes zonas verdes privadas_.
 Los objetivos específicos que se persiguen son:
 1. Reducir los riesgos relacionados con el empleo de flora alóctona, como las invasiones biológicas y la introducción de plagas y/o enfermedades.
 2.  Favorecer la conectividad ecológica y disminuir las fragmentación de hábitats naturales, convirtiendo las zonas ajardinadas en infraestructuras verdes que sirvan de refugio a la fauna silvestre y de fuente emisora de diásporas nativas a las áreas colindantes.
@@ -160,7 +151,7 @@ Como vemos, tiene una orientación científica y técnica, y así, confirmando m
 
 En cuanto al porcentaje de especies nativas a utilizar, ordena las islas en 4 zonas. Nuestro CIFP está en **Zona 4** (zona urbana), y según estas recomendaciones: _"al menos el 15% de los ejemplares de flora empleados pertenecerán a especies nativas, seleccionadas adecuadamente en función del piso bioclimático y de la ubicación, según el listado que se recoge en el Anexo II"_. Actualmente (2026) en los jardines hay aproximadamente un 30-50% de flora nativa, según la zona, y de las 92 especies que se recogen en el Anexo III están presentes más de 20, además de otras no recogidas en este.
 
-En resumen, un Manual interesante, orientado a lo que está: flora nativa y su uso, en el que quizá falten ejemplos concretos de jardines y sobre todo de pensamiento sobre los jardines.
+En resumen, un Manual interesante, orientado a lo que está: flora nativa y su uso, en el que quizá falten ejemplos concretos de jardines y sobre todo de pensamiento sobre los jardines. Es un ejemplo de hacer jardinería _por decreto_, un asunto que tiene muchos ángulos.
 
 ##### Descargas
 - [Manual de buenas prácticas para el uso de flora nativa en jardinería en la Comunidad Autónoma de Canarias](https://www.gobiernodecanarias.org/medioambiente/descargas/Biodiversidad/conservacion_especies/flora/general/ajardinamiento/Documento%20buenas%20practicas.pdf)
