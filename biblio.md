@@ -183,7 +183,7 @@ Les roses. Pierre Joseph Redouté, 1759-1840. [Tome I](https://archive.org/detai
 
 ...
 
-[Los dragos del archipiélago canario](https://www.rinconesdelatlantico.es/num6/lector.php?id=142
+[Los dragos del archipiélago canario](https://www.rinconesdelatlantico.es/num6/lector.php?id=142)
 
 [Notas taxonómicas y de nomenclatura sobre las Crassulaceae de las Islas Canarias, España](https://www.researchgate.net/publication/233493330_Taxonomic_and_nomenclatural_notes_on_Crassulaceae_of_the_Canary_Islands_Spain)
 
