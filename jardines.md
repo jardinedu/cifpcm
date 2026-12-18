@@ -39,10 +39,9 @@ La propia dinámica de los sitios ha ido llevando este proyecto a un *jardín de
 <small>
 - <i>Aichryson laxum</i>. Gongarillo<br>
 - <i>Arbutus canariensis</i>. Madroño<br>
- - <i>Astydamia latifolia</i>. Lechuga de mar<br>
 - <i>Argyranthemum frutescens</i>. Margarita/Magarza<br>
 - <i>Artemisia thuscula</i>. Incienso<br>
-- <iAstydamia latifolia</i>. Lechuga de mar<br>
+- <i>Astydamia latifolia</i>. Lechuga de mar<br>
 - <i>Bencomia caudata</i>. Bencomia<br>
 - <i>Canarina canariensis</i>. Bicácaro<br>
 - <i>Ceropegia dichotoma</i>. Cardoncillo<br>
@@ -77,9 +76,7 @@ La propia dinámica de los sitios ha ido llevando este proyecto a un *jardín de
 - <i>Semele androgina</i>. Gibalbera<br>
 - <i>Sonchus tenerrimus</i>. Cerrajilla<br>
 
-<br>
-<br>
-<br>
+
 <br>
 <br>
 <br>
