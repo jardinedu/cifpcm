@@ -162,26 +162,32 @@ En cuanto al porcentaje de especies nativas a utilizar, ordena las islas en 4 zo
 
 En resumen, un Manual interesante, orientado a lo que está: flora nativa y su uso, en el que quizá falten ejemplos concretos de jardines y sobre todo de pensamiento sobre los jardines.
 
-**Descargas**
+##### Descargas
 - [Manual de buenas prácticas para el uso de flora nativa en jardinería en la Comunidad Autónoma de Canarias](https://www.gobiernodecanarias.org/medioambiente/descargas/Biodiversidad/conservacion_especies/flora/general/ajardinamiento/Documento%20buenas%20practicas.pdf)
 - [Fichas de especies - ANEXO III (20 MB, PDF)](https://www.gobiernodecanarias.org/medioambiente/descargas/Biodiversidad/conservacion_especies/flora/general/ajardinamiento/FICHAS_AJARDINAMIENTO_V3.pdf)
 
-**Documento interactivo online**
--
+##### Documento interactivo online
 - [Listado de especies y zonificación - ANEXO I Y II (40 MB, contenido interactivo, se recomienda abrir desde un equipo de escritorio)](https://www.gobiernodecanarias.org/medioambiente/descargas/Biodiversidad/conservacion_especies/flora/general/ajardinamiento/Listado%20de%20especies%20y%20zonificaci%C3%B3n.html)
 
 ![Fichas Manual buenas practicas GobCan](images/manualgobcanfichas.jpg)
 
 ***
 
-## ¿Por qué es bueno tener jardines en nuestro CIFP?
+## Hablemos de salud mental: ¿Por qué es bueno tener jardines en nuestro CIFP?
+
+¿Compensa el trabajo, el gasto de agua, los problemas de humedad de los muros de los parterres, los coches que se ensucian con lo que cae del árbol si aparcas debajo, tener que barrer hojas?. 
+
+En el CIFP se reúnen unas 2500 que pasan aquí muchas horas cada día, con tareas exigentes, tanto dar clase como recibir unas enseñanzas muy especializadas y exigentes. ¿Unos jardines aportan algo en este panorama?. ¿Compensa el trabajo, el gasto de agua, los problemas de humedad de los muros de los parterres, los coches que se ensucian con lo que cae del árbol si aparcas debajo, tener que barrer hojas?. 
+
+Canarias es la comunidad con más problemas de salud mental en la franja joven (518,5 por 1.000 habitantes, frente a ~331 de media en España); el profesorado de FP en Canarias está entre los más estresados del país, con un aumento claro de casos en los últimos cursos )(de 2021 a 2026 las bajas por trastornos psicológicos aumentaron más de un 112%). Se toman medidas: Canarias (una de las comunidades pioneras) ha duplicado la plantilla de psicólogos escolares en el curso 2026/2027 hasta alcanzar los 80 profesionales; en abril de 2026 se creó la UBP (Unidad para el Bienestar del Profesorado), un servicio centralizado con un equipo de 13 personas, entre psicólogos y técnicos (presupuesto 4,46 M€).
+
+Veamos en qué nos ayudan unos jardines:
 
 ##### La barrera de árboles: aire más limpio y menos ruido. 
 Las barreras vegetales filtran contaminantes del tráfico, absorben ruido exterior y mejoran la calidad del aire interior, repercutiendo directamente en la función cognitiva. Por suerte, todo el perímetro del Centro que da a la Avenida y al tranvía tiene arbolado diverso, que está permanentemente amortiguando la contaminación sonora del tráfico, los humos y el ruido visual (si no estuvieran veríamos fachadas de viviendas con elementos arquitectónicas duros y colores discutibles). Cuando se construyó el Centro, hace más de 40 años, había mucha menos densidad de tráfico en la zona, no existía el tranvía, algunos de estos edificios no se habían construido, por lo que hay que agradecer a quienes tomaron la decisión de plantar esas barreras vegetales todo lo que han beneficiado a las personas del futuro, o sea, nosotras y nosotros.
 
 ![barrera de arboles](images/2026barreravegetalcifp.jpg)
 &emsp;&emsp;_Barrera de arbolado entre CIFP y sus edificios y la Avenida, el tranvía, y los edifciios residenciales. Todo el sureste del Centro da hacia un gran parque y un gran espacio libre con un depósito de agua_.
-
 
 ##### Las plantas de hoja grande
 La presencia de plantas en aulas, talleres y zonas comunes mejora la recuperación de la fatiga mental, el aprendizaje efectivo, la precisión en tareas prácticas y reduce el estrés académico o laboral. Estudios experimentales con medición electroencefalográfica (EEG) en estudiantes adultos demostró que observar plantas de interior de hoja grande durante solo 5 minutos entre tareas exigentes incrementa las ondas cerebrales alfa (asociadas a calma y concentración) y mejora la tasa de acierto al retomar el trabajo. Investigaciones recientes (de 2025) sobre función ejecutiva y fatiga en mayores de 18 años, por ejemplo [The potential of dynamic plants for attention and stress recovery](https://pubmed.ncbi.nlm.nih.gov/39835923/) muestran que las aulas y zonas con vegetación y movimiento natural atenúan el agotamiento tras tareas prolongadas y mejoran el estado de ánimo. Las zonas arboladas y jardines transitadas en los descansos acelera la recuperación mental entre bloques de clase y mejora la interacción social entre compañeros.
@@ -238,7 +244,6 @@ Este equilibrio entre orden y caos es uno de los retos que presenta crear jardin
 
 ##### Conclusiones
 
-
 - Nuestro CIFP está rodeado de una barrera vegetal que nos protege de la contaminación acústica, contaminación del aire, contaminación visual y todo esto contribuye a rebajar el estrés en general y hace que estemos en "nuestro espacio". 
 
 - Los jardines del Centro ofrecen un espacio accesible de "fascinación blanda" (soft fascination), una cierta "naturaleza cercana". Contemplar vegetación entre clases permite desconectar de la presión académica y recuperar la atención dirigida, reduciendo la fatiga mental y el estrés sin necesidad de salir del recinto. 
@@ -257,7 +262,8 @@ Este equilibrio entre orden y caos es uno de los retos que presenta crear jardin
 Ya se ha hablado de los objetivos educativos, la educación ambiental, el conocimiento del medio de las Islas Canarias, la educación en sostenibilidad, la jardinería como cultura, los beneficios para la salud mental de tener jardines a la vista, solo quiero añadir una cita de uno de los libros que incluyo en la Bibliografía (no son libros técnicos de jardinería, sino de pensamiento):
 
 > “El jardín tiene su propio tiempo, sobre el que yo no puedo disponer. Cada planta tiene su propio tiempo específico. Es asombroso cómo cada planta tiene una conciencia del tiempo muy marcada, quizá incluso más que el hombre, que hoy de alguna manera se ha vuelto atemporal, pobre de tiempo. El jardín posibilita una intensa experiencia temporal. Durante mi trabajo en el jardín me he enriquecido de tiempo. El jardín para el que se trabaja devuelve mucho. Me da ser y tiempo. La espera incierta, la paciencia necesaria, el lento crecimiento, engendran un sentido especial del tiempo. En la Crítica de la razón pura, Kant describe el conocimiento como una actividad remunerada. Según Kant, el conocimiento trabaja por una «ganancia realmente nueva». En la primera edición de la Crítica de la razón pura, Kant habla de «cultivo» en lugar de «ganancia». ¿Qué motivo pudo haber tenido Kant para reemplazar «cultivo» por «ganancia» en la segunda edición? Acaso «cultivo» le recordara demasiado a Kant la amenazadora fuerza del elemento, la tierra, la incertidumbre y la imprevisibilidad inmanentes a ella, la resistencia, el poder de la naturaleza, que habrían incomodado sensiblemente el sentimiento de autonomía y libertad del sujeto kantiano. El asalariado urbanita podrá desempeñar su trabajo independientemente del cambio de las estaciones, pero eso le resulta imposible al campesino, que está sujeto a su ritmo.”
-> <cite>― Byung-Chul Han, en Loa a la tierra. Un viaje al jardín.</cite>
+> <cite>― Byung-Chul Han, en Loa a la tierra. Un viaje al jardín.
+> ![Byung Chul Han](images/retratobyungchulhan2150.jpg)
 
 ***
 
@@ -295,9 +301,12 @@ El nombre científico de una especie está compuesto en realidad por tres elemen
 ![LinneoWTF](images/02linneog.jpg)
 
 ##### Nombrar es poseer
-El entusiasmo por el sistema binomial de Linneo puede entibiarse un poco si, ya en el siglo XXI, leemos a Jamaica Kincaid (su libro lo puedes encontrar en la sección de [Bibliografía](https://jardinedu.github.io/cifpcm/biblio)) escribiendo lo siguiente:
+El entusiasmo por el sistema binomial de Linneo puede entibiarse un poco si, ya en el siglo XXI, leemos en _My garden (book)_ (este libro lo puedes encontrar en la sección de [Bibliografía](https://jardinedu.github.io/cifpcm/biblio)):
 
 >Cuando el invasor español Hernán Cortés y su ejército llegaron a México, se encontraron con "jardines flotantes... rebosantes de flores y hortalizas, que se desplazaban como balsas sobre las aguas" ... Es muy probable que, en el transcurso de una sola generación, la mayoría de los habitantes de aquel lugar —México—, devastados espiritualmente, perdieran el contacto con esa idea tan singular: cultivar algo sin otro motivo que el puro placer de hacerlo... Sin duda, si tras la conquista una mujer azteca hubiera entrado en una tienda y dicho: "Es el cumpleaños de mi marido. Me gustaría regalarle unas flores. ¿Podría darme un ramo de _cocoxochitl_, por favor?", nadie habría podido ayudarla, porque _cocoxochitl_ ya no era el nombre de esa flor. Se había convertido en la _dalia_... ¿En qué momento se aloja en el corazón el germen de la posesión? ... [a la dalia] ¿quién la vio por primera vez y la deseó con tal intensidad que fue arrancada del lugar donde siempre había estado, transformada —mediante hibridación— y rebautizada? Hernán Cortés ni siquiera se habría fijado en ella; para él, la dalia no habría sido más que un detalle —un detalle insignificante— dentro de algo mucho mayor y más sombrío: la conquista. La dalia llegó a Europa; fue hibridada por el botánico sueco Andreas Dahl, en cuyo honor recibió su nombre... Es comprensible que un hombre como Andreas Dahl no pusiera reparos a que una planta llevara su nombre; al fin y al cabo, estábamos en el siglo XVIII y el honor se lo concedía un rey (un Carlos de España, quien bien podría haber bautizado la flor con su propio nombre, o con el de un pariente cercano, o incluso con el de cualquiera de los muchos secuaces a su servicio). Andreas Dahl estaba muy familiarizado con la costumbre de asignar nombres, pues había sido discípulo de Carlos Linneo... Nombrar las cosas es algo tan crucial para la posesión —como un candado espiritual cuya llave ha sido arrojada a un lugar irrecuperable— que equivale a un asesinato, a un borrado...
+> <cite>― Jamaica Kincaid
+![Jamaica Kincaid](images/retratojamaicakincaid150.jpg)
+
 
 ![hernan y dalia](images/2026hernanydalia.jpg)
 &emsp;&emsp;_Hernán Cortés | Dahlia superflua. [Curtis's Botanical Magazine, Vol. 44.](https://bibdigital.rjb.csic.es/records/item/1755239-curtis-s-botanical-magazine-1801-vol-44-vol-2-of-the-new-series)_
