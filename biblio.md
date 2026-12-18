@@ -253,7 +253,14 @@ En el Campus de Humanidades de Guajara se ha reacondicionado una ladera, al suro
 
 ![Ladera en el Campus de Guajara](images/0906laderaguajara.jpg)
 
+##### Actualización diciembre 2026.
+
+En el Campus de Guajara se le ha hecho una tala importante a un grupo de ejemplares altos de pino de oro _Grevillea robusta_ y se ha dejado espacio y luz para una zona de arbustos bajos de planta nativa. Recién plantadas, encontramos guaydiles, laureles, alhelíes, palosangre, etc. 
+
+![Nueva zona de planta nativa](images/2026ULLdiciembre.jpg)
+
 ***
+
 ## Jardín Canario Viera y Clavijo
 [Sitio web](https://jardincanario.grancanaria.com)
 
