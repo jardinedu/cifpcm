@@ -38,6 +38,8 @@ La propia dinámica de los sitios ha ido llevando este proyecto a un *jardín de
 <td>
 <small>
 - <i>Aichryson laxum</i>. Gongarillo<br>
+- <i>Arbutus canariensis</i>. Madroño<br>
+ - <i>Astydamia latifolia</i>. Lechuga de mar<br>
 - <i>Argyranthemum frutescens</i>. Margarita/Magarza<br>
 - <i>Artemisia thuscula</i>. Incienso<br>
 - <iAstydamia latifolia</i>. Lechuga de mar<br>
@@ -55,21 +57,31 @@ La propia dinámica de los sitios ha ido llevando este proyecto a un *jardín de
 - <i>Euphorbia canariensis</i>. Cardón<br>
 - <i>Euphorbia lamarckii</i>. Tabaiba amarga<br>
 - <i>Forsskaolea angustifolia</i>. Ratonera<br>
+- <i>Genista canariensis</i>. Gildana<br>
 - <i>Hypericum canariense</i>. Granadillo<br>
+- <i>Hypericum reflexum</i>. Cruzadilla<br>
 - <i>Kleinia neriifolia</i>. Senecio/Verode<br>
 - <i>Lavandula canariensis</i>. Lavanda/Matorrisco<br>
 - <i>Lotus sessilifolius</i>. Corazoncillo<br>
 - <i>Marcetella moquiniana</i>. Palo sangre<br>
+- <i>Mocán</i>. Visnea mocanera<br>
+- <i>Paloblanco</i>. Picconia excelsa<br>
 - <i>Periploca laevigata</i>. Cornical<br>
 
 - <i>Plocama pendula</i>. Balo<br>
 - <i>Pterocephalus dumetorus</i>. Rosalito<br>
+- <i>Retama rhodorhizoides</i>. Retama blanca<br>
 - <i>Rumex lunaria</i>. Vinagrera<br>
 - <i>Schizogyne sericea</i>. Salado<br>
 
 - <i>Semele androgina</i>. Gibalbera<br>
 - <i>Sonchus tenerrimus</i>. Cerrajilla<br>
 
+<br>
+<br>
+<br>
+<br>
+<br>
 <br>
 <br>
 <br>
