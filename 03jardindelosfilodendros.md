@@ -157,10 +157,9 @@ El epíteto específico _angelicanum_ recibe su nombre en honor a la botánica b
 ***
 
 ![Filodendro Birkin](images/specpsfilobirkin.jpg)
-_Capa de la reina en febrero 2025_
 
 ### Filodendro Birkin
-_ _Philodendron_ "Birkin"_
+_Philodendron_ "Birkin"
 
 El _Philodendron_ "Birkin" o _Philodendron erubescens_ "Birkin" surgió como una mutación espontánea del cultivar _Philodendron_ "Rojo Congo", que a su vez es un cruce artificial entre _Philodendron tatei_ y un cultivar de _Philodendron erubescens_.
 
