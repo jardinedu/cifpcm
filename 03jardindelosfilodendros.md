@@ -218,7 +218,7 @@ Las hojas, flores y raíces de _L. chinense_ se utilizan en la medicina tradicio
 
 ***
 
-![Asclepias](images/specpsasclepias.jpg)
+![Asclepias](images/specpsasclepias2.jpg)
 _Asclepias asediadas por las mariposas monarca, verano 2025_
 
 ### Asclepias
@@ -267,7 +267,7 @@ Durante décadas Fred y Nora Urquhart coordinaron a miles de voluntarios para po
 
 ***
 
-![Brugmansia](images/specpsbrugmansia.jpg)
+![Brugmansia](images/specpsbrugmansia2.jpg)
 
 ### Santas noches
 _Brugmansia suaveolens_
@@ -578,7 +578,7 @@ Este caso es un buen ejemplo de por qué en jardinería con plantas nativas es r
 
 ***
 
-![Aichryson](images/specpsaichryson.jpg)
+![Aichryson](images/specpsaichrysonlaxum2.jpg)
 _Aichryson en enero 2026_
 
 ### Gongarillo
