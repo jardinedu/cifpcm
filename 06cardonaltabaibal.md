@@ -185,9 +185,9 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC11082519/)
 
 ##### Las primeras representaciones de la tabaiba dulce:
 
-Antes de que William Aiton le diera su nombre científico en 1789 en _Hortus Kewensis_, ejemplares vivos de tabaiba dulce procedentes de Canarias se cultivaban en el célebre _Hortus Medicus: de Ámsterdam. Los artistas holandeses Jan Moninckx y Maria Moninckx pintaron del natural aquellas plantas en una serie de nueve volúmenes (no es un libro de papel, sino de vitela) conocida como el _Moninckx Atlas_, conservado hoy en la Biblioteca de la Universidad de Ámsterdam.
+La especie fue introducida en Inglaterra en 1779 por el recolector de Kew Francis Masson y descrita formalmente por el botánico escocés William Aiton en su catálogo _Hortus Kewensis_. Sin embargo, solo incluía descripciones breves en latín sin lámina ilustrada de la tabaiba dulce. Antes de que William Aiton le diera su nombre científico en 1789 en _Hortus Kewensis_, ejemplares vivos de tabaiba dulce procedentes de Canarias se cultivaban en el célebre _Hortus Medicus: de Ámsterdam. Los artistas holandeses Jan Moninckx y Maria Moninckx pintaron del natural aquellas plantas en una serie de nueve volúmenes (no es un libro de papel, sino de vitela) conocida como el _Moninckx Atlas_, conservado hoy en la Biblioteca de la Universidad de Ámsterdam.
 
-La primera gran ilustración impresa y difundida en Europa de la tabaiba dulce apareció en [_Histoire naturelle des Îles Canaries_](https://bibdigital.rjb.csic.es/idurl/1/9611), de Philip Barker Webb y Sabin Berthelot (Tab. 209). Fue dibujada por el ilustrador Jean-Christophe Heyland y grabada por Charpentier, mostrando una rama con flores y el detalle anatómico de sus frutos.
+La primera gran ilustración impresa y difundida en Europa de la tabaiba dulce apareció en [_Histoire naturelle des Îles Canaries_](https://bibdigital.rjb.csic.es/idurl/1/9611), de Philip Barker Webb y Sabin Berthelot (Tab. 209). Fue dibujada por el ilustrador Jean-Christophe Heyland en 1846 y grabada por Charpentier, mostrando una rama con flores y el detalle anatómico de sus frutos.
 
 ![ilustraciones tabaiba dulce](images/2026tabaibasprimerasilust.jpg)
 &emsp;&emsp;_La tabaiba dulce en Histoire naturelle des Îles Canaries y Moninckx Atlas_.
