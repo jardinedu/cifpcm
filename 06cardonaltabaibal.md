@@ -166,8 +166,15 @@ _Euphorbia balsamifera_
 
 Esta planta es de la familia de las euforbias, en Tenerife la podemos encontrar en toda la costa del sur, a veces en comunidades extensas, los tabaibales. 
 Es fácil de distinguir por su forma redondeada, porte bajo, incluso se aplasta contra la tierra o la lava de los malpaíses, y color rojizo.
-Se adapta muy bien a la falta de lluvia acumulando agua en sus ramas para la estación seca. En cuanto caen las primeras lluvias del invierno desarrolla rápidamente hojas, flores y frutos.
+Se adapta muy bien a la falta de lluvia acumulando agua en sus ramas para la estación seca. En cuanto caen las primeras lluvias del invierno desarrolla rápidamente hojas, flores y frutos. Florece entre invierno y primavera produciendo flores muy pequeñas de tono amarillo verdoso en las puntas de las ramitas (es una especie dioica, con ejemplares masculinos y femeninos separados). 
+
 Su savia o látex no es tóxico (al contrario que la mayoría de plantas de su familia), y ha tenido diversos usos se cree que desde tiempos prehispánicos. incluso usos alimentarios, seguramente por eso se la conoce como tabaiba dulce. 
+
+La palabra tabaiba es un término prehispánico de origen guanche/amazigh que sobrevivió tras la conquista para designar a las euforbias arbustivas de las islas.
+
+William Aiton describió formalmente la especie en 1789 a partir de plantas traídas por Francis Masson a Kew Gardens
+
+##### Los viajes de la tabaiba dulce
 
 Una investigación reciente dirigida desde el Real Jardín Botánico (RJB) del Consejo Superior de Investigaciones Científicas (CSIC), con la participación de otras instituciones sobre las poblaciones canarias de la tabaiba dulce ha reconstruido las relaciones filogenéticas entre la _E. balsamifera_ y sus parientes _Euphorbia adenensis_ y _Euphorbia sepium_, presentes en varias zonas del continente africano, mediante estudios del genoma nuclear. Según sus conclusiones, lo más probable es que las balsamiferas se extinguieran en el continente, quedando algunas poblaciones residuales (las actuales _adenensis y sepium_), y también desaparecieran en Fuerteventura y Lanzarote, y en una etapa posterior se recolonizaran estas islas desde Tenerife y Gran Canaria y de ahí de nuevo las tabaibas llegaran a la costa oeste de África. Un viaje de ida y vuelta.
 Esta investigación, que nos muestra qué direcciones pueden seguir las investigaciones actuales en botánica, se ha publicado en la revista [Annals of Botany de mayo/junio 2024](https://academic.oup.com/aob/article/133/5-6/883/7514051
@@ -175,6 +182,40 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC11082519/)
 
 ![mapaeuforbias](images/jard04mapaeuforbias.jpg)
 &emsp;&emsp;_E. balsamifera (círculos), E. adenensis_ (rombos) y E. sepium (triángulos) en África  | Poblaciones de E. balsamifera estudiadas en las Islas Canarias._
+
+##### Las primeras representaciones de la tabaiba dulce:
+
+Los artistas holandeses Jan Moninckx y Maria Moninckx pintaron del natural aquellas plantas en una serie de nueve volúmenes (no es un libro de papel, sino de vitela) conocida como el _Moninckx Atlas_, conservado hoy en la Biblioteca de la Universidad de Ámsterdam. Antes de que William Aiton le diera su nombre científico en 1789 en _Hortus Kewensis_, ejemplares vivos de tabaiba dulce procedentes de Canarias se cultivaban en el célebre _Hortus Medicus: de Ámsterdam, a partir de los cuales se hicieron los dibujos. 
+
+La primera gran ilustración impresa y difundida en Europa de la tabaiba dulce apareció en [_Histoire naturelle des Îles Canaries_](https://bibdigital.rjb.csic.es/idurl/1/9611), de Philip Barker Webb y Sabin Berthelot (Tab. 209). Fue dibujada por el ilustrador Jean-Christophe Heyland y grabada por Charpentier, mostrando una rama con flores y el detalle anatómico de sus frutos.
+
+![ilustraciones tabaiba dulce](images/2026tabaibasprimerasilust.jpg)
+&emsp;&emsp;_La tabaiba dulce en Histoire naturelle des Îles Canaries y Moninckx Atlas._
+
+El artículo de 2015 de Javier Francisco-Ortega, Arnoldo Santos-Guerra, Lázaro Sánchez-Pinto y Maria M. Romeiras [Early scientific illustrations of the Macaronesian flora: An introduction to pre-19th century artworks](https://www.researchgate.net/publication/290391397_Early_scientific_illustrations_of_the_Macaronesian_flora_An_introduction_to_pre-19th_century_artworks) ("Primeras ilustraciones científicas de la flora macaronésica: una introducción a las obras anteriores al siglo XIX") recoge esta ilustración, además de muchas otras, y está disponible en Research Gate.
+
+> En este artículo presentamos un catálogo preliminar de ilustraciones botánicas realizadas antes del siglo XIX, que incluyen acuarelas, dibujos y grabados de 182 taxones vegetales de estas islas atlánticas. En nuestro trabajo se reconocen tres grupos de ilustraciones: el primero lo componen aquellas realizadas antes de 1753, año en que Carlos Linneo publicó su trabajo más importante _Species Plantarum_; el segundo grupo incluye grabados que fueron publicados entre 1754 y 1799, y el último grupo lo forman acuarelas, dibujos y grabados que son resultado directo de expediciones de exploración botánica realizadas entre 1687 (el británico Sir Hans Sloane en Madeira) y 1797 (el francés André-Pierre Ledru en Tenerife). 
+
+
+##### El chicle de tabaiba
+
+Por la inocuidad y elasticidad de su savia lechosa, la tabaiba dulce tuvo un aprovechamiento etnobotánico extraordinario desde época aborigen hasta mediados del siglo XX: Si se realizaban pequeños cortes en sus ramas, el látex blanco escurría y se coagulaba al sol formando una pasta gomosa. Niños y adultos la recolectaban (a veces cocinándola con un poco de azúcar) para mascarla como chicle, lo que ayudaba a limpiar los dientes, fortalecer las encías y estimular la salivación. La historia del chicle de tabaiba es uno de los episodios más curiosos de la industria y la etnobotánica canaria: en 1945–1946 se creó en Las Palmas de Gran Canaria la primera fábrica de goma de mascar con marca registrada de España, comercializada bajo el nombre de **Chicles Tabay**.
+
+La historia se recoge en el artículo de Fabián Hernández Romero "El chicle de látex de tabaiba dulce (_Euphorbia balsamifera_). Tabay®, el chicle de las Islas Canarias", publicado en [Estudios Canarios: Anuario del Instituto de Estudios Canarios, Nº. 58, 2014](https://hdiecan.org/biblioteca-virtual-iecan/estudios-canarios-anuario-del-iecan-58/)
+
+En plena autarquía tras la Guerra Civil española, cuando escaseaba el látex importado de América, el ingeniero y emprendedor grancanario Augusto Hernández Rodríguez aprovechó la antigua costumbre popular canaria de mascar la savia de la tabaiba dulce. En 1945 patentó oficialmente el procedimiento industrial para transformar el látex no tóxico de la tabaiba dulce en goma de mascar base y registró la marca "Tabay".
+
+Campesinos y recolectores en Gran Canaria y el sur de Tenerife realizaban cortes diagonales en los troncos de tabaiba dulce al amanecer para recoger el látex blanco en recipientes. Este trabajo llegó a suponer un ingreso extra muy importante para muchas familias rurales en la década de 1940. En 1946 la primera fábrica en Las Palmas de Gran Canaria. Allí cocían la savia en grandes calderos hasta lograr una pasta elástica, le añadían azúcar y esencia de menta. En la prensa de la época aparecían anuncios de venta de savia de tabaiba.
+
+![ilustraciones tabaiba dulce](images/2026tabaibaanuncios.jpg)
+
+Ante la falta de maquinaria industrial y financiación en las islas, Augusto Hernández se asoció con la empresa catalana CHADA S.A. (Compañía Hispanoamericana de Alimentación, con sede en Barcelona). En 1948 la producción se trasladó definitivamente a Barcelona, mientras desde Canarias se seguía enviando la materia prima en bidones. Se vendían en paquetitos verdes de dos pastillas mentoladas por una peseta en quioscos y estancos de toda España, con eslóganes como "En los momentos de emoción, mastique un chicle Tabay", e incluso llegaron a patrocinar un equipo ciclista. A mediados de la década de 1950, la apertura comercial permitió la entrada de polímeros sintéticos mucho más baratos y fáciles de moldear que el látex natural de tabaiba, lo que cerró aquella pionera aventura industrial canaria. 
+
+En mayo de 1947, el propio ingeniero grancanario Augusto Hernández Rodríguez (creador de Tabay®) registró una segunda marca comercial llamada Pots® para diferenciar un nuevo formato: chicles laminados (en tiras o láminas finas, frente a las pastillas gruesas cuadradas originales de Tabay).
+
+Treinta años antes de las marcas comerciales de chicle, en 1912, el periodista y político canario Ricardo Ruiz Benítez de Lugo promovió en la isla de El Hierro un proyecto industrial para explotar el látex de la tabaiba dulce autóctona con el fin de fabricar caucho y goma elástica (según recogió entonces el semanario Las Canarias), aunque aquella iniciativa temprana no llegó a consolidarse comercialmente.
+
+La extracción masiva de látex entre 1946 y principios de los años cincuenta provocó un fuerte castigO en los tabaibales más accesibles de Gran Canaria y el sur de Tenerife, aunque no llegó a causar un colapso generalizado de la especie gracias a que el negocio duró apenas unos siete años.
 
 
 ***
