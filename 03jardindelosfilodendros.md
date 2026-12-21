@@ -171,7 +171,6 @@ Se comercializó como "Birkin", se supone que inspirándose en el famoso bolso B
 
 También tiene otros nombres como White Wave, que describe mejor su aspecto. Curiosidad: como su variegación, es decir su patrón de líneas blancas, es quimérica e inestable, la planta "recuerda" su historia: no es raro que un Birkin saque de repente una hoja con manchas burdeos o completamente oscura, revirtiendo parcialmente hacia su progenitor, el Rojo Congo.
 
-
 ***
 
 ![Capa de la reina](images/specpsfarfugium.jpg)
@@ -321,11 +320,17 @@ En este jardín de sombra he plantado dos grupos, la variedad tradicional y otra
 
 ## GRUPO DE HELECHOS
 
-A lo largo de 2026 intenté crear una pequeña colección de Calateas y Marantas, situada en un sitio muy de paso donde la altura del parterre permite verlas muy de cerca. La zona es sombría y relativamente húmeda. Todas son plantas exóticas, de selvas de América Central y Sur, diversificadas en muchos cultivares espectaculares al gusto de un público aficionado a jardinería de interior, supongo. Finalmente han desaparecido dos de las Calateas y una de las Marantas, y estoy intentando (noviembre 2026) trabajar con algunos helechos de tamaño pequeño. En proyecto está combinar estas plantas con algún ejemplos de planta de laurisilva.
+A lo largo de 2026 intenté crear una pequeña colección de Calateas y Marantas, situada en un sitio muy de paso donde la altura del parterre permite verlas muy de cerca. La zona es sombría y relativamente húmeda. Todas son plantas exóticas, de selvas de América Central y Sur, diversificadas en muchos cultivares espectaculares al gusto de un público aficionado a jardinería de interior, supongo. Finalmente han desaparecido dos de las Calateas y una de las Marantas, y estoy intentando (noviembre 2026) trabajar con algunos helechos de tamaño pequeño. 
 
 ![4 helechos](images/jard2026helechos2.jpg)
 &emsp;&emsp;_Asplenium antiquum "osaka" | Asplenium nidus | Oceaniopteris gibba | Pheblodium._
 
+En diciembre de 2026 he reagrupado los _Asplenium_ y el _Oceaniopteris_, he cambiado de lugar una calatea y una maranta y he incluido dos _Alocasias_ juntas. Me equivoqué con las calateas y las marantas y han ido mal, intento encontrarles un lugar adecuado. Los helechos no acababan de crear una forma. Las alocasias tienen hojas interesantes con un movimiento y un juego de alturas que faltaban en ese lugar. Veremos cómo se va desarrollando esta nueva composición.
+
+![alocasias y helechos](images/2026grupoalocasiasyhelechos.jpg)
+&emsp;&emsp;_Alocasias, roheo, helechos, maranta, en diciembre 2026._
+
+![separador asterisco verde](images/bseparadorverde1000px.jpg)
 
 ![Lomaria](images/specpsoceaniopterisg.jpg)
 &emsp;&emsp;_Ilustración del libro de Labillardière._
@@ -461,7 +466,7 @@ Estudios recientes han investigado la interacción entre las plantas y los colib
 
 ***
 
-![Alocasia Micho](images/specpsalocasiamicho.jpg)
+![Alocasia Micho](images/specpsalocasiamicho2.jpg)
 
 ### Alocasia
 _Alocasia micholitzian_
@@ -479,6 +484,25 @@ En Canarias, las _Alocasias_, especialmente las especies grandes de jardín como
 En jardines y viveros locales es muy común llamar "ñamera" por extensión a cualquier _Alocasia_ de hoja grande, pero ¡CUIDADO!: mientras que la ñamera verdadera, la _Colocasia esculenta_, sí que es comestible (su tubérculo, una vez cocido, es el famoso "ñame"), la _Alocasia_ es estrictamente ornamental y tóxica si se ingiere.
 
 Recordemos que la _Colocasia_ está catalogada como especie exótica invasora en cauces de barrancos húmedos de las islas, por lo que no hay que usarla en jardinería cerca de esas zonas.
+
+***
+
+![Alocasia dark star](images/specpsalocasiadarkstar.jpg)
+
+### Alocasia "Dark Star"
+_Alocasia_ "Dark Star"
+
+La Alocasia 'Dark Star' es un cultivar híbrido de gran porte (puede alcanzar entre 1,5 y 1,8 metros de altura) que combina grandes hojas erguidas de color verde esmeralda brillante con tallos (pecíolos) y nervaduras del envés de un intenso tono púrpura oscuro casi negro.
+
+Fue creada en Estados Unidos por la hibridadora LariAnn Garner (de formación botánica y agronómica) cruzando variedades para unir tamaño grande con mayor resistencia al frío. Sus hojas acorazonadas tienen los bordes ligeramente ondulados y un verde vivo en el haz, mientras que los tallos largos y las venas principales de la cara inferior presentan un tono púrpura muy oscuro que se intensifica conforme madura la planta. Tiene raíces fibrosas muy resistentes a la pudrición y tolera temperaturas frescas rozando los 0 °C .
+
+La creadora buscaba resolver un problema clásico de los jardineros: las alocasias de tallos negros (como la Alocasia 'Black Magic' o 'Plumbea Nigra') eran preciosas, pero sensibles al frío y propensas a pudrirse, mientras que la _Alocasia odora_ gigante era muy resistente pero completamente verde. Entre 2009 y 2012 realizó varios cruces sucesivos combinando cuatro especies distintas:  _Alocasia odora_, con Alocasia 'Imperial Dark', un híbrido complejo obtenido previamente por LariAnn Garner a partir de tres especies: _Alocasia portei_, _Alocasia macrorrhizos_ y _Alocasia plumbea_ (var. nigra). Con este proceso dio con una plántula única entre cientos de semillas que heredó a la vez los tallos púrpura casi negros y el vigor resistente de sus ancestros.
+
+Cuando la planta alcanza su tamaño adulto (cerca de 1,8 metros) y la luz del sol atraviesa sus hojas desde arriba, las nervaduras principales de color púrpura oscuro irradian desde el centro de la hoja verde brillante dibujando exactamente una estrella oscura sobre fondo esmeralda, de ahí que la llamara "Dark Star".
+
+La Alocasia 'Dark Star' joven tiene los tallos completamente verdes. Su pigmento púrpura intenso (antocianinas) solo se activa cuando la planta desarrolla un sistema radicular maduro y recibe buena luz; es entonces cuando los pecíolos nuevos empiezan a volverse casi negros.
+
+LariAnn Garner es una de las hibridadoras de aráceas (_Alocasia_, _Philodendron_, _Anthurium_ y _Caladium_) más influyentes de la horticultura moderna, fundadora y directora de investigación de Aroidia Research en Florida (EE. UU.). Es licenciada en Botánica y máster en Fisiología Vegetal por la Universidad de Florida. Es una mujer transgénero; sus primeros trabajos científicos y cruces de los años ochenta y noventa fueron publicados bajo su antiguo nombre (Lawrence Garner, conocidos en el sector como los "Larry Garner hybrids"), pasando a firmar como LariAnn Garner a partir del año 2000. Algunas de sus creaciones más difundidas son: _Alocasia × portora_ y Alocasia × calidora; _Alocasia_ 'Regal Shields'; _Alocasia_ 'Dark Star'; _Alocasia_ 'Tiny Dancers' y _Philodendron_ 'Summer Glory'. 
 
 
 ***
@@ -515,6 +539,9 @@ En las _XXVII Jornadas Forestales de Gran Canaria_ celebradas en 2020 Mario Mair
 ![Distribución del género Canarina](images/mapadistribucioncanarina.jpg)
 
 Recomendable ver la ponencia: [Mario Mairal Pisa – El Ocaso invisible de la laurisilva](https://youtu.be/z4OBsSvbLX8?si=heW8fnri1-bbs37E)
+
+![Canarinas dic 2026](images/2026dicflorcanarina.jpg)
+&emsp;&emsp;_Floración en diciembre 2026_
 
 ***
 
