@@ -181,18 +181,18 @@ Esta investigación, que nos muestra qué direcciones pueden seguir las investig
 https://pmc.ncbi.nlm.nih.gov/articles/PMC11082519/)
 
 ![mapaeuforbias](images/jard04mapaeuforbias.jpg)
-&emsp;&emsp;_E. balsamifera (círculos), E. adenensis_ (rombos) y E. sepium (triángulos) en África  | Poblaciones de E. balsamifera estudiadas en las Islas Canarias._
+&emsp;&emsp;_E. balsamifera (círculos), E. adenensis (rombos) y E. sepium (triángulos) en África  | Poblaciones de E. balsamifera estudiadas en las Islas Canarias._
 
 ##### Las primeras representaciones de la tabaiba dulce:
 
-Los artistas holandeses Jan Moninckx y Maria Moninckx pintaron del natural aquellas plantas en una serie de nueve volúmenes (no es un libro de papel, sino de vitela) conocida como el _Moninckx Atlas_, conservado hoy en la Biblioteca de la Universidad de Ámsterdam. Antes de que William Aiton le diera su nombre científico en 1789 en _Hortus Kewensis_, ejemplares vivos de tabaiba dulce procedentes de Canarias se cultivaban en el célebre _Hortus Medicus: de Ámsterdam, a partir de los cuales se hicieron los dibujos. 
+Antes de que William Aiton le diera su nombre científico en 1789 en _Hortus Kewensis_, ejemplares vivos de tabaiba dulce procedentes de Canarias se cultivaban en el célebre _Hortus Medicus: de Ámsterdam. Los artistas holandeses Jan Moninckx y Maria Moninckx pintaron del natural aquellas plantas en una serie de nueve volúmenes (no es un libro de papel, sino de vitela) conocida como el _Moninckx Atlas_, conservado hoy en la Biblioteca de la Universidad de Ámsterdam.
 
 La primera gran ilustración impresa y difundida en Europa de la tabaiba dulce apareció en [_Histoire naturelle des Îles Canaries_](https://bibdigital.rjb.csic.es/idurl/1/9611), de Philip Barker Webb y Sabin Berthelot (Tab. 209). Fue dibujada por el ilustrador Jean-Christophe Heyland y grabada por Charpentier, mostrando una rama con flores y el detalle anatómico de sus frutos.
 
 ![ilustraciones tabaiba dulce](images/2026tabaibasprimerasilust.jpg)
-&emsp;&emsp;_La tabaiba dulce en Histoire naturelle des Îles Canaries y Moninckx Atlas._
+&emsp;&emsp;_La tabaiba dulce en Histoire naturelle des Îles Canaries y Moninckx Atlas_.
 
-El artículo de 2015 de Javier Francisco-Ortega, Arnoldo Santos-Guerra, Lázaro Sánchez-Pinto y Maria M. Romeiras [Early scientific illustrations of the Macaronesian flora: An introduction to pre-19th century artworks](https://www.researchgate.net/publication/290391397_Early_scientific_illustrations_of_the_Macaronesian_flora_An_introduction_to_pre-19th_century_artworks) ("Primeras ilustraciones científicas de la flora macaronésica: una introducción a las obras anteriores al siglo XIX") recoge esta ilustración, además de muchas otras, y está disponible en Research Gate.
+El artículo de 2015 de Javier Francisco-Ortega, Arnoldo Santos-Guerra, Lázaro Sánchez-Pinto y Maria M. Romeiras [Early scientific illustrations of the Macaronesian flora: An introduction to pre-19th century artworks](https://www.researchgate.net/publication/290391397_Early_scientific_illustrations_of_the_Macaronesian_flora_An_introduction_to_pre-19th_century_artworks) (_Primeras ilustraciones científicas de la flora macaronésica: una introducción a las obras anteriores al siglo XIX_) recoge esta ilustración, además de muchas otras, y está disponible en Research Gate.
 
 > En este artículo presentamos un catálogo preliminar de ilustraciones botánicas realizadas antes del siglo XIX, que incluyen acuarelas, dibujos y grabados de 182 taxones vegetales de estas islas atlánticas. En nuestro trabajo se reconocen tres grupos de ilustraciones: el primero lo componen aquellas realizadas antes de 1753, año en que Carlos Linneo publicó su trabajo más importante _Species Plantarum_; el segundo grupo incluye grabados que fueron publicados entre 1754 y 1799, y el último grupo lo forman acuarelas, dibujos y grabados que son resultado directo de expediciones de exploración botánica realizadas entre 1687 (el británico Sir Hans Sloane en Madeira) y 1797 (el francés André-Pierre Ledru en Tenerife). 
 
