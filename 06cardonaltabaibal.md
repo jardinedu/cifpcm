@@ -415,21 +415,61 @@ _Jacaranda mimosifolia_
 ### Tartaguero
 _Ricinus communis_
 
-El ricino o tartaguero (Ricinus communis) es un arbusto de crecimiento muy rápido originario de África tropical (familia Euphorbiaceae), célebre tanto por ser la fuente del aceite de ricino como por contener en sus semillas ricina, una de las toxinas naturales más potentes conocidas. En España y Canarias está catalogado como especie exótica invasora.
+El ricino, _Ricinus communis_, conocido como tartaguero, entre muchos nombres vulgares, es un arbusto de crecimiento muy rápido originario de África tropical (familia Euphorbiaceae), célebre tanto por ser la fuente del aceite de ricino como por contener en sus semillas ricina, una toxina naturale muy potente. 
 
-En climas cálidos crece como un arbusto perenne o arbolillo leñoso en la base que alcanza entre 2 y 5 metros de altura. Sus tallos son huecos, lisos y a veces de tonos rojizos o purpúreos. Tiene hojas alternas muy grandes palmeadas de color verde intenso o rojos y púrpuras según la variedad. Forma racimos de flores terminales erguidos con flores masculinas amarillentas en la base y flores femeninas con estigmas rojizos en la parte superior. El fruto es una cápsula globosa de tres lóbulos cubierta de espinas blandas que, al secarse, estalla y expulsa tres semillas ovaladas, brillantes y jaspeadas (parecidas a pequeñas alubias o garrapatas, origen del nombre ricinus en latín).
+En climas cálidos crece como un arbusto perenne o arbolillo leñoso en la base que alcanza entre 2 y 5 metros de altura. Sus tallos son huecos, lisos y a veces de tonos rojizos o purpúreos. Tiene hojas alternas muy grandes palmeadas de color verde intenso o rojos y púrpuras según la variedad. Forma racimos de flores terminales erguidos con flores masculinas amarillentas en la base y flores femeninas con estigmas rojizos en la parte superior. El fruto es una cápsula globosa de tres lóbulos cubierta de espinas blandas que, al secarse, estalla y expulsa tres semillas ovaladas, brillantes y jaspeadas.
 
-Las semillas contienen ricina, una proteína tóxica que bloquea la síntesis celular de proteínas. Masticar e ingerir unas pocas semillas provoca gastroenteritis hemorrágica grave, daño hepático y renal y puede resultar mortal. paradójicamente, el aceite de ricino, extraído industrialmente de las semillas —rico en ácido ricinoleico— no contiene ricina, ya que esta proteína es hidrosoluble y se destruye con el calor del procesado. Se emplea como purgante farmacológico, en cosmética y como lubricante industrial.
+El cultivo del ricino (Ricinus communis) tiene más de 4.000 años de historia documentada desde el noreste de África y el Antiguo Egipto. Es originaria del Cuerno de África (Etiopía, Eritrea y Somalia), y fue domesticada muy pronto: hace al menos 4.000 años ya se cultivaba de forma intensiva en el valle del Nilo. Se han hallado semillas de ricino depositadas como ajuar funerario en tumbas egipcias predinásticas y faraónicas. Desde Egipto, hace 4000 años, posiblemente se introdujo en India y China. Llegó a América poco después del descubrimiento del continente. Hoy se ha naturalizado en muchas zonas tropicales y semi-tropicales del mundo. En España, el ricino es considerado desde 2013 como una "especie exótica invasora", especialmente en el Archipiélago Canario. Esta especie compite, reduce y altera el espacio y los recursos disponibles allá donde crece, impidiendo o dificultando la regeneración de otras especies nativas. 
 
-El cultivo del ricino (Ricinus communis) tiene más de 4.000 años de historia documentada desde el noreste de África y el Antiguo Egipto. Es originaria del Cuerno de África (Etiopía, Eritrea y Somalia), y fue domesticada muy pronto:  hace al menos 4.000 años ya se cultivaba de forma intensiva en el valle del Nilo. Se han hallado semillas de ricino depositadas como ajuar funerario en tumbas egipcias predinásticas y faraónicas.
+Por otra parte, en entornos controlados, el ricino, sobre todo las variedades rojas, es una planta ornamental usada en jardinería por su follaje y su colorido, muy usada en jardines europeos, en primavera-verano.
 
-Los egipcios extraían su aceite como combustible para lámparas de aceite, como purgante, para tratar afecciones oculares, heridas y problemas dermatológicos, como base para aceites corporales, cuidado del cabello y procesos de embalsamamiento. Autores griegos como Heródoto, Teofrasto y Dioscórides describieron su cultivo egipcio y medicinal bajo el nombre de krótōn o kíki. Desde el Mediterráneo y Egipto pasó hacia la India y China durante la dinastía Tang (siglos VII–X d. C.) y, tras el siglo XV, fue llevado a América y a los archipiélagos atlánticos como Canarias.
+Los egipcios extraían su aceite como combustible para lámparas de aceite, como purgante, para tratar afecciones oculares, heridas y problemas dermatológicos, como base para aceites corporales, cuidado del cabello y procesos de embalsamamiento. Autores griegos como Heródoto, Teofrasto y Dioscórides describieron su cultivo egipcio y medicinal bajo el nombre de _krótōn_ o _kíki_. Desde el Mediterráneo y Egipto pasó hacia la India y China durante la dinastía Tang (siglos VII–X d. C.) y, tras el siglo XV, fue llevado a América y a los archipiélagos atlánticos como Canarias.
 
-_Ricinus_ en latín clásico significaba literalmente garrapata. Plinio el Viejo, en el siglo I d.C. dejó constancia en su Historia Natural de que la planta recibió ese nombre porque sus semillas ovaladas, brillantes y jaspeadas de marrón y gris se parecen extraordinariamente a una garrapata hinchada de sangre. Linneo conservó el término latino de Plinio al fijar el género en 1753.
-
-_communis_ que significa "común" o «muy extendido», por su amplia difusión como planta cultivada y asilvestrada en los climas cálidos y templados.
+**Etimología**: _Ricinus_ en latín clásico significaba literalmente "garrapata". Plinio el Viejo, en el siglo I d.C. escribió en su _Historia Natural_ que la planta recibió ese nombre porque sus semillas ovaladas, brillantes y jaspeadas de marrón y gris se parecen extraordinariamente a una garrapata hinchada de sangre. Linneo conservó el término latino de Plinio al fijar el género en 1753. _communis_ “común” o "muy extendido", por su amplia difusión como planta cultivada y asilvestrada en los climas cálidos y templados.
 
 En Europa también se llamó Palma Christi (palma de Cristo), por la forma de mano abierta de sus grandes hojas. En España y Canarias se conoce como ricino, tártago, tartaguero o higuerilla.
+
+
+##### Toxicidad y usos
+
+Las semillas son muy tóxicas, por la presencia de la ricina, una toxina biológica muy potentes. Comerlas causa gastroenteritis con deshidratación; daños en el hígado y el riñón, incluso hay peligro de muerte. 
+
+Sin embargo, desde el Antiguo Egipto tiene un uso medicinal. El aceite de ricino, obtenido de las semillas y tratado para destruir la ricina, es uno de los purgantes más conocidos, por la acción del ácido ricinoleico (con el inconveniente del sabor desagradable). 
+
+El origen de _Ricinus communis_ parece encontrarse en el cuerno de África. Se ha documentado su cultivo en el Antiguo Egipto, hace 4000 años, desde donde posiblemente se introdujo en India y China. Llegó a América poco después del descubrimiento del continente. Hoy se ha naturalizado en muchas zonas tropicales y semi-tropicales del mundo. En España, el ricino es considerado desde 2013 como una "especie exótica invasora", especialmente en el Archipiélago Canario. Esta especie compite, reduce y altera el espacio y los recursos disponibles allá donde crece, impidiendo o dificultando la regeneración de otras especies nativas. 
+
+Por otra parte, en entornos controlados, el ricino, sobre todo las variedades rojas, es una planta ornamental usada en jardinería por su follaje y su colorido.
+
+
+##### El viaje del ricino
+
+El CSIC en el Real Jardín Botánico llevó en 2020 el estudio ["La euforbia y el tartaguero: hacia un enfoque genómico en biología de la conservación comparando especies amenazadas e invasoras"](https://rjb.csic.es/desentranando-la-ruta-de-migracion-del-ricino/) para comparar  patrones de diversidad genética entre especies en riesgo de extinción del género Euphorbia y su congénere invasor Ricinus communis, pertenecientes ambos a la misma familia.
+
+> "Una de las finalidades del proyecto es utilizar el material conservado en las colecciones de herbarios europeos para reconstruir la historia de migración y domesticación del _Ricinus_ desde su origen en África a su distribución cosmopolita actual". Se ha usado herramienta de investigación _museómica_, es decir el uso de las colecciones de museos y herbarios como repositorio de información genética.
+
+> "Durante el curso de este proyecto hemos sido capaces de aprovechar el potencial de la herbariómica y las colecciones históricas para reconstruir la secuencia de eventos que han llevado al ricino a convertirse en planta invasora en España. Para ello se han secuenciado casi 431 genes, más de 700.000 pares de bases del ADN de Ricinus en pliegos de herbario de distintos países que abarcan desde el inicio desde el siglo XVIII hasta la actualidad".
+
+Hay colecciones históricas como las asociadas a las expediciones de exploración al Nuevo Mundo, África y Filipinas entre los siglos XVIII y XX que se conservan en el Herbario del Real Jardín Botánico-CSIC, que proporcionan un extraordinario y valioso repositorio genético sobre especies y variedades, algunas extintas, así como un registro único de los cambios genéticos y fenotípicos asociados, por ejemplo, sobre la domesticación de especies de interés económico, o cambios en las condiciones ambientales a lo largo del tiempo. Las técnicas genómicas, y en particular la secuenciación dirigida de genes específicos, resultan muy útiles porque permiten secuenciar una gran parte del genoma de una especie utilizando tanto material fresco recién colectado como material seco de herbario.
+
+De las muestras analizadas, la más antigua corresponde a un espécimen recolectado por el famoso científico ilustrado y director del RJB entre 1801 y 1804 Antonio José de Cavanilles en Valencia en 1792, que se conserva en la colección histórica del Herbario del RJB-CSIC. "A pesar de tratarse de una muestra tan antigua, se capturaron todos los genes, con un éxito de captura que alcanzó el 93% del genoma objetivo. Este hecho, y en general el 'buen comportamiento' de las muestras de herbario confirman la capacidad de las colecciones históricas para aportar información relevante sobre la estructura genómica de cualquier especie".
+
+![Ricino Cavanilles](images/2026ricinocavanilles.jpg)
+&emsp;&emsp;_Pliego de Cavanilles de 1792. El nombre "palma-christi" en la etiqueta es un nombre anterior y actualmente no válido_
+
+Los resultados cuentan numerosos eventos de migración entre continentes que podrían reflejar el proceso de "domesticación" histórica del ricino como especie de interés económico, desde África hacia China, otras regiones subtropicales del Hemisferio Sur y, finalmente, Europa. Los mayores productores mundiales de la materia prima de esta planta son India, Mozambique, Brasil y China. El aceite de ricino, extraído de las semillas, se utiliza desde antiguo como purgante, pero también se usa hoy en la industria automotriz, fabricación de pinturas, cosmética y farmacéutica. 
+
+##### Historias reales y ficticias de la mortal ricina
+
+La ricina pura puede ser mortal para los seres humanos: El ricino se hizo tristemente conocido cuando el periodista y disidente político Gueorgui Márkov, crítico feroz del régimen comunista de Todor Zhivkov en Bulgaria a través de sus emisiones de radio en la BBC, Radio Free Europe y Deutsche Welle, fue asesinado en Londres en 1978, por orden del gobierno comunista de Bulgaria, cuando se le inyectó ricina mientras se encontraba paseando por el puente de Waterloo. Tras la caída de la Unión Soviética, antiguos agentes confirmaron que el asesinato fue una operación conjunta entre la policía secreta búlgara y la KGB soviética, que proporcionó la tecnología del arma: se utilizó un paraguas convertido en arma: mediante un sistema de gas se la disparó un diminuto perdigón hueco en un muslo, cargado con ricina. Murió en pocos días. 
+
+![Ricino paraguas](images/2026ricinoparaguas.jpg)
+&emsp;&emsp;_Márkov, el proyectil hueco cargado con ricino que le dispararon en la pìerna y un esquema del paraguas-arma_
+
+En la serie de televisión _Breaking Bad_ el ricino aparece en varios momentos: Walter White sintetiza veneno a partir de semillas de ricino en el episodio 2x01 para eliminar a Tuco Salamanca. En el episodio 1x02 envenena con el polvo un burrito que finalmente Tuco no llega a comer. Walter conserva ese mismo veneno durante varias temporadas y lo termina usando en el episodio 5x16 para envenenar a Lydia, metiéndolo en un falso sobre de edulcorante.
+
+2026ricinobreakingbad
+![Ricino paraguas](images/2026ricinobreakingbad.jpg)
+&emsp;&emsp;_Breaking Bad 1x02, Walter con el sobre de ricina junto a Jesse en casa de Tuco y 2x16, Lydia envenena su propio té_
 
 
 ***
