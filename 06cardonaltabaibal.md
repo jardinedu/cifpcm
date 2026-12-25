@@ -407,6 +407,36 @@ _Washingtonia filifera_
 ### Jacaranda
 _Jacaranda mimosifolia_
 
+_Jacaranda mimosifolia_ pertenece a la familia de las bignoniáceas, típicos de la América intertropical y subtropical. Se conoce como jacarandá, jacaranda, gualanday o tarco.
+
+La jacaranda es originaria de las regiones subtropicales de Sudamérica, concretamente de las zonas boscosas y selvas montanas que abarcan el noroeste de Argentina, el sur de Bolivia, Paraguay y partes del sur de Brasil.
+
+Es un árbol de copa ancha, abierta e irregular que suele alcanzar entre los 12 y 15 metros de altura. La copa es poco densa en forma de cono invertido. La _Jacaranda mimosifolia_ es caducifolio en clima templado al llegar la primavera, como otras especies tropicales, es decir, pierde toda la hoja al florecer, con lo que tiene el aspecto de una espectacular masa violeta. 
+
+En el hemisferio norte, la floración puede iniciar desde febrero, mientras que en el hemisferio sur el periodo típico de floración es alrededor de septiembre. Producen inflorescencias de color azul violáceo. Al caer las flores forman una característica alfombra morada en el suelo.
+
+
+##### Los jacarandás de Ciudad de México
+
+Aunque hoy es un icono inseparable de la primavera en Ciudad de México, el jacarandá no es nativo de allí; llegó gracias a Tatsugoro Matsumoto, un inmigrante y paisajista japonés. Tatsugoro Matsumoto (1861–1955) fue un maestro jardinero y arquitecto paisajista japonés cuya obra transformó para siempre el paisaje urbano de la Ciudad de México. Formado en el arte tradicional japonés de la jardinería, llegó a trabajar en los jardines del Palacio Imperial de Tokio antes de emprender un viaje por el continente americano que dejaría una huella botánica y social imborrable. 
+
+En 1888, Matsumoto salió de Japón tras ser contratado por un empresario alemán para diseñar un jardín tradicional en Perú. Más tarde viajó a Estados Unidos, donde participó en la creación del famoso Japanese Tea Garden en el Golden Gate Park de San Francisco en 1894. desde México fue invitado a diseñar un jardín con un lago artificial para un rico hacendado, con lo que Matsumoto se estableció en el país alrededor de 1896, convirtiéndose en uno de los primeros inmigrantes japoneses en el país. 
+
+En la década de 1920, cuando los gobiernos mexicanos quisieron plantar cerezos japoneses (_sakura_) para embellecer la ciudad, Matsumoto sabía que el clima de la capital impediría que florecieran bien. En su lugar, recomendó plantar jacarandas que él mismo había traído desde Brasil y adaptado en sus invernaderos, sabiendo que la primavera seca de la ciudad haría que sus flores duraran semanas. El árbol resistió el clima sin problemas y transformó el paisaje urbano, dando origen a una versión mexicana del _hanami_ japonés cada mes de marzo.
+
+![Ciudad de México en marzo](images/2026jacarandasmexicocity.jpg)
+&emsp;&emsp;_Ciudad de México en marzod_
+
+El _hanami_ (literalmente "ver flores") es la tradición japonesa de reunirse al aire libre durante la primavera para contemplar la belleza efímera de los árboles en flor, principalmente los cerezos (_sakura_), con pícnics bajo los árboles de Familias, amigos y compañeros. La celebración continúa al caer la noche, cuando los parques iluminan los cerezos con farolillos de papel, creando un ambiente muy distinto al del día.
+
+
+Sanshiro Matsumoto, el hijo, se reunió con su padre en México sobre 1910, llevando adelante una empresa de viveros y una famosa florería de élite en la Colonia Roma (el mismo barrio que se retrata en la película _Roma_ de Alfonso Cuarón). Tatsugoro y Sanshiro fueron pilares fundamentales para la comunidad _nikkei_, los descendientes de japoneses en México. Cuando estalló la Segunda Guerra Mundial y México rompió relaciones con Japón, muchos inmigrantes japoneses fueron desplazados o perdieron sus medios de vida. Gracias a su influencia y cercanía con las autoridades mexicanas, los Matsumoto intercedieron por sus compatriotas dando refugio y trabajo a cientos de familias japonesas.
+
+##### Jacarandás en Canarias
+
+En Canarias hay jacarandás en muchos lugares de las islas, florecen alrededor de abril y mayo. Los lugares más icónicos son posiblemente las alineaciones de la Rambla de Santa Cruz, especialmente en tramos como el Paseo de las Tinajas y la zona de Plaza de la Paz; también en el Parque García Sanabria y Plaza de los Patos. En el casco histórico de La Orotava (entorno de los jardines históricos y plazas) y en zonas ajardinadas del Puerto de la Cruz como el Parque Taoro o el Jardín Botánico, existen ejemplares muy antiguos. En Las Palmas hay agrupaciones en el Parque Doramas y Ciudad Jardín.
+
+En nuestro CIFP tenemos dos jacarandas jóvenes, de dos o tres años de edad, una de ellas en el aparcamiento superior, que cuando crezca será muy visible desde la calle, y la otra delante del Salón de Actos, esperando que tenga una floración interesante en la época de las graduaciones.
 
 ***
 
