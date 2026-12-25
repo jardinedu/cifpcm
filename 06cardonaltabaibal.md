@@ -407,7 +407,7 @@ _Washingtonia filifera_
 ### Jacaranda
 _Jacaranda mimosifolia_
 
-_Jacaranda mimosifolia_ pertenece a la familia de las bignoniáceas, típicos de la América intertropical y subtropical. Se conoce como jacarandá, jacaranda, gualanday o tarco.
+Este árbol pertenece a la familia de las bignoniáceas, típicos de la América intertropical y subtropical. Se conoce como jacarandá, jacaranda, gualanday o tarco.
 
 La jacaranda es originaria de las regiones subtropicales de Sudamérica, concretamente de las zonas boscosas y selvas montanas que abarcan el noroeste de Argentina, el sur de Bolivia, Paraguay y partes del sur de Brasil.
 
@@ -425,7 +425,7 @@ En 1888, Matsumoto salió de Japón tras ser contratado por un empresario alemá
 En la década de 1920, cuando los gobiernos mexicanos quisieron plantar cerezos japoneses (_sakura_) para embellecer la ciudad, Matsumoto sabía que el clima de la capital impediría que florecieran bien. En su lugar, recomendó plantar jacarandas que él mismo había traído desde Brasil y adaptado en sus invernaderos, sabiendo que la primavera seca de la ciudad haría que sus flores duraran semanas. El árbol resistió el clima sin problemas y transformó el paisaje urbano, dando origen a una versión mexicana del _hanami_ japonés cada mes de marzo.
 
 ![Ciudad de México en marzo](images/2026jacarandasmexicocity.jpg)
-&emsp;&emsp;_Ciudad de México en marzod_
+&emsp;&emsp;_Ciudad de México en marzo_
 
 El _hanami_ (literalmente "ver flores") es la tradición japonesa de reunirse al aire libre durante la primavera para contemplar la belleza efímera de los árboles en flor, principalmente los cerezos (_sakura_), con pícnics bajo los árboles de Familias, amigos y compañeros. La celebración continúa al caer la noche, cuando los parques iluminan los cerezos con farolillos de papel, creando un ambiente muy distinto al del día.
 
