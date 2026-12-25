@@ -24,7 +24,8 @@ El jardín inicial, con un porcentaje alto de de flora canaria que recuperé (el
 
 Igual que las plantas, los proyectos crecen: luego ha venido el trabajo con más parterres, con otros problemas, otros objetivos y otros retos. Esta web recoge un poco de la historia de este proyecto y es una guía para conocer las especies que viven en estos jardines. Como todo jardín que se precie, es producto de un proceso de aprendizaje, y aunque algunas especies han desaparecido por diversos motivos (entre ellos mis equivocaciones) dejo sus fichas como memoria. Incluyo en esta web unas reflexiones previas y varias ideas de futuro; también referencias y bibliografía.
 
-Me llamo Jose, profesor del Centro. Siempre me ha gustado cuidar de las plantas, desde mis años en Bachillerato donde coleccionaba plantas nativas canarias en la azotea de mi casa hasta el jardín que trabajé y disfruté muchos años, en mi casa natal en Güímar. En este documento te hablaré del desarrollo de los jardines del CIFP desde 2018, con una guía de especies y datos sobre ellas que me parecen suficientemente interesantes. 
+Me llamo Jose, profesor del Centro. Siempre me ha gustado cuidar de las plantas, desde mis años en Bachillerato donde coleccionaba plantas nativas canarias en la azotea de mi casa hasta el jardín que trabajé y disfruté muchos años, en mi casa natal en Güímar. En este documento te hablaré del desarrollo de los jardines del CIFP desde 2018, con una guía de especies y muchos datos sobre ellas porque cada planta tiene detrás al menos una historia.
+
 Si quieres contactar conmigo puedes escribirme a: correoprofe@proton.me
 
 ![Ubicaciones de los jardines](images/01esquemajardineslogonov2026.jpg)
