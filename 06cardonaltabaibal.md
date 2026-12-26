@@ -152,10 +152,27 @@ En la Fiesta del Charco se puede hablar de un sincretismo nativo-católico, aunq
 ### Magarza
 _Argyranthemum frutescens_
 
-Margarita nativa de las Islas Canarias que llegó a este jardín por sí misma, transportada por el viento o por los pájaros, y que llegó a Inglaterra, transportada por algún botánico para la colección de la reina Mary II en el [palacio de Hampton Court](https://www.hrp.org.uk/hampton-court-palace/whats-on/hampton-court-gardens/national-plant-collections/) ya en el siglo XVI, luego a Holanda, Francia etc, y desde entonces se han desarrollado (y siguen desarrollándose y patentándose) miles de cultivares con todo tipo de tamaños, colores y adaptaciones a otros climas. 
-Su familia, las _Asteraceae_, está formada por unas 24 especies de Canarias y Madeira.
+Margarita nativa de las Islas Canarias que llegó a este jardín por sí misma, transportada por el viento o por los pájaros, y que llegó a Inglaterra, transportada por algún botánico para la colección de la reina Mary II en el [palacio de Hampton Court](https://www.hrp.org.uk/hampton-court-palace/whats-on/hampton-court-gardens/national-plant-collections/) ya en el siglo XVI, luego a Holanda, Francia etc, y desde entonces se han desarrollado (y siguen desarrollándose y patentándose) miles de cultivares con todo tipo de tamaños, colores y adaptaciones a otros climas. Su familia, las _Asteraceae_, está formada por unas 24 especies de Canarias y Madeira.
 
 Su nombre _Argyranthemum_ procede del griego _argyros_, "plateado" y _anthemom_ "planta de flor", aludiendo a sus flores radiantes pálidas. _Frutescens_ del latín frutescere, que significa "echar o producir vástagos o renuevos" como referencia a su ramificación exuberante.
+
+En 1690, la magarza canaria se cultivaba como una joya exótica en los jardines reales de Hampton Court, a las afueras de Londres. Poco después, a principios del siglo XVIII, pasó a formar parte de las colecciones reales del Jardín Botánico de Leiden (Países Bajos) y del Jardín del Rey en París, donde Carlos Linneo la describió científicamente por primera vez en 1753. Es una de las plantas ornamentales más hibridadas del planeta por su facilidad para cruzarse con otras especies del mismo género (casi todas endémicas de la Macaronesia) e incluso con géneros emparentados.
+
+##### Cultivares de la magarza
+
+Mientras que en Canarias la especie silvestre es siempre blanca con el centro amarillo, a partir del siglo XX, horticultores de Europa, Australia y Japón utilizaron la _Argyranthemum frutescens_ como base genética para crear cruces híbridos. Los viveristas comenzaron a aislar mutaciones espontáneas y realizar cruces interespecíficos con otras especies canarias, como _Argyranthemum maderense_ de flores amarillas y _Argyranthemum foeniculaceum_ de hojas blanquecinas. Así nacieron cultivares históricos como "Mrs. F. Sander", o "Jamaica Primrose", amarillo pálido. Hoy hay miles de variedades patentadas en tonos rosas, amarillos, rojos y flores dobles difundidos por el mundo.
+
+Empresas de Dinamarca, Países Bajos y Alemania, como Dümmen Orange o Syngenta Flowers, profesionalizaron la mejora genética para adaptar un arbusto silvestre de más de un metro de altura al cultivo comercial en maceta pequeña. De estos programas surgieron líneas registradas como Molimba® o Madeira®, seleccionadas por su ramificación y floración uniforme. 
+
+En Australia, donde la planta se conoce popularmente como "Paris Daisy" o "Cobbity Daisy", su capacidad para soportar el calor intenso, el viento costero y la escasez de agua la convirtió en fundamental en la jardinería desde mediados del siglo XX. A finales de la década de 1990 y principios de los 2000, los mejoradores australianos, como NuFlora International, vinculada a la Universidad de Sídney, desarrollaron la célebre gama Federation Daisy®, lanzada coincidiendo con el centenario de la Federación de Australia en 2001, con flores tipo anémona (con centros abombados y colores contrastados), tonos fucsias intensos y hábitos ultracompactos muy resistentes a enfermedades fúngicas, exportando estas patentes a viveros de Estados Unidos y Europa. 
+
+La _Argyranthemum frutescens_ llegó a Japón entre las décadas de 1870 y 1880 y empezó a producirse comercialmente como flor cortada en la década de 1910. A partir de los años 1960, estaciones experimentales agrícolas iniciaron programas sistemáticos de mejora que han dado lugar a más de 200 cultivares registrados en el país. Debido a que la especie canaria sufre con los veranos muy cálidos y húmedos y con las heladas invernales de Japón, los investigadores japoneses buscaron incorporar genes de resistencia climática y nuevos colores como naranjas, rojos intensos y tonos lavanda que no existían dentro del género _Argyranthemum_. Como los cruces naturales entre géneros distintos suelen abortar, los científicos japoneses aplicaron técnicas biotecnológicas de cultivo de óvulos y rescate de embriones in vitro a partir de los años 2000. Gracias a ello lograron cruzar la _Argyranthemum frutescens_ con otros géneros de la familia _Asteraceae_, como el crisantemo anual (_Glebionis carinatum_), el crisantemo ojo de buey (_Glebionis coronaria_), la manzanilla romana o la margarita de Marruecos (_Rhodanthemum gayanum_). Así, aparecen híbridos con mejor tolerancia al frío y al calor, y otros como "Peach Queen", de pétalos anaranjados o las margaritas enanas de colores rojo púrpura intenso como la serie "Bijoumum".
+
+![Cultivares de la magarza](images/2026magarzahibridos.jpg)
+&emsp;&emsp;_Algunas de las variedades de margarita, entre miles_
+
+Todo esto a partir de la humilde y resistente magarza que crece de forma espontánea en los jardines de nuestro CIFP.
+
 
 ***
 
