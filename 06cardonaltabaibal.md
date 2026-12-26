@@ -168,7 +168,7 @@ En Australia, donde la planta se conoce popularmente como "Paris Daisy" o "Cobbi
 
 La _Argyranthemum frutescens_ llegó a Japón entre las décadas de 1870 y 1880 y empezó a producirse comercialmente como flor cortada en la década de 1910. A partir de los años 1960, estaciones experimentales agrícolas iniciaron programas sistemáticos de mejora que han dado lugar a más de 200 cultivares registrados en el país. Debido a que la especie canaria sufre con los veranos muy cálidos y húmedos y con las heladas invernales de Japón, los investigadores japoneses buscaron incorporar genes de resistencia climática y nuevos colores como naranjas, rojos intensos y tonos lavanda que no existían dentro del género _Argyranthemum_. Como los cruces naturales entre géneros distintos suelen abortar, los científicos japoneses aplicaron técnicas biotecnológicas de cultivo de óvulos y rescate de embriones in vitro a partir de los años 2000. Gracias a ello lograron cruzar la _Argyranthemum frutescens_ con otros géneros de la familia _Asteraceae_, como el crisantemo anual (_Glebionis carinatum_), el crisantemo ojo de buey (_Glebionis coronaria_), la manzanilla romana o la margarita de Marruecos (_Rhodanthemum gayanum_). Así, aparecen híbridos con mejor tolerancia al frío y al calor, y otros como "Peach Queen", de pétalos anaranjados o las margaritas enanas de colores rojo púrpura intenso como la serie "Bijoumum".
 
-![Cultivares de la magarza](images/2026magarzahibridos.jpg)
+![Cultivares de la magarza](images/2026magarzagene.jpg)
 &emsp;&emsp;_Algunas de las variedades de margarita, entre miles_
 
 Todo esto a partir de la humilde y resistente magarza que crece de forma espontánea en los jardines de nuestro CIFP.
