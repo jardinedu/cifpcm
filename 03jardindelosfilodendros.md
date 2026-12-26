@@ -498,6 +498,8 @@ Fue creada en Estados Unidos por la hibridadora LariAnn Garner (de formación bo
 
 La creadora buscaba resolver un problema clásico de los jardineros: las alocasias de tallos negros (como la Alocasia 'Black Magic' o 'Plumbea Nigra') eran preciosas, pero sensibles al frío y propensas a pudrirse, mientras que la _Alocasia odora_ gigante era muy resistente pero completamente verde. Entre 2009 y 2012 realizó varios cruces sucesivos combinando cuatro especies distintas:  _Alocasia odora_, con Alocasia 'Imperial Dark', un híbrido complejo obtenido previamente por LariAnn Garner a partir de tres especies: _Alocasia portei_, _Alocasia macrorrhizos_ y _Alocasia plumbea_ (var. nigra). Con este proceso dio con una plántula única entre cientos de semillas que heredó a la vez los tallos púrpura casi negros y el vigor resistente de sus ancestros.
 
+![Alocasia dark star genealogia](images/2026alocasiagene.jpg)
+
 Cuando la planta alcanza su tamaño adulto (cerca de 1,8 metros) y la luz del sol atraviesa sus hojas desde arriba, las nervaduras principales de color púrpura oscuro irradian desde el centro de la hoja verde brillante dibujando exactamente una estrella oscura sobre fondo esmeralda, de ahí que la llamara "Dark Star".
 
 La Alocasia 'Dark Star' joven tiene los tallos completamente verdes. Su pigmento púrpura intenso (antocianinas) solo se activa cuando la planta desarrolla un sistema radicular maduro y recibe buena luz; es entonces cuando los pecíolos nuevos empiezan a volverse casi negros.
