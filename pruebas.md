@@ -288,4 +288,16 @@ Este libro recién publicado en España es excelente. Aunque más que un libro d
 ***
 
 
+La margarita: flores como símbolos
+
+Dinamarca tiene dos flores consideradas nacionales: el trébol rojo (Trifolium pratense) de forma histórica y oficial, y la margarita (_marguerite_) a nivel popular y simbólico.
+
+El broche original de margarita de diamantes de la familia real danesa es una joya creada en 1935 por el joyero de la corte sueca C. F. Carlman como regalo de bodas para la futura reina Ingrid de Dinamarca, elaborado con diamantes que pertenecieron a su difunta madre, la princesa Margarita de Connaught (cuyo apodo familiar era precisamente "Daisy" (margarita). Ingrid lució el broche el día de su boda y en su entrada oficial en Copenhague, inaugurando una tradición.
+
+Alemania invadió Dinamarca el 9 de abril de 1940 y apenas siete días después, el 16 de abril, nació la princesa Margarita en el Palacio de Amalienborg, en Copenhague. Su llegada se vivió en todo el país como un símbolo de esperanza y continuidad nacional. Para conmemorar el nacimiento, el joyero de la corte real danesa, Anton Michelsen, creó un broche en plata bañada en oro con pétalos esmaltados en blanco que imitaba una margarita real, en referecnia tanto al nombre de la princesa como al famoso broche de su madre. Como el régimen de ocupación nazi prohibía las manifestaciones políticas abiertas, miles de ciudadanos daneses comenzaron a llevar este broche en la solapa como símbolo de resistencia.
+
+
+***
+
+
 ***
