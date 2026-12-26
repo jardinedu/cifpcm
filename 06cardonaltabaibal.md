@@ -158,6 +158,13 @@ Su nombre _Argyranthemum_ procede del griego _argyros_, "plateado" y _anthemom_ 
 
 En 1690, la magarza canaria se cultivaba como una joya exótica en los jardines reales de Hampton Court, a las afueras de Londres. Poco después, a principios del siglo XVIII, pasó a formar parte de las colecciones reales del Jardín Botánico de Leiden (Países Bajos) y del Jardín del Rey en París, donde Carlos Linneo la describió científicamente por primera vez en 1753. Es una de las plantas ornamentales más hibridadas del planeta por su facilidad para cruzarse con otras especies del mismo género (casi todas endémicas de la Macaronesia) e incluso con géneros emparentados.
 
+Esas primeras magarzas que salieron de Canarias y llegaron a las colecciones reales inglesas de finales del siglo XVII fue dibujada por el botánico real de la reina María II, Leonard Plukenet en su obra _Phytographia_ ([parte 4, de 1696](https://bibdigital.rjb.csic.es/idurl/1/14265)). En ese momento aparece, como era habitual en la época, con una descripción larga en latín: _Buphthalmum Canariense Leucanthemum, Cotulae foetidae folio, crasso, radice perenni_. Es decir "Ojo de buey canario de flor blanca con hoja gruesa similar a la de la manzanilla hedionda de raíz perenne". Queda claro que el sistema posterior de Linneo, de solo dos palabras fue un gran avance para la botánica.
+
+Entre 1735 y 1737, Carlos Linneo trabajó en los Países Bajos catalogando las plantas exóticas cultivadas por el banquero anglo-neerlandés George Clifford. Ese ejemplar prensado sirvió de base para la descripción oficial de la especie, y hoy está digitalizado en alta resolución en el Portal de Datos del Natural History Museum. LÑinneo la llamó _Chrysanthemum frutescens_, nombre que posteriormente cambió al moverse a otro género.
+
+![Magarzas dibujos](images/2026magarzasdibujos.jpg)
+&emsp;&emsp;_Dibujo de Plukenet | Herbario de Clifford: me parece muy gracioso eso de dibujar un jarroncito del que sale la planta prensada, cosas que ya no se hacen_
+
 ##### Cultivares de la magarza
 
 Mientras que en Canarias la especie silvestre es siempre blanca con el centro amarillo, a partir del siglo XX, horticultores de Europa, Australia y Japón utilizaron la _Argyranthemum frutescens_ como base genética para crear cruces híbridos. Los viveristas comenzaron a aislar mutaciones espontáneas y realizar cruces interespecíficos con otras especies canarias, como _Argyranthemum maderense_ de flores amarillas y _Argyranthemum foeniculaceum_ de hojas blanquecinas. Así nacieron cultivares históricos como "Mrs. F. Sander", o "Jamaica Primrose", amarillo pálido. Hoy hay miles de variedades patentadas en tonos rosas, amarillos, rojos y flores dobles difundidos por el mundo.
