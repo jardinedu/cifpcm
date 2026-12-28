@@ -439,6 +439,7 @@ Es un árbol de copa ancha, abierta e irregular que suele alcanzar entre los 12 
 
 En el hemisferio norte, la floración puede iniciar desde febrero, mientras que en el hemisferio sur el periodo típico de floración es alrededor de septiembre. Producen inflorescencias de color azul violáceo. Al caer las flores forman una característica alfombra morada en el suelo.
 
+Los jacarandas son un árbol con mucha presencia en Florida, Texas y sur de California y también en Ciudad de México y Buenos Aires, ciudad de la que es, por ley, Árbol Emblemático.
 
 ##### Los jacarandás de Ciudad de México
 
@@ -455,6 +456,16 @@ El _hanami_ (literalmente "ver flores") es la tradición japonesa de reunirse al
 
 
 Sanshiro Matsumoto, el hijo, se reunió con su padre en México sobre 1910, llevando adelante una empresa de viveros y una famosa florería de élite en la Colonia Roma (el mismo barrio que se retrata en la película _Roma_ de Alfonso Cuarón). Tatsugoro y Sanshiro fueron pilares fundamentales para la comunidad _nikkei_, los descendientes de japoneses en México. Cuando estalló la Segunda Guerra Mundial y México rompió relaciones con Japón, muchos inmigrantes japoneses fueron desplazados o perdieron sus medios de vida. Gracias a su influencia y cercanía con las autoridades mexicanas, los Matsumoto intercedieron por sus compatriotas dando refugio y trabajo a cientos de familias japonesas.
+
+##### Los jacarandás de Buenos Aires
+
+A finales del siglo XIX (tras asumir como Director de Parques y Paseos en 1891), el paisajista franco-argentino Carlos Thays viajó por el interior del país recolectando semillas de flora autóctona como el jacarandá, el lapacho rosado, el palo borracho y el ibirapitá para sustituir la costumbre de importar únicamente árboles europeos. Thays germinó y seleccionó ejemplares resistentes al invierno pampeano en el Jardín Botánico de Buenos Aires (que hoy lleva su nombre) y los plantó masivamente en plazas y avenidas.
+En la actualidad, la ciudad cuenta con más de 18.000 jacarandás concentrados especialmente en barrios como Palermo, Recoleta y Belgrano, y a lo largo de arterias emblemáticas como la Avenida 9 de Julio, Avenida del Libertador, Avenida Figueroa Alcorta, Avenida Cabildo y la Plaza San Martín.
+
+![Buenos aires en noviembre](images/2026jacarandasbuenosaires.jpg)
+&emsp;&emsp;_Buenos Aires en noviembre_
+
+Su gran explosión de flores violeta azulada ocurre en noviembre (primavera austral), cuando florece antes de que broten sus hojas nuevas y cubre las aceras con una alfombra lila durante unas tres o cuatro semanas. Luego suele ofrecer una segunda floración más suave a finales del verano (febrero o marzo), ya con el árbol lleno de hojas.
 
 ##### Jacarandás en Canarias
 
