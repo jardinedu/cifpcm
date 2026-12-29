@@ -585,7 +585,8 @@ En este pequeño rincón de nuestros jardines han nacido espontáneamente dos pl
 La tradición de los jardines de venenos nace de ese estrecho margen que desde la antigüedad separaba el remedio de la sustancia letal. Los médicos griegos y romanos ya estudiaban esta doble cara de las plantas. En la medicina grecorromana la propia palabra griega _phármakon_ significaba al mismo tiempo remedio y veneno. Hipócrates, Teofrasto, Dioscórides, Galeno, usaban adormidera, cicuta, mandrágora, eléboro, acónito. 
 Hay antecedentes desde alrededor del siglo I A.C. como el jardín de Mitrídates, y también están los huertos de los monasterios durante la Edad Media o los jardines islámicos medievales. En el Renacimiento los jardines de venenos no nacieron por capricho macabro, sino porque para saber curar era imprescindible cultivar y conocer a fondo las plantas más peligrosas.
 
-
+![jardines de venenos Padua](images/2026venenopadua.jpg)
+&emsp;&emsp;_Jardín Botánico de Padua_
 
 **Padua**: 
 El **_Orto Botanico di Padova_** (Jardín Botánico de Padua), Italia, fue creado en 1545 por decreto del Senado veneciano a petición de Francesco Bonafede, profesor de la Universidad de Padua, para que los futuros médicos aprendieran a identificar correctamente las plantas medicinales y evitar intoxicaciones accidentales por errores de los boticarios.
@@ -593,24 +594,30 @@ El **_Orto Botanico di Padova_** (Jardín Botánico de Padua), Italia, fue cread
 En el Renacimiento, el comercio de especias y remedios llegados a través de la República de Venecia estaba lleno de falsificaciones y confusiones peligrosas. Este espacio se creó para estudiar en vivo los _simplicia_ (los ingredientes vegetales puros de la farmacopea). Aunque en Padua se cultivaban plantas mortales como el acónito, la cicuta o la belladona, su propósito era didáctico y preventivo: enseñar a los estudiantes a distinguir una hierba venenosa de una curativa parecida y a preparar antídotos. La colección actual, con unas 600 especies medicinales y venenosas, sigue cultivándose en los dos sectores históricos adosados al muro circular renacentista. 
 El humanista veneciano Daniele Barbaro diseñó la forma del jardín uniendo los ideales filosóficos del Renacimiento con la necesidad de proteger un tesoro botánico. El recinto principal se trazó como un cuadrado inscrito dentro de un círculo. En la simbología humanista, el círculo representaba la perfección celestial y el globo terráqueo (de donde llegaban las especies), mientras que el cuadrado simbolizaba la tierra cultivada y la razón humana ordenando la naturaleza.
 
+![jardines de venenos Florencia](images/2026venenoflorencia.jpg)
+&emsp;&emsp;_Jardín Botánico de Florencia
 
 **Florencia**: 
 El jardín histórico fundado por los Médici en Florencia donde se cultivaban plantas tanto medicinales como altamente tóxicas es el **_Giardino dei Semplici_** (actual _Orto Botanico di Firenze_). Fue creado en 1545 por Cosme I de Médici y tenía como objetivo objetivo formar a los médicos de la época. En la farmacopea renacentista no existía una frontera rígida entre remedio y veneno, y se cultivaban especies mortales tanto para estudiar sus efectos tóxicos como para preparar antídotos y medicamentos en dosis mínimas. La fama oscura de los Médici hizo que con el tiempo la tradición popular asociara los jardines florentinos de la familia con cultivos secretos de venenos.
 
-![jardines de venenos](images/2026jardinesvenenosos.jpg)
-&emsp;&emsp;_Arriba: Plano y vista del Jardín de Padua | jardín de Florencia. Abajo: Entrada a The Poison Garden | Jardín de Agatha Christie | Jardín de Pirámides de Güímar_
+![jardines de venenos Alnwick](images/2026venenoalnwick.jpg)
+&emsp;&emsp;_The Poison Garden. Algunas plantas están "encerradas" en jaulas_
 
 **Alnwick**: 
 Actualmente el jardín de plantas venenosas más famoso puede ser [**_The Poison Garden_**](https://www.alnwickgarden.com/the-garden/poison-garden/), en los jardines de Alnwick (Northumberland, Inglaterra), inaugurado en 2005 tiene más de 100 plantas tóxicas, además de diferentes plantas usadas como drogas. 
 
 En una eficaz estrategia de marketing, que sirvió para revitalizar las visitas al castillo, se declara inspirado en el jardín venenoso de la familia Médici en Florencia. Unas puertas monumentales de hierro forjado negro coronadas por un arco con el nombre del jardín y presididas por dos placas con calaveras, tibias cruzadas y la advertencia "THESE PLANTS CAN KILL" ("Estas plantas pueden matar"). Las rejas están cerradas con candado y los visitantes solo pueden cruzarlas en grupos reducidos acompañados por un guía autorizado que advierte: **Prohibido tocar, oler o probar**. Su página web advierte: **¿Te atreves a entrar?**, y según declaran los guías: _"un buen número de visitantes se desmaya en el recorrido, no por culpa de las plantas, sino por el impacto de alguna de las historias que contamos de lo que pueden provocar”_. Un poco teatral, pero bastante viral.
 
+![jardines de venenos Agatha](images/2026venenoagatha.jpg)
+&emsp;&emsp;_Jardín de Agatha Christie. En "Cinco cerditos" se asesina con cicuta, en "un puñado de centeno" con tejo_
 
-**El jardín de Agatha christie**: 
+**El jardín de Agatha Christie**: 
 Hay que nombrar al **_Agatha Christie's Potent Plants_**, en Devon, U.K. Es un jardín temático situado en el recinto de Torre Abbey, en Torquay (Devon, Inglaterra), la ciudad natal de la escritora, dedicado a las plantas medicinales, tóxicas y mortales que aparecen en sus novelas de misterio. Hay decenas de especies que pueden tanto curar como matar según la dosis, acompañadas de paneles que explican en qué novela aparecen y qué síntomas provocan. Dedalera, acónito, cicuta, amapola real, etc. La jardinera Ali Marshall rastreó unas 80 novelas y relatos de Christie para identificar las plantas usadas como arma: hay envenenamientos en 41 de sus novelas y en 24 de sus cuentos. 
 
 Antes de convertirse en la reina de la novela policíaca, Christie trabajó durante la Primera Guerra Mundial como enfermera voluntaria y asistente de dispensario en el hospital de la Cruz Roja de Torquay. Allí aprobó los exámenes de boticaria y aprendió a preparar fármacos y a manejar venenos con rigor científico, conocimiento que volcó en casi la mitad de sus novelas. 
 
+![jardines de venenos Agatha](images/2026venenopiramides.jpg)
+&emsp;&emsp;_Jardín Venenoso en el Parque Pirámides de Güímar_
 
 **En Tenerife**: 
 A nivel local, en Tenerife tenemos el **_Jardín Venenoso de las Pirámides de Güímar_** con más de 70 especies vegetales tóxicas del mundo en sus 1.500 m², siendo una exposición única en Canarias. Cada planta tiene paneles informativos con su procedencia geográfica, usos medicinales o históricos (en la caza, la guerra o la farmacia) y su grado de toxicidad, dividido en cuatro niveles. Hay árboles, arbustos, palmeras y plantas acuáticas tan célebres como el ricino , la adelfa, el estramonio, el laurel tóxico africano o euforbias de látex cáustico, que supongo (no lo he visitado) pueden ser cardones, tabaibas amargas, tabaiba roja, es decir casi todas las euforbiáceas canarias exceptuando a la tabaiba dulce.
@@ -627,8 +634,21 @@ En cuanto a plantas nativas, el látex de la mayoría de las euforbias como el c
 
 De las aproximadamente 100 especies que tenemos ahora mismo en el CIFP, cerca de la mitad tienen algún grado de toxicidad, capacidad irritante o efecto psicoactivo peligroso para las personas. Esto no es nada raro, en cualquier jardín público, incluso en la propia naturaleza, encontramos especies potencialmente peligrosas, seguramente muchas. Pero más o menos es como afirmar que recolectar setas es peligroso porque hay algunas venenosas, o que ir a la playa es peligroso porque si te metes debajo del agua más de dos o tres minutos te ahogas, o que hacer senderismo es peligroso porque te puedes romper un hueso si te caes por un barranco. Es decir, en muchas actividades y entornos hay niveles de peligro, y lo más sensato es conocerlos para saber evitar los riesgos. 
 
-En cuanto a las plantas del CIFP, en la información de las plantas he detallado este tipo de cuestiones pero la norma es sencilla: **NO te comas las plantas (hojas, bulbos, raíces, semillas, flores), NO toques su savia, evita las espinas de los cactus**.
+En cuanto a las plantas del CIFP, en la información de las plantas he detallado este tipo de cuestiones pero la norma es sencilla: 
 
+<table>
+<tr>
+<th>  💀 ¡Cuidado! </th>
+
+</tr>
+<tr>
+<td>
+
+**NO te comas las plantas (hojas, bulbos, raíces, semillas, flores), NO toques su savia, evita las espinas de los cactus**
+
+</td>
+</tr>
+</table>
 
 Paracelso escribió sus _Septem Defensiones_ (Siete defensas, 1538), el tratado en el que se defendía de las acusaciones de sus colegas médicos por utilizar sustancias tóxicas en sus tratamientos:
 
