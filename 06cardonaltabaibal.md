@@ -698,6 +698,11 @@ En cuanto a plantas nativas, el látex de la mayoría de las euforbias como el c
 
 De las aproximadamente 100 especies que tenemos ahora mismo en el CIFP, cerca de la mitad tienen algún grado de toxicidad, capacidad irritante o efecto psicoactivo peligroso para las personas. Esto no es nada raro, en cualquier jardín público, incluso en la propia naturaleza, encontramos especies potencialmente peligrosas, seguramente muchas. Pero más o menos es como afirmar que recolectar setas es peligroso porque hay algunas venenosas, o que ir a la playa es peligroso porque si te metes debajo del agua más de dos o tres minutos te ahogas, o que hacer senderismo es peligroso porque te puedes romper un hueso si te caes por un barranco. Es decir, en muchas actividades y entornos hay niveles de peligro, y lo más sensato es conocerlos para saber evitar los riesgos. 
 
+Paracelso escribió sus _Septem Defensiones_ (Siete defensas, 1538), el tratado en el que se defendía de las acusaciones de sus colegas médicos por utilizar sustancias tóxicas en sus tratamientos:
+
+>"¿Qué hay que no sea veneno? Todas las cosas son veneno, y nada existe sin veneno. Solo la dosis hace que una cosa no sea un veneno."
+> <cite>― Paracelso (1538)
+
 En cuanto a las plantas del CIFP, en la información de las plantas he detallado este tipo de cuestiones pero la norma es sencilla: 
 
 <table>
@@ -711,11 +716,6 @@ En cuanto a las plantas del CIFP, en la información de las plantas he detallado
 </td>
 </tr>
 </table>
-
-Paracelso escribió sus _Septem Defensiones_ (Siete defensas, 1538), el tratado en el que se defendía de las acusaciones de sus colegas médicos por utilizar sustancias tóxicas en sus tratamientos:
-
->"¿Qué hay que no sea veneno? Todas las cosas son veneno, y nada existe sin veneno. Solo la dosis hace que una cosa no sea un veneno."
-> <cite>― Paracelso (1538)
 
 
 ***
