@@ -423,6 +423,70 @@ Los [pliegos históricos de Forsskaolea angustifolia](https://www.gbif.org/occur
 ### Palmera washingtonia
 _Washingtonia filifera_
 
+La _Washingtonia filifera_ también se llama palmera de abanico de California. Es la única palmera nativa del oeste de Estados Unidos, es originaria de los oasis desérticos del sur de California, el oeste de Arizona y el noroeste de México.
+
+_Washingtonia_ por George Washington, primer presidente de Estados Unidos. Este género lo creó el botánico alemán Hermann Wendland en 1879. _filifera_ ("portadora de hilos") porlos filamentos blancos que cuelgan de los bordes de sus hojas en forma de abanico.
+
+Para no polinizarse a sí misma, esta palmera sincroniza sus flores: en un mismo ejemplar, primero maduran todas las flores femeninas durante unos días y, solo cuando ya se han marchitado y cerrado, se abren las flores masculinas llenas de polen. De este modo, el viento o los insectos tienen que llevar el polen obligatoriamente hasta otra palmera vecina que esté en fase femenina.
+
+En estado silvestre, conserva sus hojas secas colgando alrededor del tronco formando una gruesa capa aislante que protege el corazón de la palmera del calor extremo y sirve de refugio a aves y murciélagos. Además, es una especie pirófila: los incendios periódicos en los oasis queman esa falda seca, eliminan plagas y despejan el suelo para que germinen sus semillas sin matar a la palmera.
+
+![W. filiferas en su hábitat original](images/2026wasnativas.jpg)
+&emsp;&emsp;_W. filifera en su hábitat original: Palm Canyon y Horshoe palm, EE.UU._
+
+##### _filifera_ y _robusta_
+
+Loas estudios genéticos modernos apuntan a que las dos especies de palmera forman parte de un mismo linaje que se diversificó por aislamiento geográfico y climático a lo largo de la península de Baja California y el golfo de California, divergiendo hace unos 4,5 millones de años, con los grandes cambios geológicos que separaron la península de Baja California del continente mexicano y formaron el Golfo de California. 
+
+Los estudios genéticos modernos apuntan a que a que las dos especies de palmera son parte de un mismo linaje, solo existe una especie, _Washingtonia filifera_, que, a su vez, cuenta con dos variedades principales: _Washingtonia filifera_ var. robusta, y _Washingtonia filifera_ var. filifera. Una tercera variedad se añade a estas dos y crece en la región mexicana de Sonora: _Washingtonia filifera_ var. sonorae. La especie original se diversificó por aislamiento geográfico y climático a lo largo de la península de Baja California y el golfo de California, divergiendo hace unos 4,5 millones de años, con los grandes cambios geológicos que separaron la península de Baja California del continente mexicano y formaron el Golfo de California. Este origen común hace que algunos botánicos actuales que las clasifican hoy como una única especie con variedades geográficas (_Washingtonia filifera_ var. filifera y _Washingtonia filifera_ var. robusta).
+
+A medida que el clima de Norteamérica se fue haciendo más árido, las poblaciones de palmeras quedaron atrapadas y aisladas en oasis separados por cientos de kilómetros de desierto. A lo largo de toda el área la forma de estas palmeras cambia de manera gradual según la latitud y el clima: - En el norte (_W. filifera_) las poblaciones expuestas a inviernos más fríos y veranos secos evolucionaron hacia troncos más gruesos y aislantes, menor altura y mayor resistencia al frío. - En el sur (_W. robusta_) las poblaciones de latitudes más cálidas y tropicales (Baja California Sur y Sonora) mantuvieron o desarrollaron troncos más esbeltos, crecimiento más rápido en altura y hojas más brillantes. 
+
+En la naturaleza no suelen cruzarse porque hay una franja de desierto sin oasis entre las poblaciones del norte y las del sur. Sin embargo, al no haber desarrollado aislamiento reproductivo completo, cuando el ser humano las plantó juntas en parques de California o España, volvieron a cruzarse espontáneamente generando el híbrido fértil _Washingtonia × filibusta_. Es difícil de distinguir estos híbridos de las palmeras originales. En nuestro CIFP tenemos cinco _Washingtonias_, probablemente tres _filiferas_ y dos _robusta_ pero no estoy del todo seguro.
+
+A medida que el clima de Norteamérica se fue haciendo más árido, las poblaciones de palmeras quedaron atrapadas y aisladas en oasis separados por cientos de kilómetros de desierto. A lo largo de toda el área la forma de estas palmeras cambia de manera gradual según la latitud y el clima: - En el norte (_W. filifera_) las poblaciones expuestas a inviernos más fríos y veranos secos evolucionaron hacia troncos más gruesos y aislantes, menor altura y mayor resistencia al frío. - En el sur (_W. robusta_) las poblaciones de latitudes más cálidas y tropicales (Baja California Sur y Sonora) mantuvieron o desarrollaron troncos más esbeltos, crecimiento más rápido en altura y hojas más brillantes. 
+
+En la naturaleza no suelen cruzarse porque hay una franja de desierto sin oasis entre las poblaciones del norte y las del sur. Sin embargo, al no haber desarrollado aislamiento reproductivo completo, cuando el ser humano las plantó juntas en parques de California o España, volvieron a cruzarse espontáneamente generando el híbrido fértil _Washingtonia × filibusta_. Es difícil de dsitinguir estos híbridos de las palmeras originales. En nuestro CIFP tenemos cinco _Washingtonias_, probablemente tres -filiferas- y dos _robusta_ pero no es seguro.
+
+
+##### Expansión de las _Washingtonias_
+
+A finales del siglo XIX llegó a los viveros de la Costa Azul francesa y de España, es muy frecuente en toda la costa mediterránea, Andalucía y Canarias. En las últimas décadas su plantación en ciudades españolas se disparó como alternativa resistente frente a la plaga del picudo rojo, ya que tolera esta plaga mucho mejor que la palmera datilera o la canaria. Suelen plantarse juntas la _Washingtonia filifera_ y la _Washingtonia robusta_, que se hibridan entre sí con facilidad creando ejemplares intermedios (_Washingtonia × filibusta_).
+
+**En Francia**: Las alineaciones de palmeras de la Costa Azul francesa nacieron a mediados del siglo XIX como símbolo de prestigio turístico invernal, transformando un litoral originalmente mediterráneo de olivos, pinos y cítricos en un paisaje de estética exótica gracias a la aclimatación de especies como la palmera canaria (_Phoenix canariensis_), la datilera (_Phoenix dactylifera_) y las californianas _Washingtonia_. Ejemplos destacados son la Promenade des Anglais en Niza o el Boulevard de la Croisette en Cannes, que hemos visto tantas veces si somos aficionados al cine. Y Hyères-les-Palmiers, una ciudad costera situada al inicio de la Costa Azul desde donde empezó el cultivo a gran escala de palmeras en la segunda mitad del siglo XIX impulsado por el turismo invernal de la aristocracia europea. En 1909 los viveros locales ocupaban más de 40 hectáreas y enviaban 350.000 palmeras al año (unos 135 vagones de tren) hacia Alemania, Bélgica y toda Europa; en su apogeo entre 1920 y 1925 superaron el millón anual. Hoy conserva una producción especializada de unas 100.000 plantas al año
+
+**Los Ángeles**: A pesar de que las hileras interminables de palmeras son la imagen más famosa de Beverly Hills y Hollywood, ninguna de ellas estaba allí de forma natural. A principios del siglo XX, especialmente en los años 20 y de cara a los Juegos Olímpicos de Los Ángeles de 1932, se plantaron decenas de miles de _Washingtonia filifera_ y _Washingtonia robusta_ para dar a la ciudad un aire exótico de "paraíso subtropical". Hoy, muchas de aquellas palmeras centenarias están llegando al final de su vida útil (unos 100-150 años) y los botánicos debaten si sustituirlas por árboles autóctonos de sombra, ya que las palmeras apenas reducen el calor urbano.
+
+
+![Francia Los Angeles](images/2026waspaseos.jpg)
+&emsp;&emsp;_Hyères | Los siete kilómetros de la Promenade des Anglais en Niza | la Croisette en Cannes | Alineaciones de palmeras _Washingtonia_ en las avenidas de Beverly Hills. _
+
+
+##### Áreas nativas de las _Washingtonias_
+
+_Washingtonia filifera_ (Palmera de abanico de California): Su área nativa es: Sur de California: Oasis del Valle de Coachella (Thousand Palms, Willis Palms, Palm Canyon) y el desierto de Anza-Borrego (Borrego Springs); Oeste de Arizona (EE. UU.): Cañón de Palm en las montañas Kofa (Kofa National Wildlife Refuge, condado de Yuma); Norte de Baja California (México): Oasis y cañones de la vertiente oriental de la Sierra de Juárez (como el Cañón de Guadalupe y el Cañón del Tajo).
+
+_Washingtonia robusta_ (Palmera de abanico mexicana): Su área nativa está en territorio mexicano a ambos lados del Golfo de California: Baja California Sur (México): Oasis y cauces con agua subterránea de San Ignacio, Mulegé, Comondú y la Sierra de la Giganta; Sonora (México): Cañones costeros cercanos a Guaymas y San Carlos (destacando el Cañón del Nacapule).
+
+
+##### Los oasis sobre la falla de San Andrés
+
+En un mapa geológico del sur de California los oasis silvestres de _Washingtonia filifera_ dibujan una línea recta en medio del desierto más árido: crecen encima de la falla de San Andrés: el roce de las placas tectónicas fractura la roca subterránea y empuja hacia la superficie el agua de los acuíferos profundos, creando manantiales donde germinan las semillas que transportan los coyotes y las aves tras comerse sus frutos.
+
+![Falla y origenes](images/2026wasfalla.jpg)
+&emsp;&emsp;_De dónde son originarias las Washibgtonias. En el mapa, la línea de la falla de San Andrés y un detalle de Horseshoe Palms Oasis, en el valle de Coachella_
+
+##### Los cahuilla y las _Washingtonias_
+
+Durante siglos, las comunidades indígenas del desierto, como los indios Cahuilla, dependieron de estos oasis para sobrevivir. Consumían sus pequeños frutos negros parecidos a dátiles (frescos, secos o molidos en harina), usaban las hojas secas para techar viviendas y trenzar cestas, y aprovecharon sus fibras y madera. Los Cahuilla son un pueblo indígena originario del sur de California que ha habitado durante más de dos mil años los oasis desérticos, cañones y montañas del valle de Coachella, el paso de San Gorgonio y las sierras de San Jacinto y Santa Rosa. Aún hoy nueve tribus Cahuilla. 
+
+Los Cahuilla desarrollaron una gestión ecológica y agrícola muy sofisticada: Establecieron sus aldeas junto a los oasis de palmeras californianas y aprovechaban absolutamente todo del árbol: comían sus frutos dulces (frescos, secos o molidos para hacer harina), tejían sandalias, techos y cestas impermeables con sus hojas, y usaban sus troncos para construir viviendas. También excavaban pozos escalonados para alcanzar los acuíferos subterráneos y canalizaban el agua de los manantiales de montaña para cultivar maíz, calabaza, frijoles y melones mucho antes de la llegada de los europeos. 
+
+Podemos tener alguna imágenes de los Cahuilla y su relación con las palmeras, porque hacia 1924 el fotógrafo [Edward S. Curtis](https://es.wikipedia.org/wiki/Edward_Sheriff_Curtis) estuvo haciéndoles [fotografías en la reserva indígena Agua Caliente](https://es.wikipedia.org/wiki/Edward_Sheriff_Curtis), en Palm Springs, para su gigantesca obra en 20 tomos _The North American Indian_. 
+
+![Cahuilla por Curtis](images/2026wascurtis.jpg)
+&emsp;&emsp;_Fotos de Edward Curtis_
+
 
 ***
 
@@ -595,7 +659,7 @@ En el Renacimiento, el comercio de especias y remedios llegados a través de la 
 El humanista veneciano Daniele Barbaro diseñó la forma del jardín uniendo los ideales filosóficos del Renacimiento con la necesidad de proteger un tesoro botánico. El recinto principal se trazó como un cuadrado inscrito dentro de un círculo. En la simbología humanista, el círculo representaba la perfección celestial y el globo terráqueo (de donde llegaban las especies), mientras que el cuadrado simbolizaba la tierra cultivada y la razón humana ordenando la naturaleza.
 
 ![jardines de venenos Florencia](images/2026venenoflorencia.jpg)
-&emsp;&emsp;_Jardín Botánico de Florencia
+&emsp;&emsp;_Jardín Botánico de Florencia_
 
 **Florencia**: 
 El jardín histórico fundado por los Médici en Florencia donde se cultivaban plantas tanto medicinales como altamente tóxicas es el **_Giardino dei Semplici_** (actual _Orto Botanico di Firenze_). Fue creado en 1545 por Cosme I de Médici y tenía como objetivo objetivo formar a los médicos de la época. En la farmacopea renacentista no existía una frontera rígida entre remedio y veneno, y se cultivaban especies mortales tanto para estudiar sus efectos tóxicos como para preparar antídotos y medicamentos en dosis mínimas. La fama oscura de los Médici hizo que con el tiempo la tradición popular asociara los jardines florentinos de la familia con cultivos secretos de venenos.
@@ -638,13 +702,11 @@ En cuanto a las plantas del CIFP, en la información de las plantas he detallado
 
 <table>
 <tr>
-<th>  💀 ¡Cuidado! </th>
+<th>  💀 ¡Cuidado! **NO te comas las plantas (hojas, bulbos, raíces, semillas, flores), NO toques su savia, evita las espinas de los cactus** </th>
 
 </tr>
 <tr>
 <td>
-
-**NO te comas las plantas (hojas, bulbos, raíces, semillas, flores), NO toques su savia, evita las espinas de los cactus**
 
 </td>
 </tr>
