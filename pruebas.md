@@ -299,5 +299,13 @@ Alemania invadió Dinamarca el 9 de abril de 1940 y apenas siete días después,
 
 ***
 
+Salton Sea
+
+El antiguo Lago Cahuilla (cuya desaparición transformó el ecosistema de los Cahuilla y dio origen al actual Salton Sea es una depresión geológica situada por debajo del nivel del mar. Cada cierto tiempo, la acumulación de sedimentos en el delta del río Colorado desviaba su cauce hacia el norte en lugar de desembocar en el golfo de California, inundando la depresión durante unos 15 a 20 años hasta llenar el lago. Cuando el río Colorado volvía a abrirse paso hacia el sur, el lago quedaba aislado bajo el sol extremo del desierto y tardaba entre 50 y 60 años en evaporarse por completo. Los estudios geológicos han identificado al menos siete grandes llenados en los últimos 2.000 años, siendo el último alrededor de 1731–1733. En 1905, mientras se excavaban canales de riego para llevar agua del río Colorado a los cultivos del Valle Imperial, una crecida primaveral rompió las compuertas y el río volvió a verterse sin control hacia el fondo del antiguo Lago Cahuilla durante casi dos años. Aquel accidente de ingeniería creó el actual Salton Sea, que ocupa aproximadamente una sexta parte de la superficie que tuvo el lago prehistórico. Actualmente, el Salton Sea atraviesa crisis ecológica y sanitaria, ya que Al retirarse el agua, quedan al descubierto miles de hectáreas de lecho marino seco cargadas de pesticidas agrícolas acumulados durante décadas, fertilizantes y metales pesados, que los fuertes vientos del desierto levantan en nubes de polvo fino disparando las tasas de asma y enfermedades respiratorias en las comunidades locales. Además. hay un importante conflicto por sus gigantescas reservas de litio, unas de las mayores del mundo.
+
+
+***
+
+
 
 ***
