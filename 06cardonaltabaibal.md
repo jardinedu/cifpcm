@@ -453,7 +453,7 @@ A finales del siglo XIX llegó a los viveros de la Costa Azul francesa y de Espa
 
 
 ![Francia Los Angeles](images/2026waspaseos.jpg)
-&emsp;&emsp;_Hyères | Los siete kilómetros de la Promenade des Anglais en Niza | la Croisette en Cannes | Alineaciones de palmeras _Washingtonia_ en las avenidas de Beverly Hills. _
+&emsp;&emsp;_Hyères | Los 7 kilómetros de la Promenade des Anglais en Niza | la Croisette en Cannes | Alineaciones _Washingtonia_ en las avenidas de Beverly Hills_
 
 
 ##### Áreas nativas de las _Washingtonias_
@@ -468,7 +468,7 @@ _Washingtonia robusta_ (Palmera de abanico mexicana): Su área nativa está en t
 En un mapa geológico del sur de California los oasis silvestres de _Washingtonia filifera_ dibujan una línea recta en medio del desierto más árido: crecen encima de la falla de San Andrés: el roce de las placas tectónicas fractura la roca subterránea y empuja hacia la superficie el agua de los acuíferos profundos, creando manantiales donde germinan las semillas que transportan los coyotes y las aves tras comerse sus frutos.
 
 ![Falla y origenes](images/2026wasfalla.jpg)
-&emsp;&emsp;_De dónde son originarias las Washibgtonias. En el mapa, la línea de la falla de San Andrés y un detalle de Horseshoe Palms Oasis, en el valle de Coachella_
+&emsp;&emsp;_De dónde son originarias las Washibgtonias. En el mapa, la línea de la falla de San Andrés. A la derecha, palmeral sobre la falla en Horseshoe Palms Oasis, en el valle de Coachella _
 
 ##### Los cahuilla y las _Washingtonias_
 
