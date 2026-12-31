@@ -272,9 +272,6 @@ Me permito incluir aquí un apunte para un desvío: Lamarck es quien estableció
 &emsp;&emsp;_Lamarck, Darwin y Margulis_
 
 
-![Evolucion](images/jard04lamarckdarwinmargulis.jpg)
-&emsp;&emsp;_Lamarck, Darwin y Margulis_
-
 ***
 
 ![Tabaiba roja](images/specteuforbiaatropurpurea.jpg)
