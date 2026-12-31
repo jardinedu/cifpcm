@@ -551,7 +551,6 @@ Me encanta el dibujo científico, y quiero incluir aquí las primeras imágenes 
 ![Dibujos verode](images/2026kleiniadibujos.jpg)
 
 
-
 El nombre común en las islas es **verode** (con sus variantes berode, verol, berol). Esta palabra es un guanchismo de origen amazigh (bereber) que sobrevivió a la conquista castellana, como ocurre con buena parte de la flora endémica más abundante de las islas (tabaiba, cardón, tajinaste, mocán o balo). El término procede de las lenguas líbico-bereberes habladas por los primeros pobladores del archipiélago, vinculado a raíces relacionadas con el color verde o el rebrote vegetal tras las lluvias. Ya en el siglo XVIII, el historiador José de Viera y Clavijo lo recogía explícitamente como una voz _del antiguo lenguaje de los habitantes del Archipiélago Canario_. Para añadir algo más de confusión al asunto, en zonas de Tenerife es habitual llamar también berol o berode a los bejeques (_Aeonium spp._), esas plantas crasas en forma de roseta que crecen sobre los tejados antiguos, paredes de piedra y riscos.  
 
 Hay numerosos topónimos en todo el archipiélago como El Berodal o Los Verodes. La abundante presencia de estos términos en la toponimia canaria nos dice de forma directa la abundancia de esta planta en los suelos semidesérticos de las costas de las islas.
@@ -576,10 +575,23 @@ _Schizogyne sericea_
 
 El salado blanco, también conocido como dama en algunas islas es un endemismo macaronésico presente en el Archipiélago Canario y en las islas Salvajes, al norte de Canarias. En El Hierro la única voz que se usa es _irama_, que ha dado nombre incluso a una zona de la costa del Sur de la isla, cercana a La Restinga, en plural, Iramas. El nombre le viene, evidentemente, de la abundancia de estas plantas en el lugar.
 
-Crece en la zona litoral de las islas, sobre sustratos de rocas, laderas y enclaves arenosos, donde la influencia de la maresía generalmente está presente. También es habitual encontrar el salado blanco colonizando los caminos y bordes de carreteras, así como aquellos terrenos alterados por la acción humana. Su área de distribución abarca desde las zonas costeras o litorales hasta altitudes de más de 400 metros. Se ha utilizado en la medicina popular canaria para el tratamiento de algunas dolencias.
-Estos ejemplares se han recolectado recién nacidos en la zona costera del Valle de Güímar. Se ha adaptado muy bien, y aparte de sus pequeñas flores amarillas sus hojas tienen un color verde pálido que da una buena nota de contraste.
+Crece en la zona litoral de las islas, sobre sustratos de rocas, laderas y enclaves arenosos, donde la influencia de la maresía generalmente está presente. También es habitual encontrar el salado blanco colonizando los caminos y bordes de carreteras, así como aquellos terrenos alterados por la acción humana. Su área de distribución abarca desde las zonas costeras o litorales hasta altitudes de más de 400 metros. Se ha utilizado en la medicina popular canaria para el tratamiento de algunas dolencias
 
-_Schizogyne_ procede del griego _schizein_, "partir o separar" y _gyne_, "hembra", refiriéndose al estigma partido de las flores. De la misma raíz viene la palabra “esquizofrenia” (esquizo: dividir, fren:mente). _Sericea_ procede del latín sericum, "seda", por su textura sedosa al tacto.
+El primer ejemplar que traje aquí lo recolecté recién nacido en la zona costera del Valle de Güímar, en un sitio terrible, tierra baldía junto a aceras mal construidas en un Polígono Industrial, plantitas que serán arrasadas por una desbrozadora cuando pasen los operarios, a quienes quizá incluso se llame _jardineros_. Se adaptó muy bien, con sus pequeñas flores amarillas y sus hojas color verde pálido era una maravilla de metro y medio de altura y casi lo mismo de diámetro. La plaga de 2025, que cito en la página del [cardonal-tabaibal](https://jardinedu.github.io/cifpcm/06cardonaltabaibal) también le afectó y en pocos meses se secó completamente. Al retirar los restos se abrió un gran espacio, donde a finales de 2026 he colocado un nuevo salado (este cedido por el Vivero La Tahonilla) y varias magarzas.
+
+_Schizogyne_ procede del griego _schizein_, "partir o separar" y _gyne_, "hembra", refiriéndose al estigma partido de las flores. De la misma raíz viene la palabra “esquizofrenia” (esquizo: dividir, fren:mente). _Sericea_ procede del latín sericum, "seda", aludiendo a su textura sedosa al tacto.
+
+En Conect-E se recogen [usos medicinales tradicionales del salado](https://conecte.es/index.php/es/plantas/1997-schizogyne-sericea/usos-tradicionales), sobre todo para afecciones del sistema digestivo.
+
+**CONECT-e** (CONocimiento ECológico Tradicional) tiene como objetivo y difundir el conocimiento ecológico tradicional, o **CET**, que define como "saberes, creencias, tradiciones y prácticas relativas a las relaciones entre los seres vivos (incluyendo los seres humanos) y su medio, que han sido desarrolladas por una comunidad a lo largo del tiempo a partir de su experiencia, y que están adaptadas a su cultura y al medio ambiente local. Este conocimiento se transmite de una generación a otra y es dinámico, ya que con el tiempo va cambiando y adaptándose a las nuevas circunstancias".
+
+![Connecte](images/2026connecte.jpg)
+
+Algunos ejemplos de CET son los usos de las plantas, ya sea medicinales, alimentarios, tecnológicos, o los conocimientos sobre cómo usar los recursos naturales como el agua, los bosques, los animales. Para que sea considerado como tradicional tiene que constatarse su uso durante al menos dos generaciones (aproximadamente 30 años) en un mismo lugar.
+
+**CONECT-e** funciona como plataforma interactiva de recogida y transmisión de conocimientos tradicionales, y propone un espacio de encuentro e intercambio: tiene un formato wiki, para que cualquier persona pueda registrarse y compartir a través de la web los conocimientos y prácticas tradicionales que han adquirido de sus mayores hablando con ellos o viendo cómo los aplicaban en el día a día. Es decir, si tienes información interesante, puedes aportarlña.
+
+Esa es la diferenmcia fundamental con otro repositorio similar, **IECBT**: aunque CONECT-e y el IECTB [Inventario Español de los Conocimientos Tradicionales relativos a la Biodiversidad](https://www.miteco.gob.es/es/biodiversidad/temas/inventarios-nacionales/inventario-espanol-de-los-conocimientos-tradicionales/inventario_esp_conocimientos_tradicionales.html) comparten el mismo equipo coordinador de investigadores españoles y persiguen preservar el saber tradicional, el IECTB es una obra oficial enciclopédica elaborada por científicos a partir de bibliografía publicada, mientras que CONECT-e es una plataforma web colaborativa abierta a la participación ciudadana.
 
 ***
 
@@ -601,9 +613,35 @@ Tiene unas hojas de color blanquecino-plateado, con un olor muy fuerte y caracte
 ### Margarita / Magarza
 _Argyranthemum frutescens_
 
-Margarita nativa de las Islas Canarias que llegó a este jardín por sí misma, transportada por el viento o por los pájaros, y que llegó a Inglaterra, transportada por algún botánico para la colección de la reina Mary II en el [palacio de Hampton Court](https://www.hrp.org.uk/hampton-court-palace/whats-on/hampton-court-gardens/national-plant-collections/) ya en el siglo XVI, luego a Holanda, Francia etc, y desde entonces se han desarrollado (y siguen desarrollándose y patentándose) miles de cultivares con todo tipo de tamaños, colores y adaptaciones a otros climas. Su familia, las _Asteraceae_, está formada por unas 24 especies de Canarias y Madeira.
+Margarita nativa de las Islas Canarias que llegó a este jardín por sí misma, transportada por el viento o por los pájaros, y llegó a Inglaterra ya en el siglo XVII, transportada por algún botánico para la colección de la reina Mary II en el [palacio de Hampton Court](https://www.hrp.org.uk/hampton-court-palace/whats-on/hampton-court-gardens/national-plant-collections/). Su familia, las _Asteraceae_, está formada por unas 24 especies de Canarias y Madeira.
 
 Su nombre _Argyranthemum_ procede del griego _argyros_, "plateado" y _anthemom_ "planta de flor", aludiendo a sus flores radiantes pálidas. _Frutescens_ del latín frutescere, que significa "echar o producir vástagos o renuevos" como referencia a su ramificación exuberante.
+
+En 1690, la magarza canaria se cultivaba como una joya exótica en los jardines reales de Hampton Court, a las afueras de Londres. Poco después, a principios del siglo XVIII, pasó a formar parte de las colecciones reales del Jardín Botánico de Leiden (Países Bajos) y del Jardín del Rey en París, donde Carlos Linneo la describió científicamente por primera vez en 1753. Es una de las plantas ornamentales más hibridadas del planeta por su facilidad para cruzarse con otras especies del mismo género (casi todas endémicas de la Macaronesia) e incluso con géneros emparentados. En los siglos XX y XXI se han desarrollado (y siguen desarrollándose y patentándose) miles de cultivares de magarza con todo tipo de tamaños, colores y adaptaciones a otros climas.
+
+Esas primeras magarzas que salieron de Canarias y llegaron a las colecciones reales inglesas de finales del siglo XVII fueron dibujadas por el botánico real de la reina María II, Leonard Plukenet en su obra _Phytographia_ ([parte 4, de 1696](https://bibdigital.rjb.csic.es/idurl/1/14265)). En ese momento aparece, como era habitual en la época, con una descripción larga en latín: _Buphthalmum Canariense Leucanthemum, Cotulae foetidae folio, crasso, radice perenni_. Es decir "Ojo de buey canario de flor blanca con hoja gruesa similar a la de la manzanilla hedionda de raíz perenne". Queda claro que el sistema posterior de Linneo, de solo dos palabras fue un gran avance para la botánica.
+
+Entre 1735 y 1737, Carlos Linneo trabajó en los Países Bajos catalogando las plantas exóticas cultivadas por el banquero anglo-neerlandés George Clifford. Ese ejemplar prensado sirvió de base para la descripción oficial de la especie, y hoy está digitalizado en alta resolución en el Portal de Datos del Natural History Museum. LÑinneo la llamó _Chrysanthemum frutescens_, nombre que posteriormente cambió al moverse a otro género.
+
+![Magarzas dibujos](images/2026magarzasdibujos.jpg)
+&emsp;&emsp;_Dibujo de Plukenet | Herbario de Clifford: me parece muy gracioso eso de dibujar un jarroncito del que sale la planta prensada, cosas que ya no se hacen_
+
+##### Cultivares de la magarza
+
+Mientras que en Canarias la especie silvestre es siempre blanca con el centro amarillo, a partir del siglo XX, horticultores de Europa, Australia y Japón utilizaron la _Argyranthemum frutescens_ como base genética para crear cruces híbridos. Los viveristas comenzaron a aislar mutaciones espontáneas y realizar cruces interespecíficos con otras especies canarias, como _Argyranthemum maderense_ de flores amarillas y _Argyranthemum foeniculaceum_ de hojas blanquecinas. Así nacieron cultivares históricos como "Mrs. F. Sander", o "Jamaica Primrose", amarillo pálido. Hoy hay miles de variedades patentadas en tonos rosas, amarillos, rojos y flores dobles difundidos por el mundo.
+
+Empresas de Dinamarca, Países Bajos y Alemania, como Dümmen Orange o Syngenta Flowers, profesionalizaron la mejora genética para adaptar un arbusto silvestre de más de un metro de altura al cultivo comercial en maceta pequeña. De estos programas surgieron líneas registradas como Molimba® o Madeira®, seleccionadas por su ramificación y floración uniforme. 
+
+En Australia, donde la planta se conoce popularmente como "Paris Daisy" o "Cobbity Daisy", su capacidad para soportar el calor intenso, el viento costero y la escasez de agua la convirtió en fundamental en la jardinería desde mediados del siglo XX. A finales de la década de 1990 y principios de los 2000, los mejoradores australianos, como NuFlora International, vinculada a la Universidad de Sídney, desarrollaron la célebre gama Federation Daisy®, lanzada coincidiendo con el centenario de la Federación de Australia en 2001, con flores tipo anémona (con centros abombados y colores contrastados), tonos fucsias intensos y hábitos ultracompactos muy resistentes a enfermedades fúngicas, exportando estas patentes a viveros de Estados Unidos y Europa. 
+
+La _Argyranthemum frutescens_ llegó a Japón entre las décadas de 1870 y 1880 y empezó a producirse comercialmente como flor cortada en la década de 1910. A partir de los años 1960, estaciones experimentales agrícolas iniciaron programas sistemáticos de mejora que han dado lugar a más de 200 cultivares registrados en el país. Debido a que la especie canaria sufre con los veranos muy cálidos y húmedos y con las heladas invernales de Japón, los investigadores japoneses buscaron incorporar genes de resistencia climática y nuevos colores como naranjas, rojos intensos y tonos lavanda que no existían dentro del género _Argyranthemum_. Como los cruces naturales entre géneros distintos suelen abortar, los científicos japoneses aplicaron técnicas biotecnológicas de cultivo de óvulos y rescate de embriones in vitro a partir de los años 2000. Gracias a ello lograron cruzar la _Argyranthemum frutescens_ con otros géneros de la familia _Asteraceae_, como el crisantemo anual (_Glebionis carinatum_), el crisantemo ojo de buey (_Glebionis coronaria_), la manzanilla romana o la margarita de Marruecos (_Rhodanthemum gayanum_). Así, aparecen híbridos con mejor tolerancia al frío y al calor, y otros como "Peach Queen", de pétalos anaranjados o las margaritas enanas de colores rojo púrpura intenso como la serie "Bijoumum".
+
+![Cultivares de la magarza](images/2026magarzagene.jpg)
+&emsp;&emsp;_Algunas de las variedades de margarita, entre miles_
+
+Todo esto a partir de la humilde y resistente magarza que crece de forma espontánea en los jardines de nuestro CIFP.
+
+
 
 ![Magarzas marzo 2025](images/jard11magarzasmarzo2025.jpg)
 &emsp;&emsp;_Grupo de magarzas nacidas espontáneamente, marzo 2025_
@@ -617,9 +655,58 @@ _Euphorbia balsamifera_
 
 Esta planta es de la familia de las euforbias, en Tenerife la podemos encontrar en toda la costa del sur, a veces en comunidades extensas, los tabaibales. 
 Es fácil de distinguir por su forma redondeada, porte bajo, incluso se aplasta contra la tierra o la lava de los malpaíses, y color rojizo.
-Se adapta muy bien a la falta de lluvia acumulando agua en sus ramas para la estación seca. En cuanto caen las primeras lluvias del invierno desarrolla rápidamente hojas, flores y frutos.
+Se adapta muy bien a la falta de lluvia acumulando agua en sus ramas para la estación seca. En cuanto caen las primeras lluvias del invierno desarrolla rápidamente hojas, flores y frutos. Florece entre invierno y primavera produciendo flores muy pequeñas de tono amarillo verdoso en las puntas de las ramitas (es una especie dioica, con ejemplares masculinos y femeninos separados). 
 
 Su savia o látex no es tóxico (al contrario que la mayoría de plantas de su familia), y ha tenido diversos usos se cree que desde tiempos prehispánicos. incluso usos alimentarios, seguramente por eso se la conoce como tabaiba dulce. 
+
+La palabra tabaiba es un término prehispánico de origen guanche/amazigh que sobrevivió tras la conquista para designar a las euforbias arbustivas de las islas.
+
+William Aiton describió formalmente la especie en 1789 a partir de plantas traídas por Francis Masson a Kew Gardens
+
+##### Los viajes de la tabaiba dulce
+
+Una investigación reciente dirigida desde el Real Jardín Botánico (RJB) del Consejo Superior de Investigaciones Científicas (CSIC), con la participación de otras instituciones sobre las poblaciones canarias de la tabaiba dulce ha reconstruido las relaciones filogenéticas entre la _E. balsamifera_ y sus parientes _Euphorbia adenensis_ y _Euphorbia sepium_, presentes en varias zonas del continente africano, mediante estudios del genoma nuclear. Según sus conclusiones, lo más probable es que las balsamiferas se extinguieran en el continente, quedando algunas poblaciones residuales (las actuales _adenensis y sepium_), y también desaparecieran en Fuerteventura y Lanzarote, y en una etapa posterior se recolonizaran estas islas desde Tenerife y Gran Canaria y de ahí de nuevo las tabaibas llegaran a la costa oeste de África. Un viaje de ida y vuelta.
+Esta investigación, que nos muestra qué direcciones pueden seguir las investigaciones actuales en botánica, se ha publicado en la revista [Annals of Botany de mayo/junio 2024](https://academic.oup.com/aob/article/133/5-6/883/7514051
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11082519/)
+
+![mapaeuforbias](images/jard04mapaeuforbias.jpg)
+&emsp;&emsp;_E. balsamifera (círculos), E. adenensis (rombos) y E. sepium (triángulos) en África  | Poblaciones de E. balsamifera estudiadas en las Islas Canarias._
+
+##### Las primeras representaciones de la tabaiba dulce:
+
+La especie fue introducida en Inglaterra en 1779 por el recolector de Kew Francis Masson y descrita formalmente por el botánico escocés William Aiton en su catálogo _Hortus Kewensis_. Sin embargo, solo incluía descripciones breves en latín sin lámina ilustrada de la tabaiba dulce. Antes de que William Aiton le diera su nombre científico en 1789 en _Hortus Kewensis_, ejemplares vivos de tabaiba dulce procedentes de Canarias se cultivaban en el célebre _Hortus Medicus: de Ámsterdam. Los artistas holandeses Jan Moninckx y Maria Moninckx pintaron del natural aquellas plantas en una serie de nueve volúmenes (no es un libro de papel, sino de vitela) conocida como el _Moninckx Atlas_, conservado hoy en la Biblioteca de la Universidad de Ámsterdam.
+
+La primera gran ilustración impresa y difundida en Europa de la tabaiba dulce apareció en [_Histoire naturelle des Îles Canaries_](https://bibdigital.rjb.csic.es/idurl/1/9611), de Philip Barker Webb y Sabin Berthelot (Tab. 209). Fue dibujada por el ilustrador Jean-Christophe Heyland en 1846 y grabada por Charpentier, mostrando una rama con flores y el detalle anatómico de sus frutos.
+
+![ilustraciones tabaiba dulce](images/2026tabaibasprimerasilust.jpg)
+&emsp;&emsp;_La tabaiba dulce en Histoire naturelle des Îles Canaries y Moninckx Atlas_.
+
+El artículo de 2015 de Javier Francisco-Ortega, Arnoldo Santos-Guerra, Lázaro Sánchez-Pinto y Maria M. Romeiras [Early scientific illustrations of the Macaronesian flora: An introduction to pre-19th century artworks](https://www.researchgate.net/publication/290391397_Early_scientific_illustrations_of_the_Macaronesian_flora_An_introduction_to_pre-19th_century_artworks) (_Primeras ilustraciones científicas de la flora macaronésica: una introducción a las obras anteriores al siglo XIX_) recoge esta ilustración, además de muchas otras, y está disponible en Research Gate.
+
+> En este artículo presentamos un catálogo preliminar de ilustraciones botánicas realizadas antes del siglo XIX, que incluyen acuarelas, dibujos y grabados de 182 taxones vegetales de estas islas atlánticas. En nuestro trabajo se reconocen tres grupos de ilustraciones: el primero lo componen aquellas realizadas antes de 1753, año en que Carlos Linneo publicó su trabajo más importante _Species Plantarum_; el segundo grupo incluye grabados que fueron publicados entre 1754 y 1799, y el último grupo lo forman acuarelas, dibujos y grabados que son resultado directo de expediciones de exploración botánica realizadas entre 1687 (el británico Sir Hans Sloane en Madeira) y 1797 (el francés André-Pierre Ledru en Tenerife). 
+
+
+##### El chicle de tabaiba
+
+Por la inocuidad y elasticidad de su savia lechosa, la tabaiba dulce tuvo un aprovechamiento etnobotánico extraordinario desde época aborigen hasta mediados del siglo XX: Si se realizaban pequeños cortes en sus ramas, el látex blanco escurría y se coagulaba al sol formando una pasta gomosa. Niños y adultos la recolectaban (a veces cocinándola con un poco de azúcar) para mascarla como chicle, lo que ayudaba a limpiar los dientes, fortalecer las encías y estimular la salivación. La historia del chicle de tabaiba es uno de los episodios más curiosos de la industria y la etnobotánica canaria: en 1945–1946 se creó en Las Palmas de Gran Canaria la primera fábrica de goma de mascar con marca registrada de España, comercializada bajo el nombre de **Chicles Tabay**.
+
+La historia se recoge en el artículo de Fabián Hernández Romero "El chicle de látex de tabaiba dulce (_Euphorbia balsamifera_). Tabay®, el chicle de las Islas Canarias", publicado en [Estudios Canarios: Anuario del Instituto de Estudios Canarios, Nº. 58, 2014](https://hdiecan.org/biblioteca-virtual-iecan/estudios-canarios-anuario-del-iecan-58/)
+
+En plena autarquía tras la Guerra Civil española, cuando escaseaba el látex importado de América, el ingeniero y emprendedor grancanario Augusto Hernández Rodríguez aprovechó la antigua costumbre popular canaria de mascar la savia de la tabaiba dulce. En 1945 patentó oficialmente el procedimiento industrial para transformar el látex no tóxico de la tabaiba dulce en goma de mascar base y registró la marca "Tabay".
+
+Campesinos y recolectores en Gran Canaria y el sur de Tenerife realizaban cortes diagonales en los troncos de tabaiba dulce al amanecer para recoger el látex blanco en recipientes. Este trabajo llegó a suponer un ingreso extra muy importante para muchas familias rurales en la década de 1940. En 1946 la primera fábrica en Las Palmas de Gran Canaria. Allí cocían la savia en grandes calderos hasta lograr una pasta elástica, le añadían azúcar y esencia de menta. En la prensa de la época aparecían anuncios de venta de savia de tabaiba.
+
+![ilustraciones tabaiba dulce](images/2026tabaibaanuncios.jpg)
+
+Ante la falta de maquinaria industrial y financiación en las islas, Augusto Hernández se asoció con la empresa catalana CHADA S.A. (Compañía Hispanoamericana de Alimentación, con sede en Barcelona). En 1948 la producción se trasladó definitivamente a Barcelona, mientras desde Canarias se seguía enviando la materia prima en bidones. Se vendían en paquetitos verdes de dos pastillas mentoladas por una peseta en quioscos y estancos de toda España, con eslóganes como "En los momentos de emoción, mastique un chicle Tabay", e incluso llegaron a patrocinar un equipo ciclista. A mediados de la década de 1950, la apertura comercial permitió la entrada de polímeros sintéticos mucho más baratos y fáciles de moldear que el látex natural de tabaiba, lo que cerró aquella pionera aventura industrial canaria. 
+
+En mayo de 1947, el propio ingeniero grancanario Augusto Hernández Rodríguez (creador de Tabay®) registró una segunda marca comercial llamada Pots® para diferenciar un nuevo formato: chicles laminados (en tiras o láminas finas, frente a las pastillas gruesas cuadradas originales de Tabay).
+
+Treinta años antes de las marcas comerciales de chicle, en 1912, el periodista y político canario Ricardo Ruiz Benítez de Lugo promovió en la isla de El Hierro un proyecto industrial para explotar el látex de la tabaiba dulce autóctona con el fin de fabricar caucho y goma elástica (según recogió entonces el semanario Las Canarias), aunque aquella iniciativa temprana no llegó a consolidarse comercialmente.
+
+La extracción masiva de látex entre 1946 y principios de los años cincuenta provocó un fuerte castigO en los tabaibales más accesibles de Gran Canaria y el sur de Tenerife, aunque no llegó a causar un colapso generalizado de la especie gracias a que el negocio duró apenas unos siete años.
+
+
 
 ***
 
@@ -628,15 +715,34 @@ Su savia o látex no es tóxico (al contrario que la mayoría de plantas de su f
 ### Tabaiba amarga
 _Euphorbia lamarckii_ 
 
-Con bastantes similitudes con la tabaiba dulce, pero sus ramas son verdosas y de crecimiento vertical. En este jardín hay un ejemplar especialmente alto.
-Cuidado con su látex, que es irritante para la piel y sobre todo ojos y mucosas.
+Con bastantes similitudes con la tabaiba dulce, pero sus ramas son verdosas y de crecimiento vertical. En este jardín hay un gigantesco ejemplar que ya estaba cuando yo empecé a trabajar, y han ido naciendo otros espontáneamente.
 
-Hasta hace pocos años se la llamaba _Euphorbia regis-jubae_, en honor al rey Juba de Mauritania, pero un estudio más detallado encontró algunas diferencias que hacen que la especie de Gran Canaria mantiene el nombre _regis-jubae_ y la que se encuentra en Tenerife se llame ahora _Euphorbia lamarckii_, nombre puesto en honor al naturalista francés de los siglos XVIII y XIX Jean-Baptiste Lamarck. 
+Euphorbia lamarckii, la tabaiba amarga o higuerilla, es una planta suculento endémico de las islas occidentales del archipiélago canario (Tenerife, La Palma, El Hierro y el noroeste de La Gomera. Junto con el cardón es la especie protagonista de los paisajes costeros del tabaibal-cardonal.
+
+Es un arbusto muy ramificado de 1 a 2 metros de altura con tallos semisuculentos de corteza grisácea que almacenan agua para resistir largos periodos de sequía. Tiene hojas alargadas y estrechas de color verde claro dispuestas en rosetas en el extremo de las ramas; las pierde por completo en verano para reducir la transpiración y vuelve a brotar con las primeras lluvias de otoño. Florece entre febrero y mayo produciendo inflorescencias ramificadas de color amarillo verdoso (ciatios) y pequeñas cápsulas trilobuladas que estallan al madurar para dispersar las semillas. A diferencia de la tabaiba dulce (_Euphorbia balsamifera_), su savia lechosa es muy cáustica e irritante, de ahí el apelativo de "amarga". Así que: cuidado con su látex, que es irritante para la piel y sobre todo ojos y mucosas.
+
+Hasta hace pocos años se la llamaba habitualmente _Euphorbia regis-jubae_, en honor al rey Juba de Mauritania, pero hay una larga historia de nombres, pero estudios recientes resuelven un siglo de confusiones y mantienen el nombre _regis-jubae_ para la especie de Gran Canaria y _Euphorbia lamarckii_, para la especie de Tenerife y las islas occidentales. En realidad, ambas especies nacieron separadas en el siglo XIX, luego se fusionaron y confundieron durante más de un siglo, y volvieron a separarse definitivamente a finales del siglo XX y principios del XXI: El botánico inglés Robert Sweet describió la _Euphorbia lamarckii_ en 1818 (en honor al naturalista Jean-Baptiste Lamarck) a partir de ejemplares de las islas occidentales. Casi treinta años después, en 1847, el botánico francés Jacques Étienne Gay describió la _Euphorbia regis-jubae_ (en honor al rey Juba II de Mauritania) dentro de la obra _Histoire Naturelle des Îles Canaries_ de Webb y Berthelot, basándose en plantas de las islas orientales. Durante décadas, numerosos botánicos utilizaron el nombre ilegítimo _Euphorbia obtusifolia_ (o _Euphorbia broussonetii_) para englobar indistintamente a ambas plantas, o bien subordinaron una dentro de la otra como simple subespecie (por ejemplo, _E. obtusifolia_ subsp. regis-jubae en 1932, o _E. lamarckii: subsp. regis-jubae en 1993). A finales de los años 1990, con las revisiones taxonómicas del complejo macaronésico y la clarificación nomenclatural consolidada por David Bramwell en 2003, se demostró que se trataba de dos especies independientes con áreas geográficas que no se solapan. 
+
+El propio nombre común de la planta, **tabaiba** es una palabra de origen amazige (guanche) que pasó directamente al español de Canarias y que hoy se aplica a todas las euforbias arbustivas del archipiélago.
+
+##### Embarbascado con tabaiba amarga
+
+Tanto los antiguos pobladores aborígenes como los pescadores costeros canarios de siglos posteriores aprovecharon la toxicidad de su savia lechosa mediante una técnica llamada embarbascar, algo que también hacían con el cardón. Cortaban ramas de tabaiba amarga, las machacaban o sangraban directamente sobre los charcos intermareales cuando bajaba la marea, y el látex cáustico aturdía y adormecía a los peces, haciéndolos flotar a la superficie para recogerlos fácilmente con la mano. Esta práctica llegó a prohibirse en distintas ordenanzas históricas por esquilmar la cría de pescado en la costa.
+
+
+***** La esfinge de las tabaibas
+
+En los tabaibales canarios se da una historia biológica llamativa: mientras que casi ningún animal herbívoro se atreve a comer _Euphorbia lamarckii_ por su veneno, sus hojas son el alimento favorito de una oruga de colores vivos, la larva de la mariposa nocturna _Hyles tithymali_ o esfinge de las tabaibas. Esta oruga no solo tolera el látex tóxico de la planta, sino que acumula sus compuestos en su propio cuerpo para volverse venenosa y disuadir a los pájaros que intentan cazarla. Es una mariposa nocturna de gran tamaño perteneciente a la familia _Sphingidae_. La oruga tiene un patrón llamativo de puntos amarillos, rojos o blancos sobre un fondo negro y verde oliva, además de un característico "cuerno" rojizo en el extremo posterior. Estos colores son una señal de advertencia visual para aves y lagartos. Estudios recientes señalan que, más que almacenar todo el veneno en sus tejidos, metabolizan gran parte de esas toxinas en su aparato digestivo. Si un depredador intenta atacarla, la oruga retiene restos tóxicos en el intestino y es capaz de regurgitar un líquido verdoso amargo e irritante directamente sobre el atacante para que la suelte de inmediato.
+
+Este uso del veneno de una planta como defensa por parte de una oruga es el mismo que hacen las orugas d ela mariposa monarca con la _Asclepia_. 
+
+##### Lamarck y otras teorías
 
 Me permito incluir aquí un apunte para un desvío: Lamarck es quien estableció el término **biología**, y desarrolló la primera teoría sobre la evolución de la vida en su obra _Filosofía Zoológica_, publicada en 1809. La propuesta de Lamarck propició grandes debates, que hicieron posible las investigaciones de Darwin. Charles Darwin nació el mismo año de publicación de _Filosofía Zoológica_, y medio siglo después, en paralelo a Alfred Russel Wallace, desarrolló teorías que explicaban los mecanismos básicos de la evolución de las especies. Antes de eso Lamarck  ya había sido denostado y olvidado, terminando su vida en la miseria, dictando (estaba ciego) sus últimas obras a sus hijas. Sin embargo, a finales del siglo XX, científicas como Lynn Margulis han recuperado parte del pensamiento de Lamarck, por ejemplo en su obra _Planeta simbiótico_, de 1998, y con su hipótesis de la simbiogénesis como principal fuerza evolutiva. Esta hipótesis contradice el actual paradigma de la síntesis evolutiva moderna y los postulados de Darwin y por tanto del neodarwinismo. Vemos de nuevo cómo la Ciencia no trata de verdades absolutas, sino que propone teorías que más adelante serán extendidas o rebatidas. 
 
 ![Evolucion](images/jard04lamarckdarwinmargulis.jpg)
 &emsp;&emsp;_Lamarck, Darwin y Margulis_
+
 
 
 ***
@@ -666,8 +772,52 @@ Es una  planta presente en todas las islas del archipiélago canario (aunque rar
 
 Tenemos dos ejemplares de guaydil, una planta nativa de Canarias, a las que les ha costado adaptarse y han crecido muy lentamente, aunque en teoría aquí tiene buenas condiciones. En unos años, si siguen progresando, serán arbustos grandes con flores blancas muy vistosas. Por su floración y su resistencia a condiciones adversas es una planta que se usa frecuentemente en jardinería pública de carreteras en Canarias.
 
-_Convolvulus_ viene del latín _convolvere_ (enredar). _Floridus_ por su abundante y llamativa floración.
-El nombre _guaydil_ se considera una palabra indígena, aunque no se ha podido precisar su significado. La especie fue descrita por Carlos Linneo el Joven (hijo de Linneo)
+Aunque pertenece a la familia de especies continentales que suelen ser hierbas trepadoras o rastreras, el guaidil evolucionó en el aislamiento de Canarias hacia un porte arbustivo y leñoso de hasta 3 o 4 metros de altura, un fenómeno clásico de la flora macaronésica. Fue descrito científicamente por Carlos Linneo el Joven en _Supplementum Plantarum_de 1782, a partir de los materiales recolectados en Canarias por Francis Masson. En el siglo XIX, los botánicos Philip Barker Webb y Sabin Berthelot —autores de la monumental Historia Natural de las Islas Canarias— propusieron separarlo en un género propio llamado _Rhodorhiza_ por el aroma parecido a la rosa de sus raíces y madera ("palo de rosa" canario). Posteriormente, volvió a integrarse en el género _Convolvulus_.
+
+_Convolvulus_ del latín _convolvere_ "enredar". _floridus_ significa «muy florido», por su masa de flores blancas o rosadas. Su nombre común más extendido, guaidil, guaydil, aguaidil o guaidín, es un canarismo de probable origen prehispánico. 
+
+Por su carácter heliófilo (amante del sol) y xerófilo (resistente a la sequía), ocupa las zonas más abiertas y luminosas del dominio termófilo como laderas pedregosas, riscos basálticos y lomos de barranco, como transición natural entre el cardonal-tabaibal inferior y las formaciones arbóreas más densas de acebuches, sabinas, almácigos o dragos. 
+
+Como el bosque termófilo ha sido históricamente el ecosistema más transformado por la agricultura y el pastoreo en Canarias, el guaidil funciona como una de las especies pioneras de rápido crecimiento que colonizan antiguos cultivos abandonados, desmontes y claros degradados. Su sistema radicular ayuda a sujetar el suelo en pendientes pronunciadas y genera sombra bajo la cual germinan especies arbóreas de crecimiento más lento. Entre finales de invierno y principios de verano produce enormes panículas terminales cargadas de flores blancas o rosadas muy llamativas. Esta floración masiva supone un recurso muy importante para abejas, sírfidos, mariposas y otros insectos polinizadores del piso termocanario antes de la llegada del verano seco.
+
+En las últimas décadas, la historia reciente del guaidil ha tenido un giro de guion: tras el retroceso histórico del bosque termófilo por la agricultura y el pastoreo, hoy vive una etapa de expansión natural en medianías abandonadas y de gran protagonismo en la restauración ecológica y la jardinería sostenible de Canarias. En nuestro CIFP tenemos 12 guaidiles en diferenmtes jardines.
+
+
+##### Guaydil y leña noel: el negocio del "palo de rosa"
+
+Aunque hoy lo vemos simplemente como un arbusto ornamental o silvestre de barrancos, a finales del siglo XVIII el guaydil fue un valioso artículo de exportación, junto con la leña noel, _Convolvulus scoparius_. Su tronco y raíces contienen aceites esenciales con un suave aroma floral parecido al de la rosa. Según documentó el historiador canario José Agustín Álvarez Rixo, entre 1789 y 1795 se cortaban grandes partidas de guaydil, junto con su pariente cercano, la leña noel, en las costas del sur de Tenerife. Los quintales de madera se transportaban hasta el Puerto de La Orotava (actual Puerto de la Cruz) y se embarcaban con destino a puertos como Londres, Amsterdam y Hamburgo, donde los ebanistas y perfumistas europeos los compraban a buen precio para fabricar muebles finos, cajas aromáticas y destilar aceites perfumados.
+
+Las citas textuales están recogidas en el [Tesoro de los diccionarios históricos de la lengua española (RAE)](https://www.rae.es/tdhle/guaydil)
+
+> La exportación de las leñas indígenas nombradas Noel y Guaydin iban cesando; sin embargo, todavía este año se embarcaron para Inglaterra y Hamburgo algunas partidas de a 50 quintales. 
+
+> Por los años de 1789 à 795, se cortaba en esta costa porcion de quintales del oloroso arbusto nombrado Leña noel, convolvol scopanus y del otro llamado Guaydin, C. floridus. Los cuales en partidas de à dos cuentos se transportaban al Puerto de la Orotaba, y se remitían para Hamburgo, segun co[n]sta de los libros de su Real Aduana. 
+
+
+El guaydil tiene una madera mucho más ligera y con un aroma floral más suave, su madera no era realmente útil, se usaba para pequeños adornos en ebanistería fina, marquetería y tabaqueras aromáticas, pero Se talaban principalmente sus troncos y ramas gruesas para raspar su corteza, lo que permitía que muchos ejemplares rebrotaran. La leña noel era la verdadera estrella comercial por el intenso perfume a rosas de su raíz, el guaydil funcionó más como un complemento o sustituto secundario en aquellos cargamentos, y hoy tiene de una situación ecológica mucho más favorable.
+
+**Leña noel o _Convolvulus scoparius_**
+Tiene una madera y raíz muy densas y resinosas, con un aroma intenso y persistente a rosas. Desafortunadamente se arrancaba de raíz de forma destructiva porque el aceite esencial se concentra bajo tierra. estuvo al borde de la extinción en el siglo XIX, y actualmente la especie es escasa y está estrictamente protegida. Su explotación cesó por la aparición de sustitutos más baratos, como el palo de rosa de la Guayana y Brasil, Aniba rosaeodora, y posteriormente los compuestos aromáticos sintéticos.
+
+![Leña noel](images/2026guaydilnoel.jpg)
+&emsp;&emsp;_Leña Noel: ejemplares de herbario de masson, a partir de los cuales se describió la especie en 1782 | Dibujo de Sarah Anne Drake, 1841_ 
+
+**Cuidado** con tener a estas dos especies juntas: La hibridación entre el guaydil (_Convolvulus floridus_) y la leña noel (_Convolvulus scoparius_) genera un híbrido natural fértil conocido científicamente como _Convolvulus × despreauxii_. Como ambas especies comparten un ancestro insular reciente y aún no han desarrollado barreras reproductivas completas, se cruzan fácilmente siempre que coinciden en el mismo espacio. Cuando ambos conviven, el polen del guaydil, mucho más numeroso, fecunda con frecuencia a la leña noel, diluyendo su acervo genético puro y dificultando su recuperación natural.
+
+##### Lignum Rhodium
+
+Como los comerciantes y boticarios europeos solían desconocer el origen botánico exacto de las maderas exóticas que llegaban por barco, bajo el mismo nombre de Lignum Rhodium se agruparon varias especies sin parentesco entre sí: La leña noel y el guaydil de Canarias, la fuente principal del auténtico _Lignum Rhodium_ en los siglos XVII y XVIII. de sus raíces y troncos se destilaba un aceite esencial amarillo pálido usado en perfumería y como sucedáneo económico de la esencia de pétalos de rosa. También se agrupaban con este mismo nombre al falso sándalo antillano la rodiola, el palisandros y palos de rosa de ebanistería, etc-
+
+Durante el Renacimiento, muchos médicos y naturalistas creían que _Lignum Rhodium_ significaba "madera procedente de la isla griega de Rodas" (o de Oriente Próximo), ya que los mercaderes venecianos la redistribuían junto con especias mediterráneas. En el siglo XVIII cuando naturalistas como Carlos Linneo el Joven y posteriormente Webb y Berthelot demostraron que el verdadero _Lignum Rhodium_  provenía de las Islas Canarias.
+
+En la lámina _Distillatio_ de la serie _Nova Reperta_(Nuevos descubrimientos) de 1590 por Philip Galle el maestro dirige las operaciones con un tratado abierto mientras un operario prepara los ingredientes; en el centro y a la derecha, otros trabajadores pican, machacan en morteros y tamizan maderas, raíces y hierbas antes de introducirlas en los alambiques. En el centro, una gran columna de destilación cilíndrica con capitel cónico, flanqueada por baterías de retortas y matraces de vidrio colocados sobre hornos de ladrillo de calor controlado para condensar aceites esenciales y aguas destiladas.
+
+![Distillatio](images/2026guaydildistillatio.jpg)
+&emsp;&emsp;_Distillatio, 1590_
+
+La inscripción en latín dice: _"In igne succus omnium, arte, corporum / Vigens fit unda, limpida et potissima"_ («En el fuego, el jugo de todos los cuerpos se convierte, por el arte, en agua límpida y potentísima»).
+
+
 
 ***
 
