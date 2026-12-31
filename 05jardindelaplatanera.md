@@ -19,6 +19,11 @@ Estoy probando con un grupo de acantos y un filodendro, junto a unas hortensias,
 ![JardinPabellon 4](images/jard2026jplata1.jpg)
 &emsp;&emsp;_Noviembre 2026_
 
+
+![Un año](images/jardinplatanera20252026.jpg)
+&emsp;&emsp;_Un año y un mes de crecimiento_
+
+
 ***
 
 ![Platanera](images/specplaplatanera.jpg)
