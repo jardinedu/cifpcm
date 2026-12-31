@@ -395,7 +395,51 @@ Es una  planta presente en todas las islas del archipiélago canario (aunque rar
 
 Tenemos dos ejemplares de guaydil, una planta nativa de Canarias, a las que les ha costado adaptarse y han crecido muy lentamente, aunque en teoría aquí tiene buenas condiciones. En unos años, si siguen progresando, serán arbustos grandes con flores blancas muy vistosas. Por su floración y su resistencia a condiciones adversas es una planta que se usa frecuentemente en jardinería pública de carreteras en Canarias.
 
-_Convolvulus_ viene del latín _convolvere_ (enredar). _Floridus_ por su abundante y llamativa floración. El nombre _guaydil_ se considera una palabra indígena, aunque no se ha podido precisar su significado. La especie fue descrita por Carlos Linneo el Joven (hijo de Linneo)
+Aunque pertenece a la familia de especies continentales que suelen ser hierbas trepadoras o rastreras, el guaidil evolucionó en el aislamiento de Canarias hacia un porte arbustivo y leñoso de hasta 3 o 4 metros de altura, un fenómeno clásico de la flora macaronésica. Fue descrito científicamente por Carlos Linneo el Joven en _Supplementum Plantarum_de 1782, a partir de los materiales recolectados en Canarias por Francis Masson. En el siglo XIX, los botánicos Philip Barker Webb y Sabin Berthelot —autores de la monumental Historia Natural de las Islas Canarias— propusieron separarlo en un género propio llamado _Rhodorhiza_ por el aroma parecido a la rosa de sus raíces y madera ("palo de rosa" canario). Posteriormente, volvió a integrarse en el género _Convolvulus_.
+
+_Convolvulus_ del latín _convolvere_ "enredar". _floridus_ significa «muy florido», por su masa de flores blancas o rosadas. Su nombre común más extendido, guaidil, guaydil, aguaidil o guaidín, es un canarismo de probable origen prehispánico. 
+
+Por su carácter heliófilo (amante del sol) y xerófilo (resistente a la sequía), ocupa las zonas más abiertas y luminosas del dominio termófilo como laderas pedregosas, riscos basálticos y lomos de barranco, como transición natural entre el cardonal-tabaibal inferior y las formaciones arbóreas más densas de acebuches, sabinas, almácigos o dragos. 
+
+Como el bosque termófilo ha sido históricamente el ecosistema más transformado por la agricultura y el pastoreo en Canarias, el guaidil funciona como una de las especies pioneras de rápido crecimiento que colonizan antiguos cultivos abandonados, desmontes y claros degradados. Su sistema radicular ayuda a sujetar el suelo en pendientes pronunciadas y genera sombra bajo la cual germinan especies arbóreas de crecimiento más lento. Entre finales de invierno y principios de verano produce enormes panículas terminales cargadas de flores blancas o rosadas muy llamativas. Esta floración masiva supone un recurso muy importante para abejas, sírfidos, mariposas y otros insectos polinizadores del piso termocanario antes de la llegada del verano seco.
+
+En las últimas décadas, la historia reciente del guaidil ha tenido un giro de guion: tras el retroceso histórico del bosque termófilo por la agricultura y el pastoreo, hoy vive una etapa de expansión natural en medianías abandonadas y de gran protagonismo en la restauración ecológica y la jardinería sostenible de Canarias. En nuestro CIFP tenemos 12 guaidiles en diferenmtes jardines.
+
+
+##### Guaydil y leña noel: el negocio del "palo de rosa"
+
+Aunque hoy lo vemos simplemente como un arbusto ornamental o silvestre de barrancos, a finales del siglo XVIII el guaydil fue un valioso artículo de exportación, junto con la leña noel, _Convolvulus scoparius_. Su tronco y raíces contienen aceites esenciales con un suave aroma floral parecido al de la rosa. Según documentó el historiador canario José Agustín Álvarez Rixo, entre 1789 y 1795 se cortaban grandes partidas de guaydil, junto con su pariente cercano, la leña noel, en las costas del sur de Tenerife. Los quintales de madera se transportaban hasta el Puerto de La Orotava (actual Puerto de la Cruz) y se embarcaban con destino a puertos como Londres, Amsterdam y Hamburgo, donde los ebanistas y perfumistas europeos los compraban a buen precio para fabricar muebles finos, cajas aromáticas y destilar aceites perfumados.
+
+Las citas textuales están recogidas en el [Tesoro de los diccionarios históricos de la lengua española (RAE)](https://www.rae.es/tdhle/guaydil)
+
+> La exportación de las leñas indígenas nombradas Noel y Guaydin iban cesando; sin embargo, todavía este año se embarcaron para Inglaterra y Hamburgo algunas partidas de a 50 quintales. 
+
+> Por los años de 1789 à 795, se cortaba en esta costa porcion de quintales del oloroso arbusto nombrado Leña noel, convolvol scopanus y del otro llamado Guaydin, C. floridus. Los cuales en partidas de à dos cuentos se transportaban al Puerto de la Orotaba, y se remitían para Hamburgo, segun co[n]sta de los libros de su Real Aduana. 
+
+
+El guaydil tiene una madera mucho más ligera y con un aroma floral más suave, su madera no era realmente útil, se usaba para pequeños adornos en ebanistería fina, marquetería y tabaqueras aromáticas, pero Se talaban principalmente sus troncos y ramas gruesas para raspar su corteza, lo que permitía que muchos ejemplares rebrotaran. La leña noel era la verdadera estrella comercial por el intenso perfume a rosas de su raíz, el guaydil funcionó más como un complemento o sustituto secundario en aquellos cargamentos, y hoy tiene de una situación ecológica mucho más favorable.
+
+**Leña noel o _Convolvulus scoparius_**
+Tiene una madera y raíz muy densas y resinosas, con un aroma intenso y persistente a rosas. Desafortunadamente se arrancaba de raíz de forma destructiva porque el aceite esencial se concentra bajo tierra. estuvo al borde de la extinción en el siglo XIX, y actualmente la especie es escasa y está estrictamente protegida. Su explotación cesó por la aparición de sustitutos más baratos, como el palo de rosa de la Guayana y Brasil, Aniba rosaeodora, y posteriormente los compuestos aromáticos sintéticos.
+
+![Leña noel](images/2026guaydilnoel.jpg)
+&emsp;&emsp;_Leña Noel: ejemplares de herbario de masson, a partir de los cuales se describió la especie en 1782 | Dibujo de Sarah Anne Drake, 1841_ 
+
+**Cuidado** con tener a estas dos especies juntas: La hibridación entre el guaydil (_Convolvulus floridus_) y la leña noel (_Convolvulus scoparius_) genera un híbrido natural fértil conocido científicamente como _Convolvulus × despreauxii_. Como ambas especies comparten un ancestro insular reciente y aún no han desarrollado barreras reproductivas completas, se cruzan fácilmente siempre que coinciden en el mismo espacio. Cuando ambos conviven, el polen del guaydil, mucho más numeroso, fecunda con frecuencia a la leña noel, diluyendo su acervo genético puro y dificultando su recuperación natural.
+
+##### Lignum Rhodium
+
+Como los comerciantes y boticarios europeos solían desconocer el origen botánico exacto de las maderas exóticas que llegaban por barco, bajo el mismo nombre de Lignum Rhodium se agruparon varias especies sin parentesco entre sí: La leña noel y el guaydil de Canarias, la fuente principal del auténtico _Lignum Rhodium_ en los siglos XVII y XVIII. de sus raíces y troncos se destilaba un aceite esencial amarillo pálido usado en perfumería y como sucedáneo económico de la esencia de pétalos de rosa. También se agrupaban con este mismo nombre al falso sándalo antillano la rodiola, el palisandros y palos de rosa de ebanistería, etc-
+
+Durante el Renacimiento, muchos médicos y naturalistas creían que _Lignum Rhodium_ significaba "madera procedente de la isla griega de Rodas" (o de Oriente Próximo), ya que los mercaderes venecianos la redistribuían junto con especias mediterráneas. En el siglo XVIII cuando naturalistas como Carlos Linneo el Joven y posteriormente Webb y Berthelot demostraron que el verdadero _Lignum Rhodium_  provenía de las Islas Canarias.
+
+En la lámina _Distillatio_ de la serie _Nova Reperta_(Nuevos descubrimientos) de 1590 por Philip Galle el maestro dirige las operaciones con un tratado abierto mientras un operario prepara los ingredientes; en el centro y a la derecha, otros trabajadores pican, machacan en morteros y tamizan maderas, raíces y hierbas antes de introducirlas en los alambiques. En el centro, una gran columna de destilación cilíndrica con capitel cónico, flanqueada por baterías de retortas y matraces de vidrio colocados sobre hornos de ladrillo de calor controlado para condensar aceites esenciales y aguas destiladas.
+
+![Distillatio](images/2026guaydildistillatio.jpg)
+&emsp;&emsp;_Distillatio, 1590_
+
+La inscripción en latín dice: _"In igne succus omnium, arte, corporum / Vigens fit unda, limpida et potissima"_ («En el fuego, el jugo de todos los cuerpos se convierte, por el arte, en agua límpida y potentísima»).
+
 
 ***
 
