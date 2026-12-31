@@ -13,12 +13,13 @@ feature_image:
 
 ![JardinPabellon 4](images/jard15pabellon4a.jpg)
 
-Este jardín está en proceso, sin prisa. He respetado una platanera presente con anterioridad, y en la limpieza del parterre he rescatado diversos bulbos de azucenas, agapanto, etc. incluso unas calas.
-Estoy probando con un grupo de acantos y un filodendro, junto a unas hortensias, con la esperanza de que les sea favorable el suelo acidificado por los _Schinus molle_. 
+Este jardín está en proceso, sin prisa. Empecé limpiando malas hiebras, respetado una platanera presente con anterioridad, y en la limpieza del parterre encontré diversos bulbos de azucenas, agapanto, etc.
+Luego traje acantos, un filodendro, y probé con hortensias, con la esperanza de que les fuera favorable el suelo acidificado por los _Schinus molle_. Me equivoqué, no era el sitio para las hortensias.
 
 ![JardinPabellon 4](images/jard2026jplata1.jpg)
 &emsp;&emsp;_Noviembre 2026_
 
+Poco a poco fui trasladando otros bulbos que estaban dispersos por varios sitios menos adecuados del Centro: hipeastrum y lirios. Añadí bulbos de azucena y calas. Hace poco he probado con watsonias y tritonias, y en la transición hacia el este, unos inciensos y el jardincito va teniendo un carácter propio. Añadí un cuenco para que los pájaros se bañen: ya había observado que algunas tardes, mientras regaba, unos pajaritos venían a lavarse las plumas en las gotas que quedaban en las hojas del acanto, así que quizá les guste. 
 
 ![Un año](images/jardinplatanera20252026.jpg)
 &emsp;&emsp;_Un año y un mes de crecimiento_
