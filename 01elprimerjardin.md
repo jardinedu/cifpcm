@@ -243,12 +243,34 @@ La extracción masiva de látex entre 1946 y principios de los años cincuenta p
 ### Tabaiba amarga
 _Euphorbia lamarckii_ 
 
-Con bastantes similitudes con la tabaiba dulce, pero sus ramas son verdosas y de crecimiento vertical. En este jardín hay un ejemplar especialmente alto.
-Cuidado con su látex, que es irritante para la piel y sobre todo ojos y mucosas.
+Con bastantes similitudes con la tabaiba dulce, pero sus ramas son verdosas y de crecimiento vertical. En este jardín hay un gigantesco ejemplar que ya estaba cuando yo empecé a trabajar, y han ido naciendo otros espontáneamente.
 
-Hasta hace pocos años se la llamaba _Euphorbia regis-jubae_, en honor al rey Juba de Mauritania, pero un estudio más detallado encontró algunas diferencias que hacen que la especie de Gran Canaria mantiene el nombre _regis-jubae_ y la que se encuentra en Tenerife se llame ahora _Euphorbia lamarckii_, nombre puesto en honor al naturalista francés de los siglos XVIII y XIX Jean-Baptiste Lamarck. 
+Euphorbia lamarckii, la tabaiba amarga o higuerilla, es una planta suculento endémico de las islas occidentales del archipiélago canario (Tenerife, La Palma, El Hierro y el noroeste de La Gomera. Junto con el cardón es la especie protagonista de los paisajes costeros del tabaibal-cardonal.
+
+Es un arbusto muy ramificado de 1 a 2 metros de altura con tallos semisuculentos de corteza grisácea que almacenan agua para resistir largos periodos de sequía. Tiene hojas alargadas y estrechas de color verde claro dispuestas en rosetas en el extremo de las ramas; las pierde por completo en verano para reducir la transpiración y vuelve a brotar con las primeras lluvias de otoño. Florece entre febrero y mayo produciendo inflorescencias ramificadas de color amarillo verdoso (ciatios) y pequeñas cápsulas trilobuladas que estallan al madurar para dispersar las semillas. A diferencia de la tabaiba dulce (_Euphorbia balsamifera_), su savia lechosa es muy cáustica e irritante, de ahí el apelativo de "amarga". Así que: cuidado con su látex, que es irritante para la piel y sobre todo ojos y mucosas.
+
+Hasta hace pocos años se la llamaba habitualmente _Euphorbia regis-jubae_, en honor al rey Juba de Mauritania, pero hay una larga historia de nombres, pero estudios recientes resuelven un siglo de confusiones y mantienen el nombre _regis-jubae_ para la especie de Gran Canaria y _Euphorbia lamarckii_, para la especie de Tenerife y las islas occidentales. En realidad, ambas especies nacieron separadas en el siglo XIX, luego se fusionaron y confundieron durante más de un siglo, y volvieron a separarse definitivamente a finales del siglo XX y principios del XXI: El botánico inglés Robert Sweet describió la _Euphorbia lamarckii_ en 1818 (en honor al naturalista Jean-Baptiste Lamarck) a partir de ejemplares de las islas occidentales. Casi treinta años después, en 1847, el botánico francés Jacques Étienne Gay describió la _Euphorbia regis-jubae_ (en honor al rey Juba II de Mauritania) dentro de la obra _Histoire Naturelle des Îles Canaries_ de Webb y Berthelot, basándose en plantas de las islas orientales. Durante décadas, numerosos botánicos utilizaron el nombre ilegítimo _Euphorbia obtusifolia_ (o _Euphorbia broussonetii_) para englobar indistintamente a ambas plantas, o bien subordinaron una dentro de la otra como simple subespecie (por ejemplo, _E. obtusifolia_ subsp. regis-jubae en 1932, o _E. lamarckii: subsp. regis-jubae en 1993). A finales de los años 1990, con las revisiones taxonómicas del complejo macaronésico y la clarificación nomenclatural consolidada por David Bramwell en 2003, se demostró que se trataba de dos especies independientes con áreas geográficas que no se solapan. 
+
+El propio nombre común de la planta, **tabaiba** es una palabra de origen amazige (guanche) que pasó directamente al español de Canarias y que hoy se aplica a todas las euforbias arbustivas del archipiélago.
+
+##### Embarbascado con tabaiba amarga
+
+Tanto los antiguos pobladores aborígenes como los pescadores costeros canarios de siglos posteriores aprovecharon la toxicidad de su savia lechosa mediante una técnica llamada embarbascar, algo que también hacían con el cardón. Cortaban ramas de tabaiba amarga, las machacaban o sangraban directamente sobre los charcos intermareales cuando bajaba la marea, y el látex cáustico aturdía y adormecía a los peces, haciéndolos flotar a la superficie para recogerlos fácilmente con la mano. Esta práctica llegó a prohibirse en distintas ordenanzas históricas por esquilmar la cría de pescado en la costa.
+
+
+***** La esfinge de las tabaibas
+
+En los tabaibales canarios se da una historia biológica llamativa: mientras que casi ningún animal herbívoro se atreve a comer _Euphorbia lamarckii_ por su veneno, sus hojas son el alimento favorito de una oruga de colores vivos, la larva de la mariposa nocturna _Hyles tithymali_ o esfinge de las tabaibas. Esta oruga no solo tolera el látex tóxico de la planta, sino que acumula sus compuestos en su propio cuerpo para volverse venenosa y disuadir a los pájaros que intentan cazarla. Es una mariposa nocturna de gran tamaño perteneciente a la familia _Sphingidae_. La oruga tiene un patrón llamativo de puntos amarillos, rojos o blancos sobre un fondo negro y verde oliva, además de un característico "cuerno" rojizo en el extremo posterior. Estos colores son una señal de advertencia visual para aves y lagartos. Estudios recientes señalan que, más que almacenar todo el veneno en sus tejidos, metabolizan gran parte de esas toxinas en su aparato digestivo. Si un depredador intenta atacarla, la oruga retiene restos tóxicos en el intestino y es capaz de regurgitar un líquido verdoso amargo e irritante directamente sobre el atacante para que la suelte de inmediato.
+
+Este uso del veneno de una planta como defensa por parte de una oruga es el mismo que hacen las orugas d ela mariposa monarca con la _Asclepia_. 
+
+##### Lamarck y otras teorías
 
 Me permito incluir aquí un apunte para un desvío: Lamarck es quien estableció el término **biología**, y desarrolló la primera teoría sobre la evolución de la vida en su obra _Filosofía Zoológica_, publicada en 1809. La propuesta de Lamarck propició grandes debates, que hicieron posible las investigaciones de Darwin. Charles Darwin nació el mismo año de publicación de _Filosofía Zoológica_, y medio siglo después, en paralelo a Alfred Russel Wallace, desarrolló teorías que explicaban los mecanismos básicos de la evolución de las especies. Antes de eso Lamarck  ya había sido denostado y olvidado, terminando su vida en la miseria, dictando (estaba ciego) sus últimas obras a sus hijas. Sin embargo, a finales del siglo XX, científicas como Lynn Margulis han recuperado parte del pensamiento de Lamarck, por ejemplo en su obra _Planeta simbiótico_, de 1998, y con su hipótesis de la simbiogénesis como principal fuerza evolutiva. Esta hipótesis contradice el actual paradigma de la síntesis evolutiva moderna y los postulados de Darwin y por tanto del neodarwinismo. Vemos de nuevo cómo la Ciencia no trata de verdades absolutas, sino que propone teorías que más adelante serán extendidas o rebatidas. 
+
+![Evolucion](images/jard04lamarckdarwinmargulis.jpg)
+&emsp;&emsp;_Lamarck, Darwin y Margulis_
+
 
 ![Evolucion](images/jard04lamarckdarwinmargulis.jpg)
 &emsp;&emsp;_Lamarck, Darwin y Margulis_
@@ -336,10 +358,34 @@ El verode funciona como una única gran población conectada por el viento a lo 
 ### Margarita / Magarza
 _Argyranthemum frutescens_
 
-Margarita nativa de las Islas Canarias que llegó a este jardín por sí misma, transportada por el viento o por los pájaros, y que llegó a Inglaterra, transportada por algún botánico para la colección de la reina Mary II en el [palacio de Hampton Court](https://www.hrp.org.uk/hampton-court-palace/whats-on/hampton-court-gardens/national-plant-collections/) ya en el siglo XVI, luego a Holanda, Francia etc, y desde entonces se han desarrollado (y siguen desarrollándose y patentándose) miles de cultivares con todo tipo de tamaños, colores y adaptaciones a otros climas. 
-Su familia, las _Asteraceae_, está formada por unas 24 especies de Canarias y Madeira.
+Margarita nativa de las Islas Canarias que llegó a este jardín por sí misma, transportada por el viento o por los pájaros, y llegó a Inglaterra ya en el siglo XVII, transportada por algún botánico para la colección de la reina Mary II en el [palacio de Hampton Court](https://www.hrp.org.uk/hampton-court-palace/whats-on/hampton-court-gardens/national-plant-collections/). Su familia, las _Asteraceae_, está formada por unas 24 especies de Canarias y Madeira.
 
 Su nombre _Argyranthemum_ procede del griego _argyros_, "plateado" y _anthemom_ "planta de flor", aludiendo a sus flores radiantes pálidas. _Frutescens_ del latín frutescere, que significa "echar o producir vástagos o renuevos" como referencia a su ramificación exuberante.
+
+En 1690, la magarza canaria se cultivaba como una joya exótica en los jardines reales de Hampton Court, a las afueras de Londres. Poco después, a principios del siglo XVIII, pasó a formar parte de las colecciones reales del Jardín Botánico de Leiden (Países Bajos) y del Jardín del Rey en París, donde Carlos Linneo la describió científicamente por primera vez en 1753. Es una de las plantas ornamentales más hibridadas del planeta por su facilidad para cruzarse con otras especies del mismo género (casi todas endémicas de la Macaronesia) e incluso con géneros emparentados. En los siglos XX y XXI se han desarrollado (y siguen desarrollándose y patentándose) miles de cultivares de magarza con todo tipo de tamaños, colores y adaptaciones a otros climas.
+
+Esas primeras magarzas que salieron de Canarias y llegaron a las colecciones reales inglesas de finales del siglo XVII fueron dibujadas por el botánico real de la reina María II, Leonard Plukenet en su obra _Phytographia_ ([parte 4, de 1696](https://bibdigital.rjb.csic.es/idurl/1/14265)). En ese momento aparece, como era habitual en la época, con una descripción larga en latín: _Buphthalmum Canariense Leucanthemum, Cotulae foetidae folio, crasso, radice perenni_. Es decir "Ojo de buey canario de flor blanca con hoja gruesa similar a la de la manzanilla hedionda de raíz perenne". Queda claro que el sistema posterior de Linneo, de solo dos palabras fue un gran avance para la botánica.
+
+Entre 1735 y 1737, Carlos Linneo trabajó en los Países Bajos catalogando las plantas exóticas cultivadas por el banquero anglo-neerlandés George Clifford. Ese ejemplar prensado sirvió de base para la descripción oficial de la especie, y hoy está digitalizado en alta resolución en el Portal de Datos del Natural History Museum. LÑinneo la llamó _Chrysanthemum frutescens_, nombre que posteriormente cambió al moverse a otro género.
+
+![Magarzas dibujos](images/2026magarzasdibujos.jpg)
+&emsp;&emsp;_Dibujo de Plukenet | Herbario de Clifford: me parece muy gracioso eso de dibujar un jarroncito del que sale la planta prensada, cosas que ya no se hacen_
+
+##### Cultivares de la magarza
+
+Mientras que en Canarias la especie silvestre es siempre blanca con el centro amarillo, a partir del siglo XX, horticultores de Europa, Australia y Japón utilizaron la _Argyranthemum frutescens_ como base genética para crear cruces híbridos. Los viveristas comenzaron a aislar mutaciones espontáneas y realizar cruces interespecíficos con otras especies canarias, como _Argyranthemum maderense_ de flores amarillas y _Argyranthemum foeniculaceum_ de hojas blanquecinas. Así nacieron cultivares históricos como "Mrs. F. Sander", o "Jamaica Primrose", amarillo pálido. Hoy hay miles de variedades patentadas en tonos rosas, amarillos, rojos y flores dobles difundidos por el mundo.
+
+Empresas de Dinamarca, Países Bajos y Alemania, como Dümmen Orange o Syngenta Flowers, profesionalizaron la mejora genética para adaptar un arbusto silvestre de más de un metro de altura al cultivo comercial en maceta pequeña. De estos programas surgieron líneas registradas como Molimba® o Madeira®, seleccionadas por su ramificación y floración uniforme. 
+
+En Australia, donde la planta se conoce popularmente como "Paris Daisy" o "Cobbity Daisy", su capacidad para soportar el calor intenso, el viento costero y la escasez de agua la convirtió en fundamental en la jardinería desde mediados del siglo XX. A finales de la década de 1990 y principios de los 2000, los mejoradores australianos, como NuFlora International, vinculada a la Universidad de Sídney, desarrollaron la célebre gama Federation Daisy®, lanzada coincidiendo con el centenario de la Federación de Australia en 2001, con flores tipo anémona (con centros abombados y colores contrastados), tonos fucsias intensos y hábitos ultracompactos muy resistentes a enfermedades fúngicas, exportando estas patentes a viveros de Estados Unidos y Europa. 
+
+La _Argyranthemum frutescens_ llegó a Japón entre las décadas de 1870 y 1880 y empezó a producirse comercialmente como flor cortada en la década de 1910. A partir de los años 1960, estaciones experimentales agrícolas iniciaron programas sistemáticos de mejora que han dado lugar a más de 200 cultivares registrados en el país. Debido a que la especie canaria sufre con los veranos muy cálidos y húmedos y con las heladas invernales de Japón, los investigadores japoneses buscaron incorporar genes de resistencia climática y nuevos colores como naranjas, rojos intensos y tonos lavanda que no existían dentro del género _Argyranthemum_. Como los cruces naturales entre géneros distintos suelen abortar, los científicos japoneses aplicaron técnicas biotecnológicas de cultivo de óvulos y rescate de embriones in vitro a partir de los años 2000. Gracias a ello lograron cruzar la _Argyranthemum frutescens_ con otros géneros de la familia _Asteraceae_, como el crisantemo anual (_Glebionis carinatum_), el crisantemo ojo de buey (_Glebionis coronaria_), la manzanilla romana o la margarita de Marruecos (_Rhodanthemum gayanum_). Así, aparecen híbridos con mejor tolerancia al frío y al calor, y otros como "Peach Queen", de pétalos anaranjados o las margaritas enanas de colores rojo púrpura intenso como la serie "Bijoumum".
+
+![Cultivares de la magarza](images/2026magarzagene.jpg)
+&emsp;&emsp;_Algunas de las variedades de margarita, entre miles_
+
+Todo esto a partir de la humilde y resistente magarza que crece de forma espontánea en los jardines de nuestro CIFP.
+
 
 ***
 
@@ -520,6 +566,21 @@ _Periploca laevigata_ fue descrita por el botánico William Aiton y publicado en
 
 Del griego _periploke_, abrazo, por cómo se enredan en sí mismo y también en plantas cercanas. De esa misma raiz viene la palabra periplo, un largo viaje, recorrido o circunnavegación que por lo general regresa al punto de partida.  _laevigata_ viene del latín liso.
 
+***
+
+### Orijama
+_N. pulverulenta_
+
+Arbusto bastante común en las comunidades de Euphorbia, leñoso y ramificado, que puede llegar a medir más de un metro de altura, de hojas lanceoladas, duras y  cubiertas de pelos cortos y grisáceos, como en las ramas jóvenes, lo que le da a la planta un aspecto ceniciento. Flores amarillas muy vistosas y frutos casi esféricos y poco carnosos. Es endémica de las Islas de Tenerife, Gran Canaria, La Gomera y El Hierro.
+
+Nombres comunes: leña buena, leña blanca, leña santa u orijama. Orijama u orihama proviene del vocablo aborigen _Ori-ahoram_ que significa leña buena o leña santa. Según Berthelot.
+
+Hay una interrelación entre la leña buena y los reptiles del género _Gallotia_, o sea los lagartos canarios, desde los tizones hasta los lagartos gigantes: la planta es básica en la alimentación de los lagartos, que a su vez dispersan sus semillas. Se cree que la disminución de las poblaciones de lagartos es uno de los factores que afecta a las poblaciones de la planta. Otro factor en su contra fue su uso como leña: en el matorral costero era el mejor combustible. Ha terminado por ser una planta escasa.
+
+Tiene propiedades antibacterianas y analgésicas, con un uso medicinal tradicional importante. También tuvo usos en la fabricación de agujas, lanzaderas para telares y utensilios de pequeño tamaño, al ser su madera dura y perdurable.
+
+
+***
 
 ***
 ***
