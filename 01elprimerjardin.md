@@ -299,7 +299,7 @@ Este caso es un buen ejemplo de por qué en jardinería con plantas nativas es r
 ### Cardoncillo
 _Ceropegia dichotoma_
 
-La _Ceropegia dichotoma_, conocida popularmente en Canarias como cardoncillo verde, sayón o mataperros, es una joya botánica exclusiva del archipiélago que destaca por su aspecto de candelabro suculento y su ingeniosa estrategia de supervivencia. Aunque se llame cardoncillo es una especie totalmente diferente al cardón. Traladé aquí una parte de un cardoncillo que alguien rompió y tuve la suerte de que arraigare una de las dos especies que existen en Tenerife de cardoncillo, la del norte de la isla (_dichotoma_). En los jardines del patio he introducido en marzo 2025 la especie del sur (_Ceropegia fusca_). 
+La _Ceropegia dichotoma_, conocida popularmente en Canarias como cardoncillo verde, sayón o mataperros, es una joya botánica exclusiva del archipiélago que destaca por su aspecto de candelabro suculento y su ingeniosa estrategia de supervivencia. Aunque se llame cardoncillo es una especie totalmente diferente al cardón. Trasladé aquí una parte de un cardoncillo que alguien rompió y tuve la suerte de que arraigara. Es una de las dos especies que existen en Tenerife de cardoncillo, la del norte de la isla (_dichotoma_). En los jardines del patio he introducido en marzo 2025 la especie del sur (_Ceropegia fusca_). 
 
 Mientras que la inmensa mayoría de las más de 150 especies del género Ceropegia (repartidas por África, Asia y Australia) son plantas trepadoras o rastreras, las especies canarias aisladas evolucionaron hacia un porte arbustivo erguido con tallos carnosos y segmentados.
 
@@ -313,7 +313,7 @@ Para evitar perder agua en los secos tabaibales y cardonales costeros, apenas de
 ![Flores](images/2026ceropegiaflores.jpg)
 &emsp;&emsp;_Flores-trampa de nuestro cardoncillo_
 
-Como miembro de la familia de las apocináceas (la misma que la adelfa), produce un látex rico en compuestos tóxicos. Su inquietante nombre popular de mataperros proviene de su uso histórico en el ámbito rural como veneno para controlar animales indeseados o plagas. Aunque su savia es venenosa para la mayoría de los animales, las orugas de la mariposa monarca africana (_Danaus chrysippus_) la comen sin problema. Al hacerlo, acumulan las toxinas de la planta en su propio cuerpo, volviéndose desagradables e indigestas para los pájaros que intentan cazarlas.
+Como miembro de la familia de las apocináceas (la misma que la adelfa), produce un látex rico en compuestos tóxicos. Su nombre popular de mataperros proviene de su uso histórico en el ámbito rural como veneno para controlar animales indeseados o plagas. Aunque su savia es venenosa para la mayoría de los animales, las orugas de la mariposa monarca africana (_Danaus chrysippus_) la comen sin problema. Al hacerlo, acumulan las toxinas de la planta en su propio cuerpo, volviéndose desagradables e indigestas para los pájaros que intentan cazarlas.
 
 ![Danaus y su oruga](images/2026ceropegiadanaus.jpg)
 &emsp;&emsp;_Danaus chrysippus y su oruga_
