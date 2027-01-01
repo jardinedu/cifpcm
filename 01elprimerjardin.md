@@ -293,14 +293,41 @@ Este caso es un buen ejemplo de por qué en jardinería con plantas nativas es r
 
 ***
 
-![Cardoncillo](images/spectceropegiadichotoma.jpg)
-_18 meses de crecimiento_
+![Cardoncillo](images/spectceropegiadichotoma2.jpg)
+
 
 ### Cardoncillo
 _Ceropegia dichotoma_
 
-Aunque se llame cardoncillo es una especie totalmente diferente al cardón.
-Después de varios intentos estoy teniendo la suerte de que arraigue una de las dos especies que existen en Tenerife de cardoncillo, la del norte de la isla (_dichotoma_). En los jardines del patio he introducido en marzo 2025 la especie del sur (_Ceropegia fusca_). 
+La _Ceropegia dichotoma_, conocida popularmente en Canarias como cardoncillo verde, sayón o mataperros, es una joya botánica exclusiva del archipiélago que destaca por su aspecto de candelabro suculento y su ingeniosa estrategia de supervivencia. Aunque se llame cardoncillo es una especie totalmente diferente al cardón. Traladé aquí una parte de un cardoncillo que alguien rompió y tuve la suerte de que arraigare una de las dos especies que existen en Tenerife de cardoncillo, la del norte de la isla (_dichotoma_). En los jardines del patio he introducido en marzo 2025 la especie del sur (_Ceropegia fusca_). 
+
+Mientras que la inmensa mayoría de las más de 150 especies del género Ceropegia (repartidas por África, Asia y Australia) son plantas trepadoras o rastreras, las especies canarias aisladas evolucionaron hacia un porte arbustivo erguido con tallos carnosos y segmentados.
+
+En los jardines del CIFP tenemos las dos especies de cardoncillo: _fusca_ y _dichotoma_. La principal diferencia entre ambas especies está en el color de sus flores y tallos, así como en las islas donde habitan: mientras el cardoncillo verde (_Ceropegia dichotoma_) luce flores amarillas y tallos verdosos en las islas occidentales, Tenerife, La Palma, La Gomera y El Hierro, el cardoncillo gris (_Ceropegia fusca_) desarrolla flores de tono marrón rojizo o púrpura sobre tallos blanquecinos y crece de forma natural solo en Tenerife y Gran Canaria.
+
+![Evolucion](images/2026ceropegiaevolucion.jpg)
+&emsp;&emsp;_Dos años de crecimiento_
+
+Para evitar perder agua en los secos tabaibales y cardonales costeros, apenas desarrolla unas hojas diminutas en los brotes más jóvenes que caen enseguida. Todo el trabajo de fotosíntesis lo realizan sus tallos cilíndricos de color verde grisáceo, recubiertos por una capa cerosa que los protege del sol. Sus flores tubulares de color amarillo pálido tienen los cinco pétalos unidos en la punta. Dejan pequeñas rendijas laterales por donde entran diminutos insectos polinizadores atraídos por su aroma, quedando temporalmente retenidos hasta que se impregnan de polen y pueden escapar. Tras la floración, desarrolla dos vainas alargadas y erectas (de unos 10 a 12 cm) que parecen pequeños cuernos. Al abrirse, liberan semillas coronadas por un penacho de pelos blancos sedosos (vilano) que vuelan con los vientos alisios.
+
+![Flores](images/2026ceropegiaflores.jpg)
+&emsp;&emsp;_Flores-trampa de nuestro cardoncillo_
+
+Como miembro de la familia de las apocináceas (la misma que la adelfa), produce un látex rico en compuestos tóxicos. Su inquietante nombre popular de mataperros proviene de su uso histórico en el ámbito rural como veneno para controlar animales indeseados o plagas. Aunque su savia es venenosa para la mayoría de los animales, las orugas de la mariposa monarca africana (_Danaus chrysippus_) la comen sin problema. Al hacerlo, acumulan las toxinas de la planta en su propio cuerpo, volviéndose desagradables e indigestas para los pájaros que intentan cazarlas.
+
+![Danaus y su oruga](images/2026ceropegiadanaus.jpg)
+&emsp;&emsp;_Danaus chrysippus y su oruga_
+
+
+En la medicina popular canaria, a pesar de su toxicidad, se empleaba de forma muy controlada y estrictamente externa para cauterizar y cicatrizar heridas difíciles.
+
+Hay dos subespecies en las islas: la dichotoma (presente en Tenerife, La Palma y El Hierro) y la krainzii (en La Gomera y puntos de Tenerife). Esta última fue descrita en el siglo XX por el célebre botánico sueco Eric Sventenius, fundador del Jardín Botánico Viera y Clavijo en Gran Canaria, quien la dedicó al especialista en suculentas Hans Krainz.
+
+
+
+
+
+
 
 ***
 
